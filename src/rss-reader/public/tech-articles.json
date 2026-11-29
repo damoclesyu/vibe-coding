@@ -1,235 +1,14 @@
 {
-  "generatedAt": "2026-11-28T07:01:30.935Z",
+  "generatedAt": "2026-11-29T06:30:57.672Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "《GTA 6》女主角露西娅扮演者佩雷斯致谢粉丝：为演好角色付出近十年心血",
-      "link": "https://www.ithome.com/1/033/782.htm",
-      "pubDate": "Fri, 27 Nov 2026 23:21:01 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，《GTA 6》迎来热闹非凡的发售首周，女主角露西娅的扮演者曼尼 ·L· 佩雷斯发文对粉丝的支持表示感谢。\n佩雷斯还透露了自己与 R 星开始合作的大致时间：自己饰演露西娅已有近十年。由此推断，她很可能早在游戏开发初期就确定出演这一角色。\n当地时间 27 日，据外媒 VGC 报道，佩雷斯在一则 Instagram 快拍中写道：“过去几天的生活就像一场旋风，我想借此机会向大家说声谢谢。感谢新关注我的每一位粉丝，感谢大家发来的暖心留言，也感谢大家对游戏和我饰演的角色给予的好评。为了赋予露西娅生命，我付出了近十年的心血。她早已成为我生命中非常重要的一部分，能够让她也成为",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《GTA 6》露西娅扮演者佩雷斯发文致谢粉丝，透露为角色付出近十年心血",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用VGC报道及演员Instagram原文，信息具体、来源可追溯，但属娱乐新闻转述，技术性有限"
-    },
-    {
-      "title": "消息称华为 Mate 90 系列手机实时激活销量已破 100 万",
-      "link": "https://www.ithome.com/1/033/849.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:41:07 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，博主 @数码闲聊站 今日爆料，华为 Mate 90 系列，实时激活销量已破 100 万。\n博主称 Mate 90 系列是今年下半年唯二达成百万激活的国产旗舰机。\nIT之家注意到，此前达成该成就的机型为华为 Pura X View 阔直板手机。\n\n在 10 月 1 日举行的华为 Mate 90 系列及全场景新品发布会上，华为年度旗舰 —— Mate 90 系列手机正式发布，售价 5999 元起。\n\n11 月 24 日，华为还推出了 Mate 90 Air 手机，主打大屏幕 + 轻薄设计，搭载麒麟 9020 处理器，售价 4999 元起，将于 12 月 4 日 1",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "博主爆料华为Mate 90系列实时激活销量破100万，IT之家转载报道",
-      "credibilityScore": 62,
-      "credibilityLevel": "medium",
-      "credibilityReason": "知名科技媒体转载，但核心数据源自博主爆料，无华为官方或第三方机构数据佐证"
-    },
-    {
-      "title": "899 → 509 元：雷蛇毒蝰 V3 专业版 SE 无线鼠标京东自营直降",
-      "link": "https://www.ithome.com/1/033/848.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:35:32 GMT",
-      "contentSnippet": "雷蛇 · 毒蝰 V3 专业版 SE 鼠标今年 1 月末发布，官方定价 899 元。\n《三角洲行动》联动版今日京东直降至 609 元，小红书晒单返 100 元（可提现），折合仅需 509 元官方好价：\n京东雷蛇 毒蝰 V3 专业版 SE 社媒种草赠 100 元折后 609 元直达链接\n活动随时结束，返现服务同一用户每个自然月限使用 1 次，每个自然年限使用 2 次。\n\n\n54g 超轻量化设计，减轻手部负担\n\n第二代 Razer Focus Pro 35K 光学传感器\n\nRazer HyperSpeed 无线技术\n\n第三代 Razer 光学鼠标微动\n\n最长约 95 小时电池续航时间\n\n类肤表面",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "雷蛇毒蝰V3专业版SE鼠标京东直降，联动版折后509元",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数具体，但促销信息含返现条件，时效性存疑"
-    },
-    {
-      "title": "小心 GitHub 上的《GTA 6》“PC 移植版”：不法分子可能借机传播恶意程序",
-      "link": "https://www.ithome.com/1/033/847.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:34:44 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，《GTA 6》无疑是有史以来规模最大的游戏作品之一。随着主机玩家畅玩系列最新作，PC 玩家也迫切希望能够体验这款游戏，玩家社群因此掀起了制作 PC 移植版的热潮。与此同时，网络犯罪分子也盯上了这股需求，开始借机设下“下载陷阱”，向用户传播 ClickFix 等一系列恶意程序。\n当地时间 27 日，据外媒 Neowin 报道，Bitdefender 研究人员近日在 GitHub 上发现了两个声称提供《GTA 6》Windows 版下载的代码仓库。其中一个宣称提供无需启动器的完整破解版，另一个则自称是社区制作的移植项目，声称能够通过转译层让主机版游戏在 PC 上运",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "GitHub现虚假《GTA 6》PC版下载陷阱，借机传播恶意程序",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用Neowin报道及Bitdefender研究，信息具体有出处"
-    },
-    {
-      "title": "一张贴纸出错，美国造车新势力 Rivian 召回约 1500 辆电动车",
-      "link": "https://www.ithome.com/1/033/846.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:32:30 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，汽车媒体 CarBuzz 昨日（11 月 27 日）发布博文，报道称美国造车新势力 Rivian 因贴错轮胎铭牌标签和车辆认证标签，宣布召回约 1,500 辆旗下车辆。\nIT之家援引官方公告，本次涉事车辆主要生产时间为 2021 年 10 月 18 日至 2025 年 8 月 25 日，车型包括 2022 至 2027 款 R1S SUV、R1T 皮卡，以及全新的 2027 款 R2 SUV。\nRivian 表示由于车辆在生产和交付之间经过改装，导致相关车辆的轮胎铭牌标签和认证标签可能无法准确标明车辆首次购买时的车轮、轮胎和备胎配置。\n车辆交付客户前，轮胎可能",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "Rivian因轮胎铭牌标签错误召回约1500辆电动车",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引CarBuzz及官方公告，信息具体含车型、生产日期和召回原因，来源可追溯"
-    },
-    {
-      "title": "北京现代全新库斯途亮相广州车展：尝鲜价 18.99 万元起，27 英寸连屏 + 8295 芯片",
-      "link": "https://www.ithome.com/1/033/845.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:31:45 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，在 2026 广州车展现场，北京现代中期改款库斯途正式亮相，并公布尝鲜价 18.99 万元起。\n新车定位中大型 MPV，本次改款未改动整车基础架构，调整集中在外观细节、内饰布局与配置层面，计划在年内完成正式上市。\n\n外观方面，新款库斯途前脸换装光阶立体大灯与晶石矩阵式格栅，提供光阶迎宾灯语及 8 款光影车色。车身侧面保留传统结构车门把手，搭配 18 英寸密辐式轮圈，长宽高分别为 4959/1850/1733mm，轴距 3055mm，与现款基本一致。车尾继续采用贯穿式尾灯组，两侧呈 C 字形轮廓，配合下方镀铬饰条与车顶扰流板，层次感有所增强。\n座舱内部采用环抱式",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "北京现代新款库斯途广州车展亮相，18.99万起，配27英寸连屏与8295芯片",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息含具体尺寸、配置与价格，来源明确，但缺少官方原文引用"
-    },
-    {
-      "title": "2027 款长城坦克 400 家族上市：24.98 万元起，新增 VLA 辅助驾驶大模型",
-      "link": "https://www.ithome.com/1/033/843.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:25:43 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，长城汽车 2027 款坦克 400 家族今日在 2026 广州车展上正式上市，共推出 5 款车型，售价区间为 24.98 万至 31.98 万元。\n新车提供汽油、柴油、Hi4-T 和 Hi4-Z 多种动力形式，主要升级集中在智能驾驶、座舱舒适性、内外饰配色及户外拓展配置等方面。其中，Hi4-Z 车型采用 800V 高压平台。\n\n外观方面，新车延续现款机甲风格设计，新增钛空青车身配色，全系提供 4 种外观颜色。\n车身长宽高分别为 4964×1970×1905 毫米，轴距为 2850 毫米。内饰新增旭辉橙配色，共提供两种内饰颜色，车内配备 15.6 英寸中控屏、1",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "长城2027款坦克400家族上市，24.98万起，新增VLA辅助驾驶大模型",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，内容含具体车型、价格、尺寸及动力配置等细节，信息较详实"
-    },
-    {
-      "title": "传奇眼镜蛇重现：福特 Mustang Cobra 名称时隔 22 年回归",
-      "link": "https://www.ithome.com/1/033/842.htm",
-      "pubDate": "Sat, 28 Nov 2026 06:24:15 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，汽车媒体 CarBuzz 昨日（11 月 27 日）发布博文，报道称福特（Ford）在发布 GT41 赛车后，在官方随后公布的宣传视频中，出现了 Mustang Cobra 徽标，距离该名称消失已过去 22 年。\n该视频由扎克 · 施奈德执导、马特 · 达蒙担任旁白，名为《Hyper Trip Go Like Hell》，回顾了福特的赛车历史，并展望其未来的赛车运动规划。\n\n福特随后把含有徽标的片段单独剪出，发布在 Mustang 官方 Instagram 账号上，并配文称，这是为下一代 Mustang Cobra 重新设计的徽标。\n\nIT之家援引博文介绍，C",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "福特宣传视频曝光Mustang Cobra新徽标，名称时隔22年回归",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家援引CarBuzz及官方视频，有出处但细节有限，属知名媒体转述"
-    },
-    {
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "link": "https://www.qbitai.com/2026/11/513428.html",
-      "pubDate": "Sat, 28 Nov 2026 05:54:46 +0000",
-      "contentSnippet": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "sourceName": "量子位",
-      "sourceWeight": 80,
-      "allSources": [
-        "量子位"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "卡帕西用Claude生成美国版《文明》游戏，引发网友接力试玩。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "量子位为知名科技媒体，但标题口语化、正文摘要过简，缺少技术细节与原始出处。"
-    },
-    {
-      "title": "英特尔 Gaudi2 加速卡逆袭：软件优化后部分 AI 性能超英伟达 H100",
-      "link": "https://www.ithome.com/1/033/841.htm",
-      "pubDate": "Sat, 28 Nov 2026 05:49:39 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，Standard Kernel 公司于 11 月 18 日发布博文，通过优化英特尔 Gaudi2 加速器，让其在特定 AI 推理任务中超过了英伟达 H100。\nIT之家注：Gaudi2 是英特尔旗下 Habana Labs 研发的第二代深度学习加速器，于 2022 年 5 月发布，主要面向 AI 训练，相比较初代，制程从 16nm 升级到 7nm，TPC 数量从 8 个增至 24 个，并新增 FP8 支持。显存容量从 32GB 增至 96GB，片上 SRAM 翻倍至 48MB。\n\n项目Gaudi2H100 PCIe 80GB\n发布时间2022 年 5 月202",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "Standard Kernel优化Gaudi2后在特定AI推理任务中超越H100",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，信息含具体技术参数与来源，但标题'逆袭'略夸大，且性能对比限于特定任务"
-    },
-    {
-      "title": "广电总局通报网络视听治理典型案例：侵权盗版、低俗微短剧、AI 魔改三类问题被点名",
-      "link": "https://www.ithome.com/1/033/840.htm",
-      "pubDate": "Sat, 28 Nov 2026 05:39:42 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，国家广播电视总局今日通报网络视听节目不良传播行为专项治理典型案例，快手、抖音、爱奇艺、百度网盘、微博、哔哩哔哩、红果短剧、微信、腾讯等平台均出现在处置名单中。\n通报称，今年以来广电总局针对网络剧、微短剧、网络综艺等领域的不良传播生态开展专项治理，对侵权盗版、低俗不良、暴力恐怖以及 AI 魔改等违规内容予以整改。\n\n一、处置网络视听节目侵权盗版传播典型案例\n1.处置通过网络视听平台违规传播侵权盗版网络视听节目。快手平台依规处置“嘉 ** 剧”“男 ** 享”“鱼 ** 鸣”等账号违规传播微短剧、影视剧、网络综艺侵权盗版内容。抖音平台依规处置“情 **”“一 *",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "广电总局通报网络视听治理典型案例，点名侵权盗版、低俗微短剧及AI魔改三类问题，快手、抖音等多平台被处置。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，报道基于广电总局官方通报，信息具体且列出平台与案例，可信度高。"
-    },
-    {
-      "title": "不眠不休的芯片设计师：台积电推出 ADK 套件，用 AI 设计下一代芯片",
-      "link": "https://www.ithome.com/1/033/838.htm",
-      "pubDate": "Sat, 28 Nov 2026 05:35:47 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，科技媒体 Tom's Hardware 昨日（11 月 27 日）报道，本周在慕尼黑举行的 2026 年欧洲 OIP 生态系统研讨会上，台积电首次公开了 AI 设计套件（AI Design Kit，下文简称 ADK）。该套件汇集了特定工艺的技术信息、实施指南和设计方法，可让 AI 智能体自动完成并优化芯片开发流程。\n\n台积电生态系统与联盟管理负责人阿维克 · 萨卡尔（Aveek Sarkar）强调，ADK 并非要取代传统的工艺设计套件（PDK），是对其的有益补充。台积电希望融合多年积累的工艺经验，与客户自身的编排层和设计经验，为下一代设计流程提供支持。\n\n台积",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "台积电推出AI设计套件ADK，辅助AI智能体优化芯片开发流程",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家转引Tom's Hardware，有具体会议、人物及官方表态，信息较详实，但非一手来源"
-    },
-    {
-      "title": "美国 ITC 认定三星侵犯日企 Maxell 相机专利，Galaxy S25 系列在美或遭进口禁令",
-      "link": "https://www.ithome.com/1/033/836.htm",
-      "pubDate": "Sat, 28 Nov 2026 05:29:05 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，三星 Galaxy S25 系列及部分 Galaxy 平板电脑或将在美国遭遇进口禁令。美国国际贸易委员会（ITC）最新认定，三星侵犯了日本 Maxell 公司的相机技术专利。\n当地时间 26 日，据彭博社报道，ITC 已针对 Galaxy S25 系列发布停止侵权令，并下达美国进口禁令。部分 Galaxy 平板电脑也可能受到影响。不过，已经售出的设备及采用重新设计相机系统的型号，均不在禁令范围内。\n这项裁决目前进入为期 60 天的总统审查期，审查从 11 月 25 日开始。据IT之家了解，相关专利纠纷始于 2024 年 12 月。当时，Maxell 就五项相机",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "美国ITC认定三星侵犯Maxell相机专利，Galaxy S25系列或面临美国进口禁令。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用彭博社报道，信息具体含时间节点与裁决细节，但缺少ITC原始文件链接。"
-    },
-    {
-      "title": "蔚来开始用AI改造自己，这笔经济账怎么算？",
-      "link": "https://www.tmtpost.com/8221323.html",
-      "pubDate": "Sat, 28 Nov 2026 13:26:50 +0800",
-      "contentSnippet": "建成AI Native原生组织，将是下一阶段行业竞争、产业变革的核心关键。",
+      "title": "2026中美创投：狂热与冷酷",
+      "link": "https://www.tmtpost.com/8221624.html",
+      "pubDate": "Sun, 29 Nov 2026 13:14:53 +0800",
+      "contentSnippet": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
       "sourceName": "钛媒体",
       "sourceWeight": 82,
       "allSources": [
@@ -237,16 +16,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "蔚来推进AI原生组织转型，钛媒体分析其经济账与行业竞争意义",
-      "credibilityScore": 72,
+      "aiSummary": "钛媒体分析2026年中美创投资金流向、投资标的与退出环境。",
+      "credibilityScore": 75,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体钛媒体，主题具体但摘要缺少数据细节，属分析评论类报道"
+      "credibilityReason": "知名科技媒体，选题专业，但摘要简略缺少具体数据支撑。"
     },
     {
-      "title": "英伟达掏 2.9 亿美元，了结历时 8 年的挖矿显卡官司",
-      "link": "https://www.ithome.com/1/033/835.htm",
-      "pubDate": "Sat, 28 Nov 2026 05:20:45 GMT",
-      "contentSnippet": "IT之家 11 月 28 日消息，科技媒体 Tom's Hardware 昨日（11 月 27 日）发布博文，报道称英伟达同意支付 2.9 亿美元（IT之家注：现汇率约合 19.35 亿元人民币）和解金，以了结一起历时 8 年的证券集体诉讼。\n投资者指控该公司在 2018 年加密货币挖矿热潮期间，误导股东对其游戏业务收入中挖矿需求实际占比的判断。英伟达在和解中并未承认存在不当行为。\nIT之家援引博文介绍，2017 年至 2018 年是加密货币挖矿最为猖獗的时期之一。大量黄牛抢购 2017 年初发布的 Pascal 架构 GTX 1000 系列显卡，零售游戏显卡一度十分紧缺。同年，英伟达还推出了",
+      "title": "袁记水饺IPO：饺子是面子，供应链才是里子",
+      "link": "https://www.tmtpost.com/8221663.html",
+      "pubDate": "Sun, 29 Nov 2026 11:42:35 +0800",
+      "contentSnippet": "供应链上发大财",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体分析袁记水饺IPO，指出供应链是其核心价值。",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体钛媒体，内容聚焦商业模式分析，但摘要信息较简略，缺少具体数据支撑。"
+    },
+    {
+      "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+      "link": "https://www.ithome.com/1/034/034.htm",
+      "pubDate": "Sat, 28 Nov 2026 23:27:11 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。\n\nEmag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。\n特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。这家公司的负责人包括特斯拉德国的销售经理、一名美国机器人工程师，以及柏林超级工厂",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -254,10 +50,214 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "英伟达支付2.9亿美元和解历时8年的挖矿显卡证券集体诉讼",
+      "aiSummary": "特斯拉拟收购德国机床制造商Emag，以加强Optimus机器人供应链",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引Tom's Hardware报道，金额、时间、诉讼性质等细节具体，来源可追溯，表述客观中立"
+      "credibilityReason": "IT之家援引德国《商报》报道，有反垄断机构登记等具体细节，来源可追溯，但缺少交易金额等数据"
+    },
+    {
+      "title": "覆盖人口超 20 亿的印度电子政务平台 DIGIT 曝出严重 SQL 注入漏洞",
+      "link": "https://www.ithome.com/1/034/093.htm",
+      "pubDate": "Sun, 29 Nov 2026 06:08:55 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，当地时间 27 日，据外媒 The Register 报道，印度免费的电子政务平台 DIGIT 曝出严重 SQL 注入漏洞，多家使用该平台的机构需要尽快安装安全补丁，以保护 20 亿名公民免于风险。\nDIGIT 是一套模块化电子政务服务平台，提供身份验证、支付收取等基础功能。第三方开发者也可以自行开发 DIGIT 模块，目前已有大量开发者参与其中，推出了涵盖出生和死亡证明管理、税费征收、水处理厂运营等不同用途的扩展模块。\nDIGIT 在印度政府体系中应用广泛，全国所有邦和中央直辖区政府均已采用该平台，使用者还包括超过 20000 个地方政府机构。\n印度也在向海",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "印度电子政务平台DIGIT曝严重SQL注入漏洞，影响超20亿人口",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引The Register报道，信息具体含平台细节和影响范围，但缺少漏洞技术细节和官方回应"
+    },
+    {
+      "title": "奇瑞捷豹路虎神行者 8 汽车 12 月金融权益公布：2 年 24 期 0 利息，首付 9.99 万元起",
+      "link": "https://www.ithome.com/1/034/092.htm",
+      "pubDate": "Sun, 29 Nov 2026 06:00:16 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，在 2026 广州车展上，由奇瑞 × 捷豹路虎合作打造的 FREELANDER 神行者品牌公布了神行者 8 的 12 月金融权益。\n\n下述权益二选一：\n\n首付 9.99 万元起，2 年 0 息，20 万定额贷\n\n5,000 元保险补贴\n\n\n据IT之家此前报道，奇瑞捷豹路虎神行者 8 已于今年 9 月 3 日晚上市，权益价 28.99 万-37.99 万元。该车官宣上市 12 小时，大定突破 5000 台。五座版已于 10 月 31 日正式开启交付，标配华为 ADS 5。\n该车设计语言延续 Concept 97 概念车风格，以硬朗大气的造型、简洁有力的车身线条，",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "奇瑞捷豹路虎神行者8公布12月金融权益，首付9.99万起享2年0息",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息具体含价格、权益细节及上市数据，来源明确"
+    },
+    {
+      "title": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试",
+      "link": "https://www.ithome.com/1/034/091.htm",
+      "pubDate": "Sun, 29 Nov 2026 05:43:53 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，据B站 UP 主“Kingh-J”消息，《植物大战僵尸 2》制作组正测试鸿蒙版包体，现向官方群成员发起招募，预计将在 12 月中下旬进行稳定性测试。\n\n\n本次测试面向鸿蒙设备招募，iOS、安卓端无法参与；\n\n名额有限，并非报名就有资格，将会选取合适样本发放，如果筛选通过，将会有制作组工作人员联系你填写的 QQ 号（通过官方群私聊）及邮箱，请保持通讯畅通；\n\n由于是稳定性测试，希望多多观察不同机型的表现效果，鼓励各类鸿蒙机型报名，非常感谢大家的参与。\n\n\n\n据IT之家此前报道，2024 年 2 月，拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应用开发，该应用基于",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "《植物大战僵尸2》制作组正测试鸿蒙版包体，预计12月开启稳定性测试",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息具体含招募细节，但原始出处为B站UP主，非官方直接发布"
+    },
+    {
+      "title": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展",
+      "link": "https://www.ithome.com/1/034/089.htm",
+      "pubDate": "Sun, 29 Nov 2026 05:29:55 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，据央视军事报道，今天，空警-500A 飞抵珠海。空警-500A 飞机是我国自主研制的中型预警机，主要担负空中巡逻警戒及指挥控制任务。\n与空警-500 飞机相比，空警-500A 在预警指挥、远程远海作战等方面的效能有显著提升。\n\nIT之家查询获悉，空警-500A 是中国以运-9 飞机为平台研制的中型预警指挥机，采用背负圆盘式相控阵预警雷达布局，配备数字阵列雷达技术及国产化信息系统，具备全天候空中预警与指挥控制能力，被称作是空中“千里眼”。\n该机型通过加装受油管实现与运油-20 的空中加油对接，空中加油后最大航程可达 1 万公里以上，留空时间达 10 小时。相比前",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "我国自主研制的中型预警机空警-500A飞抵珠海，将亮相中国航展",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转载央视军事报道，含具体技术细节与数据，来源权威，内容客观"
+    },
+    {
+      "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+      "link": "https://www.tmtpost.com/8219944.html",
+      "pubDate": "Sun, 29 Nov 2026 13:15:30 +0800",
+      "contentSnippet": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "德佑湿厕纸市占率四成、年销十亿包，母公司逸祥科技启动IPO冲刺A股",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "钛媒体为知名科技媒体，报道含市占率、销量、融资方等具体数据，信息可核验，但细节略简"
+    },
+    {
+      "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+      "link": "https://www.tmtpost.com/8221620.html",
+      "pubDate": "Sun, 29 Nov 2026 13:15:15 +0800",
+      "contentSnippet": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "美团2026年三季报营收扭亏增21.6%，外卖业务迎拐点",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "钛媒体为知名科技媒体，财报数据具体，但摘要仅引资本支出表述，缺乏原始财报链接"
+    },
+    {
+      "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
+      "link": "https://www.ithome.com/1/034/088.htm",
+      "pubDate": "Sun, 29 Nov 2026 05:00:08 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。\n这名知情人士称，三星计划在拉斯维加斯举办的国际消费电子展上展出该机器人。人形机器人赛道如今竞争日趋激烈，参与者包括宇树科技、特斯拉，以及现代集团旗下的波士顿动力。\n早在今年 7 月，三星就成立了机器人体验事业部（RX），该部门直接向联席 CEO 卢泰文（TM Roh）汇报，统筹机器人研发、长期战略和商业化落地，本次新品发布正是该部门成立之后的重要动作。\n知情人士介绍，周四这场演示在三星位于首尔的机器人研发中",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "三星向董事会展示人形机器人原型，计划明年1月CES公开亮相。",
+      "credibilityScore": 78,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家转引路透社知情人士，信息具体但依赖匿名信源，缺乏官方确认。"
+    },
+    {
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "link": "https://www.qbitai.com/2026/11/513654.html",
+      "pubDate": "Sun, 29 Nov 2026 04:53:48 +0000",
+      "contentSnippet": "",
+      "sourceName": "量子位",
+      "sourceWeight": 80,
+      "allSources": [
+        "量子位"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "量子位报道机器人采用三折叠设计，计划明年量产进入家庭。",
+      "credibilityScore": 55,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，但正文缺失，仅有标题，缺少技术细节和数据支撑，信息不完整。"
+    },
+    {
+      "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
+      "link": "https://www.ithome.com/1/034/087.htm",
+      "pubDate": "Sun, 29 Nov 2026 04:42:43 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。\n这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了全面现代化改造。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。\n\n项目开发者为 heather.masonn，目标是在不要求玩家额外安装多个独立社区模组的情况下，解决《寂静岭 3》原版 PC 移植版的技术",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "玩家自制《寂静岭3：决定版》发布，支持光追DLSS等现代技术",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家引用Wccftech报道，技术细节具体，但属粉丝项目且来源为二手编译"
+    },
+    {
+      "title": "一箭四星：长征六号丙遥三运载火箭发射成功",
+      "link": "https://www.ithome.com/1/034/086.htm",
+      "pubDate": "Sun, 29 Nov 2026 04:34:35 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，据央视新闻报道，北京时间 2026 年 11 月 29 日 11 时 53 分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证 01 星、02 星，中科卫星 12 星、13 星共 4 颗卫星送入预定轨道，飞行试验任务取得圆满成功。\n\n此次任务是长征系列运载火箭的第 683 次飞行。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "长征六号丙遥三火箭在太原成功发射，一箭四星入轨。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家引央视新闻，时间地点火箭卫星及飞行次数具体，信息可核验。"
+    },
+    {
+      "title": "宝马重申不支持苹果 CarPlay Ultra：希望用户数据留在自家系统内保障安全",
+      "link": "https://www.ithome.com/1/034/084.htm",
+      "pubDate": "Sun, 29 Nov 2026 04:30:03 GMT",
+      "contentSnippet": "IT之家 11 月 29 日消息，宝马去年就明确表态，没有计划支持苹果的 CarPlay Ultra 平台，评价该平台“没有那么吸引人”。\n\n本周在一次新采访中，这家车企重申该决定，称背后核心考量是将用户数据留在企业内部，以此实现更高的安全性。\n2025 年 9 月的一场媒体活动上，宝马用户界面与用户体验开发高级副总裁斯特凡 · 杜拉赫（Stephan Durach）被问及 CarPlay Ultra 时说道：“就我目前看到的情况而言，它并没有那么亮眼。坦白说，我们拥有专属的屏幕硬件与显示方案，我坚信我们这套方案功能要强得多。”\n苹果原本也没有把宝马列为 CarPlay Ultra 合作厂商，",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "宝马重申不支持苹果CarPlay Ultra，称核心考量是保障用户数据安全",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，报道引用宝马高管具体表态，信息有出处，逻辑清晰"
+    },
+    {
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "link": "https://www.qbitai.com/2026/11/513642.html",
+      "pubDate": "Sun, 29 Nov 2026 04:23:23 +0000",
+      "contentSnippet": "让安全训练持续获得新的挑战与反馈",
+      "sourceName": "量子位",
+      "sourceWeight": 80,
+      "allSources": [
+        "量子位"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "360与北大研究揭示安全训练成功率虚高，ACL'26论文点破刷分现状",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "量子位为知名AI媒体，有学术会议背书，但正文摘要过简，缺少数据细节与原始链接"
     }
   ]
 }
