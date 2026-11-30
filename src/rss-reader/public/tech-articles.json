@@ -1,48 +1,14 @@
 {
-  "generatedAt": "2026-11-29T06:30:57.672Z",
+  "generatedAt": "2026-11-30T07:11:59.426Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "2026中美创投：狂热与冷酷",
-      "link": "https://www.tmtpost.com/8221624.html",
-      "pubDate": "Sun, 29 Nov 2026 13:14:53 +0800",
-      "contentSnippet": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析2026年中美创投资金流向、投资标的与退出环境。",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体，选题专业，但摘要简略缺少具体数据支撑。"
-    },
-    {
-      "title": "袁记水饺IPO：饺子是面子，供应链才是里子",
-      "link": "https://www.tmtpost.com/8221663.html",
-      "pubDate": "Sun, 29 Nov 2026 11:42:35 +0800",
-      "contentSnippet": "供应链上发大财",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析袁记水饺IPO，指出供应链是其核心价值。",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体钛媒体，内容聚焦商业模式分析，但摘要信息较简略，缺少具体数据支撑。"
-    },
-    {
-      "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
-      "link": "https://www.ithome.com/1/034/034.htm",
-      "pubDate": "Sat, 28 Nov 2026 23:27:11 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。\n\nEmag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。\n特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。这家公司的负责人包括特斯拉德国的销售经理、一名美国机器人工程师，以及柏林超级工厂",
+      "title": "特朗普称正推进立法，让好莱坞影视制作回流美国",
+      "link": "https://www.ithome.com/1/034/428.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:50:22 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，据路透社报道，美国总统特朗普当地时间周日表示，他正在推进相关立法，把电影、电视剧以及其他娱乐内容的制作业务带回美国本土，意在降低好莱坞对海外制作基地日益增长的依赖。\n加拿大、英国、澳大利亚等国推出了优厚的税收减免政策，吸引好莱坞大片和剧集前往当地拍摄，这类海外制片的趋势持续升温。\n特朗普在真实社交平台发文称：“正全力推进立法，让电影、电视和娱乐制作业务回归其应属之地美国。”\n\nIT之家注意到，特朗普曾在 2025 年 9 月提出，对所有海外制作后引进美国的影片征收 100% 关税。从周日这条发文来看，尚不清楚他此次所说的立法是否还是指这项关税方案。\n美国多个影",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -50,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "特斯拉拟收购德国机床制造商Emag，以加强Optimus机器人供应链",
-      "credibilityScore": 85,
+      "aiSummary": "特朗普称推进立法让影视制作回流美国，细节尚不明确",
+      "credibilityScore": 75,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引德国《商报》报道，有反垄断机构登记等具体细节，来源可追溯，但缺少交易金额等数据"
+      "credibilityReason": "IT之家引路透社报道，有具体出处和背景，但立法细节不明，属政策表态类新闻"
     },
     {
-      "title": "覆盖人口超 20 亿的印度电子政务平台 DIGIT 曝出严重 SQL 注入漏洞",
-      "link": "https://www.ithome.com/1/034/093.htm",
-      "pubDate": "Sun, 29 Nov 2026 06:08:55 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，当地时间 27 日，据外媒 The Register 报道，印度免费的电子政务平台 DIGIT 曝出严重 SQL 注入漏洞，多家使用该平台的机构需要尽快安装安全补丁，以保护 20 亿名公民免于风险。\nDIGIT 是一套模块化电子政务服务平台，提供身份验证、支付收取等基础功能。第三方开发者也可以自行开发 DIGIT 模块，目前已有大量开发者参与其中，推出了涵盖出生和死亡证明管理、税费征收、水处理厂运营等不同用途的扩展模块。\nDIGIT 在印度政府体系中应用广泛，全国所有邦和中央直辖区政府均已采用该平台，使用者还包括超过 20000 个地方政府机构。\n印度也在向海",
+      "title": "曝韩国考虑延长互联网日志保存期限至 1 年，旨在打击 AI 作弊行为",
+      "link": "https://www.ithome.com/1/034/432.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:57:30 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，据韩媒 Etnews 今天报道，韩国政府正在研究修法，意图将互联网日志记录的保存期限由 3 个月延长至 1 年，希望通过此举查处更多 AI 作弊行为。\n\n据政府部门及通信行业消息，韩国科学技术情报通信部正在研究修订《通信秘密保护法实施令》，以制定防范利用 AI 进行高考作弊的措施。\n据悉，此次讨论的核心是延长该法案 41 条规定的通信事实确认资料保存期限。在利用 AI 请求解答试题的过程中，系统会留下互联网日志记录。政府希望将这类记录的保存期限，从目前的 3 个月延长至 1 年。韩国政府已经和韩国三大电信运营商负责人讨论了目前的记录保存情况，以及修法可能带来的",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -67,67 +33,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "印度电子政务平台DIGIT曝严重SQL注入漏洞，影响超20亿人口",
+      "aiSummary": "韩国拟修法将互联网日志保存期从3个月延至1年，以打击AI高考作弊",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家引述韩媒Etnews，信息具体含法条与部门，但缺官方原文及细节，属可信报道"
+    },
+    {
+      "title": "臻驱科技：营收暴涨累计亏超10亿，主产品曾亏本销售，产能利用率偏低仍拟募资扩产",
+      "link": "https://www.tmtpost.com/8216846.html",
+      "pubDate": "Mon, 30 Nov 2026 14:57:21 +0800",
+      "contentSnippet": "臻驱科技能成功港股上市吗？",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体报道臻驱科技营收暴涨但累计亏损超10亿，主产品曾亏本销售且产能利用率偏低仍拟募资扩产。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引The Register报道，信息具体含平台细节和影响范围，但缺少漏洞技术细节和官方回应"
+      "credibilityReason": "来源为知名科技媒体钛媒体，内容含具体财务数据与业务细节，逻辑清晰，但正文摘要过简，缺少原始出处引用。"
     },
     {
-      "title": "奇瑞捷豹路虎神行者 8 汽车 12 月金融权益公布：2 年 24 期 0 利息，首付 9.99 万元起",
-      "link": "https://www.ithome.com/1/034/092.htm",
-      "pubDate": "Sun, 29 Nov 2026 06:00:16 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，在 2026 广州车展上，由奇瑞 × 捷豹路虎合作打造的 FREELANDER 神行者品牌公布了神行者 8 的 12 月金融权益。\n\n下述权益二选一：\n\n首付 9.99 万元起，2 年 0 息，20 万定额贷\n\n5,000 元保险补贴\n\n\n据IT之家此前报道，奇瑞捷豹路虎神行者 8 已于今年 9 月 3 日晚上市，权益价 28.99 万-37.99 万元。该车官宣上市 12 小时，大定突破 5000 台。五座版已于 10 月 31 日正式开启交付，标配华为 ADS 5。\n该车设计语言延续 Concept 97 概念车风格，以硬朗大气的造型、简洁有力的车身线条，",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "奇瑞捷豹路虎神行者8公布12月金融权益，首付9.99万起享2年0息",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息具体含价格、权益细节及上市数据，来源明确"
-    },
-    {
-      "title": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试",
-      "link": "https://www.ithome.com/1/034/091.htm",
-      "pubDate": "Sun, 29 Nov 2026 05:43:53 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，据B站 UP 主“Kingh-J”消息，《植物大战僵尸 2》制作组正测试鸿蒙版包体，现向官方群成员发起招募，预计将在 12 月中下旬进行稳定性测试。\n\n\n本次测试面向鸿蒙设备招募，iOS、安卓端无法参与；\n\n名额有限，并非报名就有资格，将会选取合适样本发放，如果筛选通过，将会有制作组工作人员联系你填写的 QQ 号（通过官方群私聊）及邮箱，请保持通讯畅通；\n\n由于是稳定性测试，希望多多观察不同机型的表现效果，鼓励各类鸿蒙机型报名，非常感谢大家的参与。\n\n\n\n据IT之家此前报道，2024 年 2 月，拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应用开发，该应用基于",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《植物大战僵尸2》制作组正测试鸿蒙版包体，预计12月开启稳定性测试",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息具体含招募细节，但原始出处为B站UP主，非官方直接发布"
-    },
-    {
-      "title": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展",
-      "link": "https://www.ithome.com/1/034/089.htm",
-      "pubDate": "Sun, 29 Nov 2026 05:29:55 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，据央视军事报道，今天，空警-500A 飞抵珠海。空警-500A 飞机是我国自主研制的中型预警机，主要担负空中巡逻警戒及指挥控制任务。\n与空警-500 飞机相比，空警-500A 在预警指挥、远程远海作战等方面的效能有显著提升。\n\nIT之家查询获悉，空警-500A 是中国以运-9 飞机为平台研制的中型预警指挥机，采用背负圆盘式相控阵预警雷达布局，配备数字阵列雷达技术及国产化信息系统，具备全天候空中预警与指挥控制能力，被称作是空中“千里眼”。\n该机型通过加装受油管实现与运油-20 的空中加油对接，空中加油后最大航程可达 1 万公里以上，留空时间达 10 小时。相比前",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "我国自主研制的中型预警机空警-500A飞抵珠海，将亮相中国航展",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家转载央视军事报道，含具体技术细节与数据，来源权威，内容客观"
-    },
-    {
-      "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
-      "link": "https://www.tmtpost.com/8219944.html",
-      "pubDate": "Sun, 29 Nov 2026 13:15:30 +0800",
-      "contentSnippet": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+      "title": "粤十控股：营收狂飙但账面巨亏近20亿，冷链主业毛利率不足3%",
+      "link": "https://www.tmtpost.com/8216855.html",
+      "pubDate": "Mon, 30 Nov 2026 14:55:06 +0800",
+      "contentSnippet": "笔者注意到，报告期内，粤十控股营收快速扩张，但利润表现波动剧烈。2023年至2026年4月，公司三年零4个月合计亏损19.76亿元，自成立八年累计亏损接近20亿元，而大额亏损主要源于金融负债公允价值变动影响，剔除该因素后，公司主营业务层面已实现盈利。",
       "sourceName": "钛媒体",
       "sourceWeight": 82,
       "allSources": [
@@ -135,33 +67,84 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "德佑湿厕纸市占率四成、年销十亿包，母公司逸祥科技启动IPO冲刺A股",
+      "aiSummary": "粤十控股营收扩张但累计亏损近20亿，主因金融负债公允价值变动，冷链主业毛利率不足3%。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "钛媒体为知名科技媒体，报道含市占率、销量、融资方等具体数据，信息可核验，但细节略简"
+      "credibilityReason": "钛媒体为知名科技财经媒体，报道含具体财务数据和时间区间，逻辑清晰，但缺少原始财报引用链接。"
     },
     {
-      "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
-      "link": "https://www.tmtpost.com/8221620.html",
-      "pubDate": "Sun, 29 Nov 2026 13:15:15 +0800",
-      "contentSnippet": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
+      "title": "消息称华为 Pura X View 阔直板手机出货量突破 150 万台",
+      "link": "https://www.ithome.com/1/034/431.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:54:20 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，据界面新闻消息，截止 11 月 29 日，华为 Pura X View 阔直板手机出货量突破 150 万台。\n\n博主 @数码闲聊站 曾在 10 月透露，该机为今年势头最猛的国产旗舰，实销均价 7000 元左右，其中约 30％用户来自苹果用户。\n据IT之家此前报道，华为 Pura X View 于 9 月 9 日开启首销，搭载麒麟 9030S 处理器，售价 5999 元起。\n\n12GB + 256GB：5999 元\n\n12GB + 512GB：6999 元\n\n12GB + 1TB：8499 元\n\n\n华为 Pura X View 阔直板手机搭载了一块 6.39 英",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "钛媒体"
+        "IT之家"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "美团2026年三季报营收扭亏增21.6%，外卖业务迎拐点",
+      "aiSummary": "华为Pura X View阔直板手机出货量突破150万台，均价约7000元。",
+      "credibilityScore": 72,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，引用界面新闻及博主数据，信息具体但缺乏官方确认。"
+    },
+    {
+      "title": "安森美在汽车领域深化与日企合作：获 Nidec 转换器合同、携手丰田自动织机开发压缩机",
+      "link": "https://www.ithome.com/1/034/429.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:51:37 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，onsemi（安森美）当地时间今日宣布在汽车领域等领域深化与日本伙伴的合作。\n\n根据今日公告，安森美赢得一项设计胜利，Nidec Mobility 将在其开发的混合动力汽车转换器中采用安森美的 EliteSiC JFET 技术。该技术可带来系统级优化，从而实现更紧凑、更高效的功率转换。\n\n另一方面，丰田自动织机将与丰田汽车携手开发面向 xEV 热管理系统的电动压缩机。电气化意味着汽车系统的自身发热进一步提升，先进的热解决方案可提升司乘体验、延长电池寿命、保障车辆性能。安森美拥有包括智能功率模块 (IPM) 在内的先进功率半导体技术。\n\n此外，日本车企斯巴鲁于今",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "安森美获Nidec转换器合同，并与丰田自动织机合作开发电动压缩机",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体IT之家报道，基于安森美官方公告，技术细节具体，但正文摘要不完整"
+    },
+    {
+      "title": "荣耀 X90 Pro Max 更多信息曝光：约 7 英寸 1.5K 超大屏、高端设计大众化，暂定 12 月登场",
+      "link": "https://www.ithome.com/1/034/427.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:49:31 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，博主 @数码闲聊站 刚刚发文，曝光了荣耀 X90 Pro Max 手机的更多信息。\n\n6.96 / 7 英寸 1.5K 超大屏，13500mAh± 超大电池，90W 快充，常规中低端处理器，支持 N79 5G 频段，高端设计大众化，配色有幻夜黑 / 月影白 / 年年有鱼，暂定 12 月登场，定位长续航 + 耐用抗摔，行业最大电池\n\n有网友询问荣耀手机的电池是否会越做越大，博主表示：“会，下一款 Power 电池更大。”\n\n作为参考，荣耀 X80 Pro Max 手机已于今年 6 月 26 日开售。新机搭载第五代骁龙 6 移动平台、内置 11000mAh 荣耀最",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "荣耀X90 Pro Max曝光：7英寸1.5K屏、13500mAh电池，暂定12月发布",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "IT之家为知名科技媒体，但信息源自博主爆料，未经官方确认，细节具体但缺乏原始出处"
+    },
+    {
+      "title": "阿里发布 Qwen-Audio-3.1-Live 模型：支持边听边说边办事",
+      "link": "https://www.ithome.com/1/034/426.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:48:12 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，阿里今天（30 日）正式发布 Qwen-Audio-3.1-Live 模型。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容调整回应，让交流更自然、连贯。\nQwen-Audio-3.1-Live 支持前后台协作：作为语音前台，负责持续倾听、理解与回应；后台可由用户配置模型或接入已有业务执行系统，负责深入推理、查询和工具调用。配套的实时协作 Harness 通过任务管理、上下文衔接和音频处理协调前后台，让交流与执行同时推进。任务进行中，用户仍可补充条件、修改要求或取消任务，进展和结",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "阿里发布Qwen-Audio-3.1-Live全双工实时语音模型，支持边听边说边办事",
       "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "钛媒体为知名科技媒体，财报数据具体，但摘要仅引资本支出表述，缺乏原始财报链接"
+      "credibilityReason": "IT之家为知名科技媒体，内容含产品功能细节，但缺原始出处与数据支撑，技术描述偏宣传"
     },
     {
-      "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
-      "link": "https://www.ithome.com/1/034/088.htm",
-      "pubDate": "Sun, 29 Nov 2026 05:00:08 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。\n这名知情人士称，三星计划在拉斯维加斯举办的国际消费电子展上展出该机器人。人形机器人赛道如今竞争日趋激烈，参与者包括宇树科技、特斯拉，以及现代集团旗下的波士顿动力。\n早在今年 7 月，三星就成立了机器人体验事业部（RX），该部门直接向联席 CEO 卢泰文（TM Roh）汇报，统筹机器人研发、长期战略和商业化落地，本次新品发布正是该部门成立之后的重要动作。\n知情人士介绍，周四这场演示在三星位于首尔的机器人研发中",
+      "title": "匿名模型 HungerG 现身 Qoder，实为阶跃星辰 Step5 早期版本",
+      "link": "https://www.ithome.com/1/034/425.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:46:06 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，一款名为 HungerG 的匿名模型近日现身阿里 Qoder 平台。而 Qoder 今日表示，这款模型来自阶跃星辰，是 Step 5 的早期版本。\nIT之家注意到，该模型将在今晚 24:00 结束限时免费体验。明天之前，Qoder 和 Qoder IDE 模型列表里依然显示为 HungerG，继续按 0x 免费开放。\n此外，阶跃星辰今天在海外社交媒体发布一则预热视频，明确指向“HungerG”，并宣称 Step 5 即将到来。\n\n不过截至目前，阶跃星辰并未公布这款模型的正式上线时间。",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -169,33 +152,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "三星向董事会展示人形机器人原型，计划明年1月CES公开亮相。",
+      "aiSummary": "匿名模型HungerG现身阿里Qoder，实为阶跃星辰Step5早期版本",
       "credibilityScore": 78,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家转引路透社知情人士，信息具体但依赖匿名信源，缺乏官方确认。"
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "IT之家为知名科技媒体，信息具体含平台、时间、官方回应，但缺原始链接和官方公告细节"
     },
     {
-      "title": "机器人也有“三折叠”了！明年量产进家庭",
-      "link": "https://www.qbitai.com/2026/11/513654.html",
-      "pubDate": "Sun, 29 Nov 2026 04:53:48 +0000",
-      "contentSnippet": "",
-      "sourceName": "量子位",
-      "sourceWeight": 80,
-      "allSources": [
-        "量子位"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "量子位报道机器人采用三折叠设计，计划明年量产进入家庭。",
-      "credibilityScore": 55,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但正文缺失，仅有标题，缺少技术细节和数据支撑，信息不完整。"
-    },
-    {
-      "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
-      "link": "https://www.ithome.com/1/034/087.htm",
-      "pubDate": "Sun, 29 Nov 2026 04:42:43 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。\n这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了全面现代化改造。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。\n\n项目开发者为 heather.masonn，目标是在不要求玩家额外安装多个独立社区模组的情况下，解决《寂静岭 3》原版 PC 移植版的技术",
+      "title": "深光影像 AF 18mm F2.2 M43 镜头开售，699 元",
+      "link": "https://www.ithome.com/1/034/424.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:43:43 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，深光影像今日推出 AF 18mm F2.2 M43 镜头，售价 699 元。\n\n这款镜头采用金属镜身，重约 106g，尺寸为 28mm × 66mm，最近对焦距离 0.18m；光学结构为 6 组 8 片，搭载 1 枚 ED 低色散镜片、4 枚高折射率镜片，采用 9 枚光圈叶片设计，搭载 STM 静音马达。\n\nIT之家附这款镜头主要参数：\n\n京东 SGIMAGE 深光 AF18mm F2.2 M43 卡口 699 元直达链接",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -203,16 +169,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "玩家自制《寂静岭3：决定版》发布，支持光追DLSS等现代技术",
-      "credibilityScore": 75,
+      "aiSummary": "深光影像推出AF 18mm F2.2 M43镜头，售价699元，重106g。",
+      "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家引用Wccftech报道，技术细节具体，但属粉丝项目且来源为二手编译"
+      "credibilityReason": "IT之家为知名科技媒体，参数详实具体，含光学结构与售价，但缺少官方原始出处链接。"
     },
     {
-      "title": "一箭四星：长征六号丙遥三运载火箭发射成功",
-      "link": "https://www.ithome.com/1/034/086.htm",
-      "pubDate": "Sun, 29 Nov 2026 04:34:35 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，据央视新闻报道，北京时间 2026 年 11 月 29 日 11 时 53 分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证 01 星、02 星，中科卫星 12 星、13 星共 4 颗卫星送入预定轨道，飞行试验任务取得圆满成功。\n\n此次任务是长征系列运载火箭的第 683 次飞行。",
+      "title": "交通运输部：明年邮轮无目的地海上游有望实现常态化运营",
+      "link": "https://www.ithome.com/1/034/422.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:34:54 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，在今天（30 日）的交通运输部举行 11 月例行新闻发布会上，交通运输部新闻发言人田华介绍了 1—10 月交通运输经济运行情况，并回答记者提问。\n发布会上，交通运输部相关负责人介绍，今年以来，多地先后落地邮轮无目的地海上游试点。从试点结果来看，旅客对邮轮产品和服务评价良好。明年邮轮无目的地海上游有望实现常态化运营。\nIT之家从新闻发布会文字实录获悉，近日，我国第二艘国产大型豪华邮轮“爱达 · 花城号”交付投用，明年 2 月将在广州开展无目的地海上游试点航次，这也是广州的第一个无目的地海上游试点航次。预计明年，邮轮无目的地海上游将基本实现常态化运营。下一步，交通",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -220,16 +186,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "长征六号丙遥三火箭在太原成功发射，一箭四星入轨。",
+      "aiSummary": "交通运输部称明年邮轮无目的地海上游有望常态化运营",
       "credibilityScore": 88,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家引央视新闻，时间地点火箭卫星及飞行次数具体，信息可核验。"
+      "credibilityReason": "来源为IT之家，引述交通运输部例行发布会实录，信息具体且有官方出处"
     },
     {
-      "title": "宝马重申不支持苹果 CarPlay Ultra：希望用户数据留在自家系统内保障安全",
-      "link": "https://www.ithome.com/1/034/084.htm",
-      "pubDate": "Sun, 29 Nov 2026 04:30:03 GMT",
-      "contentSnippet": "IT之家 11 月 29 日消息，宝马去年就明确表态，没有计划支持苹果的 CarPlay Ultra 平台，评价该平台“没有那么吸引人”。\n\n本周在一次新采访中，这家车企重申该决定，称背后核心考量是将用户数据留在企业内部，以此实现更高的安全性。\n2025 年 9 月的一场媒体活动上，宝马用户界面与用户体验开发高级副总裁斯特凡 · 杜拉赫（Stephan Durach）被问及 CarPlay Ultra 时说道：“就我目前看到的情况而言，它并没有那么亮眼。坦白说，我们拥有专属的屏幕硬件与显示方案，我坚信我们这套方案功能要强得多。”\n苹果原本也没有把宝马列为 CarPlay Ultra 合作厂商，",
+      "title": "台积电公布先进工艺路线图：2nm 家族将长期服役，A16 主打 AI 芯片",
+      "link": "https://www.ithome.com/1/034/421.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:34:23 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，台积电在慕尼黑举办的开放创新平台论坛上公布了工艺路线图，这是该活动首次在慕尼黑举办。路线图显示，2 纳米工艺系列将持续存在很长一段时间。\n\n根据 ComputerBase 的报道，大部分客户预计会先停留在 N2P，升级到 N2U 之后，再转向 A14 工艺。N2U 属于 2nm 工艺的最后一次优化版本，计划 2028 年推出。\n台积电给出的数据是，同等功耗下，N2U 相比 N2P 性能提升约 4%；同等性能下，功耗降低约 10%，类似英特尔 18A-P 对于 18A 的优化升级。消息称 N2U 可以兼容 N2P 的设计，芯片厂商迁移方案不需要大规模重新设计。在",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -237,27 +203,61 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "宝马重申不支持苹果CarPlay Ultra，称核心考量是保障用户数据安全",
+      "aiSummary": "台积电公布路线图：2nm家族长期服役，N2U计划2028年推出，A16主打AI芯片。",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，报道引用宝马高管具体表态，信息有出处，逻辑清晰"
+      "credibilityReason": "IT之家为知名科技媒体，引用ComputerBase报道及台积电官方论坛数据，信息具体但非一手来源。"
     },
     {
-      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-      "link": "https://www.qbitai.com/2026/11/513642.html",
-      "pubDate": "Sun, 29 Nov 2026 04:23:23 +0000",
-      "contentSnippet": "让安全训练持续获得新的挑战与反馈",
-      "sourceName": "量子位",
-      "sourceWeight": 80,
+      "title": "酷凛雪界 DX360 WOOD 液冷散热器上市：短管 + 实木饰板，到手价 499 元",
+      "link": "https://www.ithome.com/1/034/420.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:30:19 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，ID-COOLING（酷凛）现已启动处理器液冷散热器雪界 DX360 WOOD 的电商平台销售。其采用短管设计，冷头覆盖胡桃木格栅装饰板，为 PC 带来更多美感，到手价 499 元。\n\n雪界 DX360 WOOD 拥有 350W 的设计解热能力。其基于 ID-COOLING 新一代 V8 陶瓷轴承水泵，转速 2800RPM，效率提升 15%；搭配 54mm 超厚双室铝制冷排；预装 AM-120-K 闭环电机风扇；进出水口采用万向节设计。\n\n其兼容英特尔 Socket V / H 与 AMD Socket AM5 / AM4 平台，享受 5 年质保。\n京东酷凛",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "量子位"
+        "IT之家"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "360与北大研究揭示安全训练成功率虚高，ACL'26论文点破刷分现状",
-      "credibilityScore": 78,
+      "aiSummary": "酷凛雪界DX360 WOOD液冷散热器上市，短管实木饰板，到手价499元。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，报道含具体技术参数、兼容平台与价格，信息详实且逻辑清晰。"
+    },
+    {
+      "title": "技嘉带来 AORUS K1 GEN2 机械键盘：全配列单模",
+      "link": "https://www.ithome.com/1/034/419.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:30:03 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，技嘉 (GIGABYTE) 现已在其官网上线 AORUS K1 GEN2 键盘。其基于机械触点式轴体开关，采用全配列设计，支持 USB-C 有线单模（键线分离）1000Hz 回报率连接。\n\n该键盘并无过多特别之处，搭载 50M 耐久 4.0mm 键程的线性红轴，配套 PBT 材质双色注塑工艺键帽，集成 8-bit 单键 ARGB 背光。\n\n其默认拥有 6° 的倾角，可配置为 10°；机身背部设有耳机线理线槽；可板载存储 5 组配置文件；支持网页驱动；具备 SOCD 高级输入功能。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "技嘉上线AORUS K1 GEN2全配列有线机械键盘，支持1000Hz回报率。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息具体含轴体、键帽、回报率等细节，源自官网。"
+    },
+    {
+      "title": "消息称追觅业务已接近停摆两个月，员工“按时来到公司，但不知道能做什么工作”",
+      "link": "https://www.ithome.com/1/034/417.htm",
+      "pubDate": "Mon, 30 Nov 2026 06:28:52 GMT",
+      "contentSnippet": "IT之家 11 月 30 日消息，据“极浪 NEXT”报道，截至 11 月（本月），追觅业务已经接近停摆两个月，没有足够的资金和货。“等待”已经成为追觅办公室里的日常，一些员工按时来到公司，也不知道还能做点什么工作。\n报道称，为了稳固公司运转，追觅 HR 只能用上更强制的考核手段，“甚至会调出监控，确认一个人早上究竟到了指定工位，还是去了离家更近的另一处办公室”。\n不过最近，追觅办公室里也流传着另一种消息：地方资金可能参与协调，如果钱能及时到位，部分业务最快就可以本周内复工。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "追觅业务被曝接近停摆两个月，员工无事可做，资金短缺待解",
+      "credibilityScore": 65,
       "credibilityLevel": "medium",
-      "credibilityReason": "量子位为知名AI媒体，有学术会议背书，但正文摘要过简，缺少数据细节与原始链接"
+      "credibilityReason": "IT之家为知名科技媒体，但核心信息源自单一自媒体'极浪NEXT'，缺乏官方回应与数据佐证"
     }
   ]
 }
