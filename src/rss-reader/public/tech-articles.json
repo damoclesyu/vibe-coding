@@ -1,65 +1,31 @@
 {
-  "generatedAt": "2026-12-01T15:08:41.819Z",
+  "generatedAt": "2026-12-02T20:51:22.355Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "中餐进入非遗名单",
-      "link": "https://www.solidot.org/story?sid=86042",
-      "pubDate": "Tue, 01 Dec 2026 20:51:43 +0800",
-      "contentSnippet": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
+      "title": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络",
+      "link": "https://www.ithome.com/1/035/998.htm",
+      "pubDate": "Wed, 02 Dec 2026 13:37:24 GMT",
+      "contentSnippet": "IT之家 12 月 2 日消息，OPPO 现已在海外市场推出 Pad 6 F 平板电脑，采用 12.6 英寸屏幕，支持 4G 网络，售价暂未公布。\n\n据IT之家了解，这款平板配备一块 12.6 英寸 LCD 屏幕，分辨率为 2400*1600，支持 90Hz 刷新率，峰值亮度 720nits。\n规格方面，该平板搭载联发科 Helio G200-Ultra 芯片，配备 6GB LPDDR4X 内存和 256GB UFS 2.2 存储空间。\n影像方面，OPPO Pad 6 F 前置 500 万像素摄像头，后置 800 万像素摄像头。其内置一块 11000mAh 电池，支持最高 45W 有线充电。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "Solidot"
+        "IT之家"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "中餐列入联合国教科文组织人类非物质文化遗产代表作名录，中国非遗总数世界第一。",
+      "aiSummary": "OPPO海外发布Pad 6 F平板，配12.6英寸90Hz屏和4G网络。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "Solidot为知名科技媒体，报道引述官方评审结果和具体数据，信息详实，但非科技类新闻。"
+      "credibilityReason": "IT之家为知名科技媒体，规格参数具体详实，但售价未公布且缺少官方来源链接。"
     },
     {
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "link": "https://www.qbitai.com/2026/12/514071.html",
-      "pubDate": "Tue, 01 Dec 2026 03:45:57 +0000",
-      "contentSnippet": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-      "sourceName": "量子位",
-      "sourceWeight": 80,
-      "allSources": [
-        "量子位"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "亿脑万象工业大模型在联合国全球首发，推动物理AI进入制造业。",
-      "credibilityScore": 65,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体量子位，但内容简略，缺少技术细节、数据支撑及原始出处，首发场合表述需核实。"
-    },
-    {
-      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
-      "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
-      "pubDate": "Tue, 01 Dec 2026 15:02:17 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "微软杨一帆谈自进化智能体：从执行任务到发现问题，尚缺科研品味",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "InfoQ中文为知名技术媒体，专访微软研究员具专业性与原始出处，但正文摘要缺失细节"
-    },
-    {
-      "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-      "link": "https://www.ithome.com/1/035/372.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:56:23 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。\n\nJERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址，不涉及财务信息。\nJERA 强调，此次事故并没有影响其发电设施及电力供应业务。\nIT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。\n今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当劳",
+      "title": "韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+      "link": "https://www.ithome.com/1/035/946.htm",
+      "pubDate": "Wed, 02 Dec 2026 11:21:52 GMT",
+      "contentSnippet": "IT之家 12 月 2 日消息，据韩媒 The Elec 昨天报道，韩国工程院院长尹义俊近日在“韩国半导体产业生存的黄金时间及应对策略”论坛发表开幕致辞，他认为中国与韩国在 DRAM 与 NAND 领域的技术差距正在缩小，英伟达可能逐步掌握 HBM 的设计主导权。\n尹义俊认为，中国拥有庞大的资本和广阔的市场需求。并且在全球技术主导权竞争日益激烈、供应链持续重组的背景下，韩国半导体产业处在关键转折点。韩国捍卫现有竞争优势、开拓新市场的黄金窗口期最多只剩 2 至 3 年。\n该委员会指出，韩国半导体产业过度依赖存储芯片。存储芯片约占韩国半导体出口总额的 87%。三星电子和 SK 海力士合计占据全球约",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -67,185 +33,15 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "日本最大电力企业JERA遭黑客攻击，400余项数据被窃取",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体报道，信息具体含企业声明和数据细节，但缺少原始声明链接"
-    },
-    {
-      "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-      "link": "https://www.ithome.com/1/035/371.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:56:22 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。\n黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。\n他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。\n在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "黄仁勋向美国会书面否认Megaspeed向中国转运芯片，称英伟达遵守出口管制",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "IT之家为知名科技媒体，报道引用黄仁勋书面声明具体内容，但缺少原始文件链接及第三方核实"
-    },
-    {
-      "title": "任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售",
-      "link": "https://www.ithome.com/1/035/365.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:38:39 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，任天堂今日宣布，《星之卡比：跃然世界》游戏将于 2027 年 3 月 4 日正式发售，登陆 Switch 2 平台，数字版售价 69.99 美元（IT之家注：现汇率约合 466.7 元人民币）/8,980 日元（现汇率约合 374.8 元人民币）。\n\nIT之家了解到，《星之卡比：跃然世界》是《星之卡比》系列最新作，也是一款全新 3D 动作游戏。玩家可以在游戏内自由探索，利用卡比的复制能力和各种动作展开冒险。\n\n游戏中，卡比与一名神秘少女「塞蕾西亚」相遇，得知自己一直生活的、原以和平安宁的「噗噗噗之国」，实际上被一道巨大的墙壁包围。墙壁之外是一片荒废的世界，一股势",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "任天堂宣布《星之卡比：跃然世界》2027年3月4日登陆Switch 2，售价69.99美元",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息含具体日期、价格及游戏细节，但缺少官方新闻稿链接等原始出处"
-    },
-    {
-      "title": "Steam 一周游戏销量榜：《赛博朋克 2077》登顶全球，《荒野大镖客 2》国区称王",
-      "link": "https://www.ithome.com/1/035/358.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:31:45 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 11 月 24 日 - 2026 年 12 月 1 日，剔除免费游戏），《赛博朋克 2077》凭借 7 折优惠较上期暴涨 39 位登顶全球榜首。\n此前登顶的《EA SPORTS FC 27》本期下滑至第 5 名，《荒野大镖客：救赎 2》取代《双人成行》拿下国区榜首。\n全球榜单：\n\n赛博朋克 2077\n\n荒野大镖客：救赎 2\n\n永恒之塔 2\n\n战锤 40K：战争黎明 4\n\nEA SPORTS FC 27\n\nGTA 5 增强版\n\n使命召唤：现代战争 4\n\n黎明杀机\n\n博德之门 3\n\n007 初露锋芒",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "Steam新一周销量榜公布，《赛博朋克2077》七折促销登顶全球榜。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含榜单与折扣数据，但缺少Steam官方原始链接引用。"
-    },
-    {
-      "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
-      "link": "https://www.ithome.com/1/035/353.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:29:02 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，2026 年 11 月汽车销量 / 交付数据现已陆续公布。比亚迪单月销量重回 50 万辆，以 500,170 辆的成绩继续稳坐头把交椅；上汽集团凭 439,097 辆的销量位居亚军；吉利汽车控股则以 312,237 辆拿下第三。\n\n值得一提的是，零跑汽车实现了连续 5 个月月销超 10 万辆（11 月销量为 111,823 辆）的战果。小米汽车交付量延续上月势头，继续保持超 50,000 辆的水平。\n另外，“蔚小理”11 月分别交出 34,323 辆、60,041 辆、45,250 辆成绩。其中，小鹏创单月新高，同比猛增 63%。鸿蒙智行交付新车 38,343",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "2026年11月车企销量榜：比亚迪50万辆居首，小米超5万辆",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，数据具体且含多家车企明细，但缺少原始出处链接"
-    },
-    {
-      "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
-      "link": "https://www.ithome.com/1/035/352.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:28:56 GMT",
-      "contentSnippet": "科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。\n今日上下水版按下方步骤下单，仅需 799 元入手好价。\n\n先领 9 折券：点此领券\n\n点击下方卡片加购物车 1 件\n\n进入“京东购物”微信小程序 购物车实付 899 元\n\n小红书晒单返 100 元津贴后，低至 799 元：\n京东科沃斯 mini 2 扫地机器人上下水版加购物车 1 件直达链接\n跟正常尺寸扫拖机器人相比，此款体积较小，所以相同面积扫起来比较慢（例如 80m² 房子可清扫面积约 40m²，此机器人一般需 70~80 分钟能扫拖一次）。\n另外此机器人电池也比正常机器人小",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "科沃斯地宝mini2上下水版从2999元降至799元，IT之家报道促销信息。",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，促销信息具体含价格和步骤，但缺少官方确认和产品评测细节。"
-    },
-    {
-      "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-      "link": "https://www.ithome.com/1/035/348.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:27:20 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。\nIT之家了解到，奔驰和 Meta 将实现奔驰汽车与 Meta AI 眼镜之间的音频内容无缝传输，使导航提示和电话通话可直接通过眼镜播放，而媒体内容仍通过车内音响播放。\n奔驰表示，公司将成为首家将 Meta AI 眼镜直接整合至汽车数字化体验的汽车制造商。此次合作将依托奔驰 MB.OS 操作系统推进。\n此外，奔驰与 Meta 的合作关系可以追溯至 2025 年梅赛德斯一级方程式车队。",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "奔驰与Meta合作将AI眼镜整合至汽车，实现音频无缝传输。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体IT之家报道，信息具体含技术细节，但缺乏官方原始链接。"
-    },
-    {
-      "title": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元",
-      "link": "https://www.ithome.com/1/035/347.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:23:14 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元。\n京东 ANKER 安克 160W 胶囊桌面充电站 559 元直达链接\n\n该产品采用圆润胶囊造型，提供黑、白两种配色，表面触感细腻。产品含底座尺寸为 128×102.46×54.26mm，净重 653g。正面配备 2 英寸仰角设计彩屏，可实时显示各口功率，同时提供时钟样式、自定义屏保、日程提醒与每日首次唤醒随机动画功能。\n\n\n该机侧面配备一根 0.7 米 100W USB-C 线缆及一根 1 米 100W USB-C 线缆，背面提供 1",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "安克上架160W六合一胶囊桌面充电站，4C+2A带屏显时钟，售价559元",
+      "aiSummary": "韩国工程院院长称中韩存储芯片差距缩小，韩国优势窗口仅剩两三年",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数、尺寸、价格等细节具体，有京东上架依据"
+      "credibilityReason": "IT之家转引韩媒The Elec，引述具名院长及论坛发言，含出口占比等具体数据，来源可追溯"
     },
     {
-      "title": "小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起",
-      "link": "https://www.ithome.com/1/035/346.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:21:36 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，经用户反馈，小米 REDMI Turbo 5 系列今日开启新一轮价格调整。\n其中 Turbo 5 标准版：\n\n12GB+256GB 版本由首发价 1999 元升至 3299 元，\n\n16GB+256GB 由 2299 元升至 3599 元，\n\n12GB+512GB 由 2299 元升至 3799 元，\n\n16GB+512GB 由 2599 元升至 4099 元。\n\n相比 2026 年 1 月发布时的定价，四个版本累计上涨 1300 元至 1500 元。\n京东小米（MI）小米 REDMI Turbo 5 天玑 8500-Ultra 1.5K 阳光屏 6.59\" 黄",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "小米REDMI Turbo 5系列再调价，标准版累计涨幅达1300至1500元。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，价格数据具体且分版本列明，但来源为用户反馈，缺少官方公告佐证。"
-    },
-    {
-      "title": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性",
-      "link": "https://www.ithome.com/1/035/345.htm",
-      "pubDate": "Tue, 01 Dec 2026 14:18:58 GMT",
-      "contentSnippet": "IT之家 12 月 1 日消息，据科技媒体 The Verge 报道，《纽约时报》近日提醒旗下自由摄影师不要使用 Adobe Photoshop 2027，因为这款软件的部分功能会以用户无法察觉的方式，使用生成式 AI。\n过去几年，Adobe 一直在 Photoshop 及其他套件内加入大量 AI 工具。《纽约时报》在发给摄影师的邮件中提到，Photoshop 11 月更新新增了多项 AI 功能。\n真正的问题在于，Photoshop 2027 内的部分工具对生成式 AI 的标记非常混乱，例如早就有的自动选区工具，如今被归入 AI 工具范畴。如果摄影师使用了这些工具，就可能导致照片元数据打上 A",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《纽约时报》要求摄影师避免使用Photoshop 2027，因AI功能影响新闻真实性",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引The Verge报道，信息具体，涉及媒体政策与AI功能细节，来源较可靠"
-    },
-    {
-      "title": "猛禽能猎杀重达 20 公斤的成年狒狒",
-      "link": "https://www.solidot.org/story?sid=86044",
-      "pubDate": "Tue, 01 Dec 2026 22:17:12 +0800",
-      "contentSnippet": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
-      "allSources": [
-        "Solidot"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "研究称猛禽能猎杀超20公斤成年狒狒，刷新已知纪录",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，内容含具体数据与研究发现，但缺少原始论文出处及研究团队信息"
-    },
-    {
-      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
-      "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
-      "pubDate": "Tue, 01 Dec 2026 14:11:12 GMT",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 19:47:37 GMT",
       "contentSnippet": "点击查看原文>",
       "sourceName": "InfoQ中文",
       "sourceWeight": 78,
@@ -254,10 +50,215 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "中国中化事业部发布化工新材料大模型V1.0，首批上线四类科研智能体。",
-      "credibilityScore": 65,
+      "aiSummary": "InfoQ中文介绍Quick BI数据分析智能体的可靠工程实践",
+      "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名技术媒体InfoQ，但正文缺失，仅有标题摘要，信息简略，缺少技术细节与原始出处。"
+      "credibilityReason": "来源为知名技术媒体InfoQ，主题专业具体，但正文仅有跳转链接，缺少可核实细节"
+    },
+    {
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 19:27:38 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "生数科技开源Motubrain 2.0全家桶，含模型、真机数据及训练经验",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "InfoQ为知名技术媒体，标题信息具体，但正文缺失无法核实细节"
+    },
+    {
+      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 17:48:08 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "极客邦开放日探讨AI冲击下媒体的价值与必要性",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "InfoQ中文为知名技术媒体，但正文仅摘要无实质内容，信息有限"
+    },
+    {
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "link": "https://www.ithome.com/1/036/051.htm",
+      "pubDate": "Wed, 02 Dec 2026 17:16:49 GMT",
+      "contentSnippet": "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。\n\nGemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒。开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推理强度。在高思考模式下，该模型 Tau Voice v2 得分达 79.6%，前代 Gemini 3.8 Live 为 65.1%，在速度与推理质量间达到帕累托最",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家",
+        "Solidot"
+      ],
+      "coverageCount": 2,
+      "coverageBoost": 5,
+      "aiSummary": "谷歌发布Gemini 4 Live与Translate模型，延迟降至0.39秒并新增2000+语音",
+      "credibilityScore": 87,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家与Solidot，含具体延迟、得分等数据，但发布时间为未来且缺原始链接（多源覆盖 +5）"
+    },
+    {
+      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+      "link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 17:04:31 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "InfoQ推广AICon北京站，提供技术人年终总结的六个参考范例",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名技术媒体InfoQ，但内容为活动推广，缺乏技术细节和数据支撑"
+    },
+    {
+      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+      "link": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 16:22:45 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "阿里云刘伟光称AI Coding企业价值未充分释放，需放大器扩大空间",
+      "credibilityScore": 75,
+      "credibilityLevel": "medium",
+      "credibilityReason": "InfoQ为知名技术媒体，但正文缺失仅存摘要，信息有限，观点性内容为主"
+    },
+    {
+      "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+      "link": "https://www.ithome.com/1/036/049.htm",
+      "pubDate": "Wed, 02 Dec 2026 16:15:43 GMT",
+      "contentSnippet": "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。\n\n在视频简介和片尾，华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿。\n\n据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示，鸿蒙要走向世界，成为源自中国的全球性操作系统生态。\n最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿（截至 2026 年 12 月 2 日）。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "华为海外官宣HarmonyOS终端设备数突破1亿，生态物联网设备达14.8亿。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，引用华为官方视频及余承东讲话，数据具体，但缺少原始链接。"
+    },
+    {
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "link": "https://www.ithome.com/1/036/048.htm",
+      "pubDate": "Wed, 02 Dec 2026 15:55:58 GMT",
+      "contentSnippet": "IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。\n\n这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划。\n后续，Anthropic 将相关聊天内容及用户信息转交美国联邦调查局（FBI），随后 FBI 请求韩国警方协助调查。\n再然后，韩国警方根据 IP 地址等信息追踪到男子位于南杨州市的住所，并于 12 月 2 日上午约 11 时上门调查。根据通报，警方在屋内没有发现",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "韩国男子与Claude对话时扬言炸Anthropic总部，FBI通知韩警方调查",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引韩联社报道，事件细节具体、时间线清晰，有原始出处，但属转述报道"
+    },
+    {
+      "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+      "link": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 15:49:12 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "InfoQ报道DeepMind后训练负责人谈Gemini通过大规模实战反馈实现改进",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "知名技术媒体InfoQ，主题具体但正文缺失，标题含口语化倾向，信息完整性受限"
+    },
+    {
+      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+      "link": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 02 Dec 2026 15:43:45 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "影视飓风测试11个大模型调色能力，结果集体表现不佳",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "InfoQ为知名技术媒体，但正文缺失仅标题，信息具体度不足，需原文核实"
+    },
+    {
+      "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
+      "link": "https://www.ithome.com/1/036/047.htm",
+      "pubDate": "Wed, 02 Dec 2026 15:36:23 GMT",
+      "contentSnippet": "IT之家 12 月 2 日消息，在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。\n\n余承东提到，华为用了十二年时间，构筑鸿蒙操作系统核心技术的生存底线。鸿蒙第一个打通手机、平板和电脑等跨终端设备，也打通了移动互联网和物联网设备，给了世界一个新的选择。\n余承东还在会上重申，鸿蒙生态建设是一场没有终点的马拉松！\n\n据IT之家此前报道，今年 8 月，在鸿蒙生态大会 2026 上，华为公司副董事长、轮值董事长徐直军出席大会并发表题为“鸿蒙生态建设是一场没有终点的马拉松”的致辞。\n徐直军提到，从 202",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "余承东在鸿蒙生态表彰大会上重申鸿蒙生态建设是一场没有终点的马拉松。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引述华为高管公开讲话，内容具体但缺少数据细节和原始出处链接。"
+    },
+    {
+      "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "link": "https://www.ithome.com/1/036/046.htm",
+      "pubDate": "Wed, 02 Dec 2026 15:33:20 GMT",
+      "contentSnippet": "IT之家 12 月 2 日消息，欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。\n欧盟委员会表示，近年来 AI 脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成伤害。这类内容可能严重侵害受害者的尊严、个人自主权和隐私，并带来长期心理伤害。\n\n根据规定，能够在未经当事人同意的情况下，生成或操纵涉及可识别个人私密身体部位、或描绘其参与露骨性行为的逼真图像、视频和音频的 AI 系统，将受到禁止。相关规定同时覆盖利用 AI 生成或操纵儿童性虐待材料的行为。\n欧盟还特别强调，利用相关工具生成儿童性虐待材料，会威胁儿童安全",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "欧盟AI法案禁止AI脱衣应用条款生效，违规最高罚3500万欧元或营业额7%",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，内容引用欧盟AI法案具体条款与罚则，信息具体，但缺少原始文件链接"
+    },
+    {
+      "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
+      "link": "https://www.ithome.com/1/036/045.htm",
+      "pubDate": "Wed, 02 Dec 2026 15:26:01 GMT",
+      "contentSnippet": "IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。\n\n这段视频由 PC 版本录制，首次展示游戏用户界面，内容来自仍在开发中的测试版本，画面和表现效果不代表最终成品。\n\nIGN 表示，这段 18 分钟的演示仅截取自游戏中的一个关卡片段，并通过切换不同场景展示多种玩法。完整关卡预计需要 3 至 4 小时才能完成。为避免剧透，视频还删去了大部分过场动画，并缩短了部分过场内容。\n\nIGN 表示，计划在 12 月持续推出《地铁 2039》相关内容，包括采访《地铁》小说系列作者德米特里 · 格鲁霍夫斯基（D",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "《地铁2039》压盘完成，IGN公布18分钟实机演示，完整关卡需3-4小时。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家报道，引用IGN独家实机演示及开发进度信息，内容具体，来源可追溯。"
     }
   ]
 }
