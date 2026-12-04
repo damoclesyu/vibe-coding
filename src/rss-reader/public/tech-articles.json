@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T20:51:22.355Z",
+  "generatedAt": "2026-12-04T00:30:27.374Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络",
-      "link": "https://www.ithome.com/1/035/998.htm",
-      "pubDate": "Wed, 02 Dec 2026 13:37:24 GMT",
-      "contentSnippet": "IT之家 12 月 2 日消息，OPPO 现已在海外市场推出 Pad 6 F 平板电脑，采用 12.6 英寸屏幕，支持 4G 网络，售价暂未公布。\n\n据IT之家了解，这款平板配备一块 12.6 英寸 LCD 屏幕，分辨率为 2400*1600，支持 90Hz 刷新率，峰值亮度 720nits。\n规格方面，该平板搭载联发科 Helio G200-Ultra 芯片，配备 6GB LPDDR4X 内存和 256GB UFS 2.2 存储空间。\n影像方面，OPPO Pad 6 F 前置 500 万像素摄像头，后置 800 万像素摄像头。其内置一块 11000mAh 电池，支持最高 45W 有线充电。",
+      "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+      "link": "https://www.ithome.com/1/036/699.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:47:27 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。\n当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元（现汇率约合 4 亿元人民币）税收。\n这笔意外之财凸显了人工智能热潮对公共财政的提振作用，加州尤为明显。10 亿美元（现汇率约合 66.75 亿元人民币）相当于该州下一个财政年度预计预算赤字 20 亿美元（现汇率约",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "OPPO海外发布Pad 6 F平板，配12.6英寸90Hz屏和4G网络。",
+      "aiSummary": "Anthropic上市为加州带来10亿美元税收，相当于下财年预算赤字一半",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，规格参数具体详实，但售价未公布且缺少官方来源链接。"
+      "credibilityReason": "IT之家引彭博社及加州LAO报告，数据具体有出处，但属二手编译且细节略简"
     },
     {
-      "title": "韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
-      "link": "https://www.ithome.com/1/035/946.htm",
-      "pubDate": "Wed, 02 Dec 2026 11:21:52 GMT",
-      "contentSnippet": "IT之家 12 月 2 日消息，据韩媒 The Elec 昨天报道，韩国工程院院长尹义俊近日在“韩国半导体产业生存的黄金时间及应对策略”论坛发表开幕致辞，他认为中国与韩国在 DRAM 与 NAND 领域的技术差距正在缩小，英伟达可能逐步掌握 HBM 的设计主导权。\n尹义俊认为，中国拥有庞大的资本和广阔的市场需求。并且在全球技术主导权竞争日益激烈、供应链持续重组的背景下，韩国半导体产业处在关键转折点。韩国捍卫现有竞争优势、开拓新市场的黄金窗口期最多只剩 2 至 3 年。\n该委员会指出，韩国半导体产业过度依赖存储芯片。存储芯片约占韩国半导体出口总额的 87%。三星电子和 SK 海力士合计占据全球约",
+      "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
+      "link": "https://www.ithome.com/1/036/638.htm",
+      "pubDate": "Thu, 03 Dec 2026 14:55:55 GMT",
+      "contentSnippet": "IT之家 12 月 3 日消息，据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。\n\nIT之家从原报道获悉，马克龙表示：“欧洲别无选择，必须参与 AI 竞争，因为这关系到我们将如何塑造自己的未来。如果我们不想仅仅成为美国或中国技术方案的消费者，就必须下决心塑造未来，开展创新、创办企业，确保我们采用欧洲自己的 AI 解决方案，并充分利用欧洲本土平台。”\n“那些迅速采用 AI 的人，将在未来的经济中取得成功，我对此毫不怀疑。毫无疑问，采用的速度和规模是推动我们未来增长的关键因素。”\n具体行动方面，该峰会宣",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -33,119 +33,179 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "韩国工程院院长称中韩存储芯片差距缩小，韩国优势窗口仅剩两三年",
-      "credibilityScore": 85,
+      "aiSummary": "马克龙称欧洲必须参与AI竞争，不能只做中美技术消费者",
+      "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家转引韩媒The Elec，引述具名院长及论坛发言，含出口占比等具体数据，来源可追溯"
+      "credibilityReason": "IT之家引述彭博社报道，有明确出处和直接引语，内容具体，但正文摘要不完整"
     },
     {
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
-      "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 19:47:37 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
+      "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+      "link": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Fri, 04 Dec 2026 00:24:25 +0000",
+      "contentSnippet": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移\r\n· OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作\r\n· 全球 NAND 闪存营收单季创新高，出货容量环比只增 6%\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
+      "sourceWeight": 82,
       "allSources": [
-        "InfoQ中文"
+        "爱范儿"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "InfoQ中文介绍Quick BI数据分析智能体的可靠工程实践",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名技术媒体InfoQ，主题专业具体，但正文仅有跳转链接，缺少可核实细节"
-    },
-    {
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
-      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 19:27:38 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "生数科技开源Motubrain 2.0全家桶，含模型、真机数据及训练经验",
+      "aiSummary": "八巨头呼吁升级抗量子密码标准，MiniMax M4发布，Meta传考虑重做手机",
       "credibilityScore": 75,
       "credibilityLevel": "high",
-      "credibilityReason": "InfoQ为知名技术媒体，标题信息具体，但正文缺失无法核实细节"
+      "credibilityReason": "爱范儿为知名科技媒体，早报聚合多条具体行业动态，但摘要简略缺原始出处"
     },
     {
-      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
-      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 17:48:08 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
+      "title": "微软改进 Visual Studio 2026 设置界面：细化“字体和颜色”功能、统一键盘快捷键管理",
+      "link": "https://www.ithome.com/1/036/709.htm",
+      "pubDate": "Fri, 04 Dec 2026 00:11:53 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，微软宣布为 Visual Studio 2026 推出两项设置界面改进，主要细化“字体和颜色”设置页面，并加入统一的键盘快捷键管理界面。\n具体来看，微软为“字体和颜色”设置提供了新的专属页面，用户可以通过“All Settings > Environment”访问。新版界面支持搜索设置项、浏览不同分类，并直接在表格中调整具体参数，相比以往更加直观。\n\n这项功能基于 settings.json 文件实现，因此开发者仍然可以使用文本编辑器直接修改配置文件，文件中的改动也会同步反映到新界面中，反之亦然。\n另一项改进是统一的键盘快捷键管理界面。用户可以在其中选择键盘方案",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "InfoQ中文"
+        "IT之家"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "极客邦开放日探讨AI冲击下媒体的价值与必要性",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "InfoQ中文为知名技术媒体，但正文仅摘要无实质内容，信息有限"
+      "aiSummary": "微软改进Visual Studio 2026设置界面，细化字体颜色设置并统一键盘快捷键管理。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，内容具体描述功能改进细节，逻辑清晰，但缺少原始出处链接。"
     },
     {
-      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
-      "link": "https://www.ithome.com/1/036/051.htm",
-      "pubDate": "Wed, 02 Dec 2026 17:16:49 GMT",
-      "contentSnippet": "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。\n\nGemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒。开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推理强度。在高思考模式下，该模型 Tau Voice v2 得分达 79.6%，前代 Gemini 3.8 Live 为 65.1%，在速度与推理质量间达到帕累托最",
+      "title": "苹果 Apple Watch 新专利公布：利用长条形触控传感器取代数码表冠 / 侧边按键、集成 Touch ID 指纹功能",
+      "link": "https://www.ithome.com/1/036/708.htm",
+      "pubDate": "Fri, 04 Dec 2026 00:07:04 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，苹果 Apple Watch 自第一代产品发布以来，一直采用数码表冠搭配侧边功能按键的操作方案。不过，苹果近日公开的一项专利显示，未来 Apple Watch 或可用一块多功能触控传感器取代这两枚实体按键，同时集成 Touch ID 指纹识别功能。\nIT之家注意到，根据美国专利商标局（USPTO） 11 月 26 日公开的苹果最新 Apple Watch 专利，其中显示未来 Apple Watch 机身右侧的数码表冠和功能按键可能被一块长条形触控传感器取代。该传感器能够识别手指在表面滑动的动作，用户可以通过滑动手指滚动浏览应用和消息，功能类似于现有数码表冠。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "苹果新专利显示Apple Watch或用长条形触控传感器取代数码表冠并集成Touch ID",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，报道引用USPTO专利公开信息，技术细节具体，但专利不等于产品落地"
+    },
+    {
+      "title": "股价大幅下挫后，曝英伟达向部分员工发放一次性股票激励",
+      "link": "https://www.ithome.com/1/036/707.htm",
+      "pubDate": "Fri, 04 Dec 2026 00:02:43 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，据彭博社今天（4 日）早间报道，英伟达股价大幅下挫后，公司开始向部分员工发放一次性股票奖励，归属期仅为两年。据知情人士透露，这种安排在此类股权激励计划中并不常见，归属期限明显偏短。\n知情人士称，英伟达向部分员工发放了特别限制性股票单位（RSU），员工满足特定条件并完成归属后，即可获得公司股票。此外，英伟达此前还承诺提前发放另一批员工股权奖励，将原定于 2027 年 3 月的发放时间调整至 12 月。\nIT之家从报道中得知，英伟达此举意在防止股价暴跌引发员工离职。黄仁勋多起婚外情曝光后，公司股价较 10 月高点仍下跌超过 30%。对于英伟达员工而言，股票薪酬是总薪",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "英伟达股价大跌后向部分员工发放两年归属期的一次性RSU以防离职",
+      "credibilityScore": 72,
+      "credibilityLevel": "high",
+      "credibilityReason": "转引彭博社知情人士消息，细节具体；但正文混入明显不实内容，削弱可信度"
+    },
+    {
+      "title": "Linux 内核曝 21 年高龄高危漏洞：黑客可借 IPv6 数据包绕过防火墙",
+      "link": "https://www.ithome.com/1/036/706.htm",
+      "pubDate": "Fri, 04 Dec 2026 00:01:13 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，综合外媒 Bleepingcomputer 报道，Linux 内核近期曝出一项存在近 21 年的严重安全漏洞，攻击者可通过发送特制 IPv6 数据包绕过防火墙规则，访问原本受到限制的网络服务。\n\n据报道，该漏洞编号为 CVE-2026-139281，CVSS 严重性评分为 9.1，影响 Linux 内核 Netfilter 的连接跟踪（conntrack）子系统（IT之家注：Netfilter 为 Linux 提供数据包过滤和连接跟踪功能，是系统防火墙控制网络流量的重要组件）。\n另综合 Red Hat 发布的安全公告，远程攻击者可以发送包含较长扩展头的特制 IP",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "Linux内核曝21年高危漏洞，特制IPv6包可绕过防火墙。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用BleepingComputer和Red Hat公告，含CVE编号、CVSS评分及技术细节，但正文摘要不完整。"
+    },
+    {
+      "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+      "link": "https://www.ithome.com/1/036/705.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:57:56 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。\n\nMedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获得带有来源依据的参考建议。IT之家附上相关截图如下：\n\n例如，当医生需要了解患者的既往病史时，系统可从授权的电子病历中检索相关内容；面对复杂病情时，它还能引用医学文献或医院护理方案中的原文，方便医",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "谷歌发布开源医疗AI模型MedGemma 2，辅助医生查阅病历与核对指南",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "知名科技媒体IT之家报道，信息具体但正文摘要截断，缺少原始公告链接与数据细节"
+    },
+    {
+      "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
+      "link": "https://www.ithome.com/1/036/704.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:57:47 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。\n\n值得注意的是，此前几天公布的 2026 年 12 月 Game Pass 新增游戏名单中，并未出现《ARC Raiders》的身影。\n公开信息显示，《ARC Raiders》于 2025 年 10 月正式推出，并在当年年底",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
         "IT之家",
+        "爱范儿",
+        "InfoQ中文",
         "Solidot"
+      ],
+      "coverageCount": 4,
+      "coverageBoost": 15,
+      "aiSummary": "Embark Studios宣布《ARC Raiders》加入XGP订阅服务，会员可免费游玩。",
+      "credibilityScore": 97,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家等知名科技媒体，信息具体含开发商、订阅档位及时间，但缺少官方公告链接。（多源覆盖 +15）"
+    },
+    {
+      "title": "IT早报 1204：苹果 iOS 输入法惊现“文字恐怖谷”；小米 18 标准版真机外观首曝；微信 iOS 版适配 iPhone Duo；国产大众 CC 停产...",
+      "link": "https://www.ithome.com/1/036/702.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:56:39 GMT",
+      "contentSnippet": "“IT早报”时间，大家好，现在是 2026 年 12 月 4 日星期五，今天的重要科技资讯有：\n1. 苹果 iOS 输入法“文字恐怖谷”引热议，打出“学校”自动联想“贵阳市”\nIT之家发现，苹果 iCloud 在中国大陆由云上贵州（云上艾珀（贵州）技术有限公司）运营，云上艾珀（贵州）技术有限公司的注册地址为贵州省贵安新区大学城贵安数字经济产业园，刚好挨着贵阳市实验小学（贵安新区分校）。>> 查看详情\n\n2. 小米 18 标准版真机外观首发：简洁白色机身，小米史上最强标准版影像系统\n小米 12 月 3 日举行小米 18 影像沟通会，详细介绍了新机的影像软硬件配置。IT之家现已拿到小米 18 标准",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家",
+        "爱范儿"
       ],
       "coverageCount": 2,
       "coverageBoost": 5,
-      "aiSummary": "谷歌发布Gemini 4 Live与Translate模型，延迟降至0.39秒并新增2000+语音",
-      "credibilityScore": 87,
+      "aiSummary": "IT早报汇总苹果输入法联想争议、小米18外观曝光等科技资讯",
+      "credibilityScore": 80,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家与Solidot，含具体延迟、得分等数据，但发布时间为未来且缺原始链接（多源覆盖 +5）"
+      "credibilityReason": "来源为知名科技媒体IT之家，内容具体但部分标题有夸张倾向，缺乏原始出处（多源覆盖 +5）"
     },
     {
-      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
-      "link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 17:04:31 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
+      "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+      "link": "https://www.ithome.com/1/036/701.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:50:35 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，这也是首款内置 PlayStation Link 技术的第三方设备，支持连接兼容的 PlayStation Link 耳机或耳塞，实现无损无线音频传输，售价为 99.99 美元（IT之家注：现汇率约合 667.4 元人民币）。\n\n与此前仅采用 PlayStation 风格按键布局的 Backbone One PlayStation Edition 不同，此次推出的 Backbone One Neo - PlayStation Edit",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "InfoQ中文"
+        "IT之家",
+        "爱范儿",
+        "钛媒体",
+        "量子位",
+        "少数派",
+        "InfoQ中文",
+        "Solidot"
       ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "InfoQ推广AICon北京站，提供技术人年终总结的六个参考范例",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名技术媒体InfoQ，但内容为活动推广，缺乏技术细节和数据支撑"
+      "coverageCount": 7,
+      "coverageBoost": 30,
+      "aiSummary": "Backbone联合索尼推出首款内置PlayStation Link技术的手机手柄，售价99.99美元。",
+      "credibilityScore": 100,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体，产品细节、技术特性和价格信息具体，但缺少官方原始链接引用。（多源覆盖 +30）"
     },
     {
-      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
-      "link": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 16:22:45 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "阿里云刘伟光称AI Coding企业价值未充分释放，需放大器扩大空间",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "InfoQ为知名技术媒体，但正文缺失仅存摘要，信息有限，观点性内容为主"
-    },
-    {
-      "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
-      "link": "https://www.ithome.com/1/036/049.htm",
-      "pubDate": "Wed, 02 Dec 2026 16:15:43 GMT",
-      "contentSnippet": "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。\n\n在视频简介和片尾，华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿。\n\n据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示，鸿蒙要走向世界，成为源自中国的全球性操作系统生态。\n最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿（截至 2026 年 12 月 2 日）。",
+      "title": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年",
+      "link": "https://www.ithome.com/1/036/698.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:44:01 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。\n\n参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。\n根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -153,16 +213,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "华为海外官宣HarmonyOS终端设备数突破1亿，生态物联网设备达14.8亿。",
+      "aiSummary": "苹果与爆料人Jon Prosser就iOS 26泄露案审判时间产生分歧，后者提议推迟约一年。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用华为官方视频及余承东讲话，数据具体，但缺少原始链接。"
+      "credibilityReason": "IT之家为知名科技媒体，报道引述法院文件及先前报道，信息具体，但缺少原始文件链接。"
     },
     {
-      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
-      "link": "https://www.ithome.com/1/036/048.htm",
-      "pubDate": "Wed, 02 Dec 2026 15:55:58 GMT",
-      "contentSnippet": "IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。\n\n这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划。\n后续，Anthropic 将相关聊天内容及用户信息转交美国联邦调查局（FBI），随后 FBI 请求韩国警方协助调查。\n再然后，韩国警方根据 IP 地址等信息追踪到男子位于南杨州市的住所，并于 12 月 2 日上午约 11 时上门调查。根据通报，警方在屋内没有发现",
+      "title": "路透社：亚马逊 / 微软最赚钱的云业务在欧洲恐将列入“守门人”，面临最严监管",
+      "link": "https://www.ithome.com/1/036/697.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:39:19 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，路透社于 12 月 2 日发布博文，援引 2 名知情人士消息，称欧盟委员会已完成对亚马逊和微软云服务的调查，并计划将其纳入到《数字市场法案》（DMA）下的“守门人”分类中。\nIT之家查询公开资料，“守门人”是指欧盟认定的、在数字市场中具有强大市场影响力的大型平台。这类平台通常提供“核心平台服务”，例如搜索引擎、应用商店、即时通讯、在线市场、广告服务和操作系统等。由于大量企业和用户必须通过这些服务开展业务或获取信息，平台实际上掌握着进入市场的关键通道，因而被称为“守门人”。\n目前《数字市场法案》相关认定标准，常规包括平台须在至少 3 个成员国提供核心平台服务，并在",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -170,50 +230,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "韩国男子与Claude对话时扬言炸Anthropic总部，FBI通知韩警方调查",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引韩联社报道，事件细节具体、时间线清晰，有原始出处，但属转述报道"
-    },
-    {
-      "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
-      "link": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 15:49:12 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "InfoQ报道DeepMind后训练负责人谈Gemini通过大规模实战反馈实现改进",
-      "credibilityScore": 72,
+      "aiSummary": "欧盟拟将亚马逊微软云服务列为DMA守门人加强监管",
+      "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "知名技术媒体InfoQ，主题具体但正文缺失，标题含口语化倾向，信息完整性受限"
+      "credibilityReason": "援引路透社及知情人士，来源较可靠，但核心信息基于匿名消息且正文不完整"
     },
     {
-      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
-      "link": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
-      "pubDate": "Wed, 02 Dec 2026 15:43:45 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "影视飓风测试11个大模型调色能力，结果集体表现不佳",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "InfoQ为知名技术媒体，但正文缺失仅标题，信息具体度不足，需原文核实"
-    },
-    {
-      "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
-      "link": "https://www.ithome.com/1/036/047.htm",
-      "pubDate": "Wed, 02 Dec 2026 15:36:23 GMT",
-      "contentSnippet": "IT之家 12 月 2 日消息，在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。\n\n余承东提到，华为用了十二年时间，构筑鸿蒙操作系统核心技术的生存底线。鸿蒙第一个打通手机、平板和电脑等跨终端设备，也打通了移动互联网和物联网设备，给了世界一个新的选择。\n余承东还在会上重申，鸿蒙生态建设是一场没有终点的马拉松！\n\n据IT之家此前报道，今年 8 月，在鸿蒙生态大会 2026 上，华为公司副董事长、轮值董事长徐直军出席大会并发表题为“鸿蒙生态建设是一场没有终点的马拉松”的致辞。\n徐直军提到，从 202",
+      "title": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片",
+      "link": "https://www.ithome.com/1/036/696.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:38:14 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，制造商 TechLife 宣布推出一款 TechLife Pad X 安卓平板，该机配备一块 11 英寸 LCD 面板，定价为 12,999 菲律宾比索（IT之家注：现汇率约合 1,355 元人民币）。\n\n该机可选三种配色，其正面配备一块 11 英寸 1600x2300 分辨率 90Hz IPS LCD 面板，匹配 5Mp 自拍摄像头和 5Mp 后置主摄。\n该机搭载联发科 Helio G100 芯片，匹配 6GB RAM 和 128GB 存储空间，内置 8500mAh 电池（支持 18W 有线充电），同时具备双 SIM 卡 4G 网络连接特性。",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -221,16 +247,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "余承东在鸿蒙生态表彰大会上重申鸿蒙生态建设是一场没有终点的马拉松。",
+      "aiSummary": "TechLife发布Pad X平板，配11英寸90Hz屏和联发科G100芯片",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，引述华为高管公开讲话，内容具体但缺少数据细节和原始出处链接。"
+      "credibilityReason": "IT之家为知名科技媒体，参数具体含分辨率、芯片、电池及定价，信息详实"
     },
     {
-      "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
-      "link": "https://www.ithome.com/1/036/046.htm",
-      "pubDate": "Wed, 02 Dec 2026 15:33:20 GMT",
-      "contentSnippet": "IT之家 12 月 2 日消息，欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。\n欧盟委员会表示，近年来 AI 脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成伤害。这类内容可能严重侵害受害者的尊严、个人自主权和隐私，并带来长期心理伤害。\n\n根据规定，能够在未经当事人同意的情况下，生成或操纵涉及可识别个人私密身体部位、或描绘其参与露骨性行为的逼真图像、视频和音频的 AI 系统，将受到禁止。相关规定同时覆盖利用 AI 生成或操纵儿童性虐待材料的行为。\n欧盟还特别强调，利用相关工具生成儿童性虐待材料，会威胁儿童安全",
+      "title": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新",
+      "link": "https://www.ithome.com/1/036/695.htm",
+      "pubDate": "Thu, 03 Dec 2026 23:28:27 GMT",
+      "contentSnippet": "IT之家 12 月 4 日消息，短短一个半月内，索尼推出了第四次 PS5 系统更新，持续应对试图破解主机的黑客。\n最新的 26.08-14.40.00 固件于 3 日晚些时候上线。索尼在更新说明中仅提到两项改动：修复了系统软件中的一些安全问题、提升了系统软件的性能和稳定性。\n\n此前三次更新的安全修复说明也都是同样的内容，而且全部发布于过去六周内。其中，26.07-14.20.00 版本于 10 月 21 日推出，26.07-14.22.00 版本于 11 月 2 日推出。\n26.07-14.23.00 版本于 11 月 18 日推出，正值《GTA 6》发售前夕。索尼当时明确告知玩家，必须安装该",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -238,27 +264,10 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "欧盟AI法案禁止AI脱衣应用条款生效，违规最高罚3500万欧元或营业额7%",
+      "aiSummary": "索尼六周内第四次发布PS5系统更新，持续修复安全问题应对破解。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，内容引用欧盟AI法案具体条款与罚则，信息具体，但缺少原始文件链接"
-    },
-    {
-      "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
-      "link": "https://www.ithome.com/1/036/045.htm",
-      "pubDate": "Wed, 02 Dec 2026 15:26:01 GMT",
-      "contentSnippet": "IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。\n\n这段视频由 PC 版本录制，首次展示游戏用户界面，内容来自仍在开发中的测试版本，画面和表现效果不代表最终成品。\n\nIGN 表示，这段 18 分钟的演示仅截取自游戏中的一个关卡片段，并通过切换不同场景展示多种玩法。完整关卡预计需要 3 至 4 小时才能完成。为避免剧透，视频还删去了大部分过场动画，并缩短了部分过场内容。\n\nIGN 表示，计划在 12 月持续推出《地铁 2039》相关内容，包括采访《地铁》小说系列作者德米特里 · 格鲁霍夫斯基（D",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《地铁2039》压盘完成，IGN公布18分钟实机演示，完整关卡需3-4小时。",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家报道，引用IGN独家实机演示及开发进度信息，内容具体，来源可追溯。"
+      "credibilityReason": "来源为知名科技媒体IT之家，固件版本号和时间线具体，但缺少索尼官方原始链接。"
     }
   ]
 }
