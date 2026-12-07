@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T06:39:56.064Z",
+  "generatedAt": "2026-12-07T07:10:02.136Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "全何 DDR5 RDIMM 可超频灯条再进阶：新增 128GB 单条 8000MT/s 内存模组",
-      "link": "https://www.ithome.com/1/037/620.htm",
-      "pubDate": "Sun, 06 Dec 2026 03:59:01 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，中国台湾地区存储器模组企业全何 (v-color) 本月 4 日宣布扩展其 DDR5 RDIMM 可超频灯条产品序列，提供单条容量 128GB 的 6400~8000MT/s 内存模组。\n\n在兼容适配的技嘉 WRX90 AI TOP 主板上，全何的 128GB DDR5-8000 RDIMM 灯条实现 8 通道插满过测，为系统提供 1TB 的总内存容量。\n\n全何还为其 DDR5 RDIMM 可超频灯条提供了专门的 GBS（IT之家注：绿 / 蓝 / 银）三色灯控软件，在相对简洁的同时为工作站平台带来美观优雅的视觉效果。\n相关阅读：\n\n《全何推出业界首款可超频 D",
+      "title": "野村证券：台积电正与客户展开 2027 年第二次涨价协商，预计自明年中生效",
+      "link": "https://www.ithome.com/1/037/993.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:45:30 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，据台媒《工商时报》今日援引野村证券最新产业调查显示，台积电正与客户展开 2027 年第二次涨价协商，预计自明年中生效。\n此外，摩根士丹利中国台湾地区研究部主管詹家鸿日前预计，台积电明年 7 纳米及以下的先进制程将涨价 5%～10%，成熟制程涨幅上看 3%，预估明年毛利率可能逼近 70%。\nIT之家从报道获悉，台积电受惠于 ASIC 芯片由 3 纳米制程升级至 2 纳米制程，以及 SoIC 先进封装技术导入，将带动台积电 2028 年 AI 半导体营收同比增长 46%，超越 CoWoS 出货量同比增长 30% 的幅度。\n相关阅读：\n\n《消息称台积电等晶圆代工厂调价",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,50 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "全何扩展DDR5 RDIMM可超频灯条，新增128GB单条8000MT/s模组。",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息具体含容量、速率、主板型号及过测细节，有明确厂商来源。"
-    },
-    {
-      "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
-      "link": "https://www.tmtpost.com/8230262.html",
-      "pubDate": "Sun, 06 Dec 2026 09:25:38 +0800",
-      "contentSnippet": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析美国大模型再度领先，探讨RSI递归自改进对中美AI竞争格局的影响。",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体，分析框架清晰，但缺少具体数据和原始出处支撑。"
-    },
-    {
-      "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
-      "link": "https://www.tmtpost.com/8230048.html",
-      "pubDate": "Sat, 05 Dec 2026 18:44:38 +0800",
-      "contentSnippet": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体梳理中美十几年拉新补贴案例，探讨如何用对照组计算真实新增用户成本。",
+      "aiSummary": "野村证券称台积电与客户协商2027年第二次涨价，预计明年中生效。",
       "credibilityScore": 78,
       "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体，选题具体有方法论，但摘要未含数据细节，时效性存疑。"
+      "credibilityReason": "来源为IT之家引述台媒及野村、摩根士丹利研报，信息具体有数据，但属二手转述，缺乏原始报告直接出处。"
     },
     {
-      "title": "畅网微控推出 CW-NAS-PTL-ITX 主板：板载处理器，提供万兆网口",
-      "link": "https://www.ithome.com/1/037/671.htm",
-      "pubDate": "Sun, 06 Dec 2026 06:21:17 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，畅网微控 (CWWK) 本月 5 日推出了 CW-NAS-PTL-ITX 主板。其板载英特尔酷睿 Ultra 3x6H 处理器，采用标准 Mini-ITX 板型，配备 ATX 24-Pin 主板供电。\n\nCW-NAS-PTL-ITX 拥有 2 条 DDR5-6400 non-ECC CSO-DIMM 内存插槽，提供 1 条 PCIe Gen5 ×8 全长插槽；3 个 M.2 PCIe 盘位分别为 2280 (Gen5 ×1)、2280 (Gen4 ×1)、2230 (Gen4 ×1)，另有 2 个 SFF-8643 接口可提供 8 个 SATA III。\n其提供",
+      "title": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”",
+      "link": "https://www.ithome.com/1/037/938.htm",
+      "pubDate": "Mon, 07 Dec 2026 04:59:34 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，据央视新闻报道，12 月 6 日，重庆武隆至两江新区高速公路凤来大溪河特大桥圆满完成全部 T 梁施工任务。这座主跨 580 米的上承式钢箱桁架拱桥，以世界最大跨径飞越峡谷，主体工程宣告完工。\n\n凤来大溪河特大桥全长 1,136.7 米，主桥为跨径 580 米的上承式钢箱桁架拱桥，桥面距河面高差逾 310 米。\n580 米一跨过谷，意味着这里的每一个构件都偏离了常规尺度：全桥用钢 2.58 万吨，最大单节桁片长 39.5 米、高 18 米、重 425 吨，须在 310 米高空精准对接锁定。主拱肋由两岸拱脚固结段、26 个悬臂拼装节段和跨中合龙段组成。两岸各 13",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -67,68 +33,85 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "畅网微控推出CW-NAS-PTL-ITX主板，板载酷睿Ultra处理器，配备万兆网口。",
+      "aiSummary": "重庆凤来大溪河特大桥主体完工，主跨580米为世界最大跨径钢拱桥。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转引央视新闻，数据详实具体，来源权威，技术描述专业。"
+    },
+    {
+      "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
+      "link": "https://www.ithome.com/1/037/926.htm",
+      "pubDate": "Mon, 07 Dec 2026 04:13:18 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，据央视新闻报道，今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑。今年 7 月，特斯拉全球整车累计交付量突破 1000 万辆，其中近一半车辆来自上海超级工厂。\n\nIT之家注意到，从 2019 年 1 月开工建设至今，特斯拉上海超级工厂已成为特斯拉全球生产和出口体系中的重要基地。在本土供应链建设方面，特斯拉上海超级工厂依托长三角地区形成的“4 小时智造圈”，持续推进零部件本土化，目前零部件本土化率已达到 98%。\n与此同时，上海超级工厂生产的车辆目前已出口至全球 50 个市场，成为特斯拉全球最大的出口中心。这也使其不仅承担中",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "特斯拉上海超级工厂第500万辆整车下线，占全球交付近半。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引央视新闻，数据具体（500万、1000万、98%本土化），来源权威，逻辑清晰。"
+    },
+    {
+      "title": "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态",
+      "link": "https://www.ithome.com/1/037/997.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:49:56 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知。\n\n在当地时间周一播出的安德森 · 霍洛维茨基金（a16z）播客节目中，这位 OpenAI 首席执行官提到，深度使用人工智能的初创企业 —— 例如仅有三名创始人，却配备大规模智能体集群的公司，能够为我们窥见未来经济形态提供参考。\n奥尔特曼对 a16z 联合创始人本 · 霍洛维茨（Ben Horowitz）与埃里克 · 托伦伯格（Erik Torenberg）说道：“就在一年前，就算是对 AI 最为推崇的初创企业，也还达不到这个状态，而现在已经",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "奥尔特曼称小团队配大量AI智能体预示未来经济形态",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体IT之家报道，引述a16z播客原始访谈，来源可溯，但内容为观点性表述，缺少具体数据支撑"
+    },
+    {
+      "title": "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦",
+      "link": "https://www.ithome.com/1/037/996.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:47:23 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，据界面新闻今日报道，在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。\n他表示，AI 短剧火爆和参与的人数有关系，AI 降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。\n张朝阳表示，AI 短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“就是多巴胺、电子榨菜，看多了也有点烦。”\nIT之家注意到，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 20",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "张朝阳称AI短剧是电子榨菜，降低制作门槛但看多会烦",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数具体详实，但缺少原始出处链接，信息略不完整。"
+      "credibilityReason": "IT之家引述界面新闻采访，来源可追溯，内容具体但属观点性报道，技术细节有限"
     },
     {
-      "title": "我国海军官宣：万吨大驱 183 舰正式命名为“珠海舰”",
-      "link": "https://www.ithome.com/1/037/670.htm",
-      "pubDate": "Sun, 06 Dec 2026 06:12:48 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，据央视新闻报道，12 月 6 日，第十六届中国航展海军专场新闻发布会在珠海高栏港码头举行。\n发布会上，发言人表示 055 型导弹驱逐舰舷号 183 舰正式命名为“珠海舰”。该舰也将在本届航展高栏海上装备展示区向公众开放参观。\n\n发布会介绍，055 型导弹驱逐舰是我国自主研制的新型万吨级驱逐舰，突破了大型舰艇总体设计、信息集成、总装建造等一系列关键技术，具备高度的信息化和自动化水平，是中国海军实现近海防御、远海防卫战略转型发展的标志性战舰。\n报道提到，舷号排列和命名，需要结合装备发展规划、批次进度、序列接续，以及各个城市的申请等多种因素进行统筹安排，并非简单按连续",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "055型万吨驱逐舰183舰正式命名为“珠海舰”，将在航展向公众开放。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家转引央视新闻，来源权威，含型号、舷号、发布会等具体信息，技术描述准确。"
-    },
-    {
-      "title": "红果短剧撤下“重生”“穿越”等入口",
-      "link": "https://www.ithome.com/1/037/668.htm",
-      "pubDate": "Sun, 06 Dec 2026 06:10:59 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，据北京日报今日报道，红果短剧 App 搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。\n在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。\n\n报道称，这一变化发生在国家广播电视总局 12 月 1 日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。\n据IT之家此前报道，12 月 1 日，广电总局在微短剧专项治理推进会上明确要求，坚决纠治同质化问题，大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量，推荐算法不得优先推送、加权加热，搜索算法不得刻",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "红果短剧撤下重生穿越等题材标签，响应广电总局微短剧治理要求",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用北京日报报道及广电总局会议信息，事实具体、来源可溯、逻辑清晰"
-    },
-    {
-      "title": "TGA 2026 颁奖典礼将演奏《GTA 6》原声音乐，《Flower In A Hurricane》等热曲有望放送",
-      "link": "https://www.ithome.com/1/037/667.htm",
-      "pubDate": "Sun, 06 Dec 2026 06:06:08 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，TGA 官方 X 账号确认将联合 Rockstar Games，在 TGA 2026 颁奖典礼中演奏《GTA 6》原声音乐，不过目前官方尚未公布具体表演嘉宾，因此暂时无法确定是负责《GTA 6》原创配乐的法国电子音乐组合 Justice 登台，还是其他参与游戏原声制作的音乐人。\n\n《GTA 6》原声专辑此前已经取得亮眼成绩，成为首张登上 Billboard 200 专辑榜冠军的游戏原声专辑，同时也是首张进入该榜单前 20 名的游戏原声专辑。\n其中，由 Justice 创作、Tame Impala、SZA 以及 King Gizzard & The Lizard",
+      "title": "斗战者锋 7000 锐龙版整机 9800X3D + 9070 XT 配置上架，到手价 14499 元",
+      "link": "https://www.ithome.com/1/037/995.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:46:13 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 现已上架斗战者锋 7000 锐龙版台式整机的高配版本，12 月 10 日 10:00 开售。\n\n其基于 AMD 锐龙 7 9800X3D 处理器、AMD Radeon RX 9070 XT 显卡，搭配 48GB DDR5-5600 UDIMM 内存、1TB PCIe Gen4 SSD 存储，首发价 15999 元，国家补贴后到手价 14499 元。\n这一配置的锋 7000 锐龙版内置 750W 电源；处理器散热器为 Asetek 方案 360 规格 AIO 液冷，水泵最大转速 3000R",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
         "IT之家",
-        "钛媒体"
+        "Solidot"
       ],
       "coverageCount": 2,
       "coverageBoost": 5,
-      "aiSummary": "TGA 2026将联合Rockstar演奏《GTA 6》原声音乐，嘉宾未定",
-      "credibilityScore": 87,
+      "aiSummary": "联想来酷斗战者锋7000锐龙版整机上架，9800X3D+9070 XT配置到手价14499元",
+      "credibilityScore": 90,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家等知名科技媒体，信息具体，引用官方X账号确认，但表演嘉宾等细节尚未明确（多源覆盖 +5）"
+      "credibilityReason": "IT之家为知名科技媒体，配置参数、价格、开售时间等信息具体详实，来源可靠（多源覆盖 +5）"
     },
     {
-      "title": "TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470",
-      "link": "https://www.ithome.com/1/037/666.htm",
-      "pubDate": "Sun, 06 Dec 2026 06:03:12 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，德国 Linux 兼容 PC 品牌 TUXEDO 当地时间本月 4 日带来了 InfinityBook Pro (IBP) 14 – Gen11 - AMD 笔记本电脑。\n\n这一型号拥有全铝机身，搭载锐龙 AI 9 HX 470 处理器，配套 14\" 2880×1800 120Hz 500nits 屏幕，内置 80Whr 电池，质量 1.45kg，含税起价约为 1,589 欧元（IT之家注：现汇率约合 11,486 元人民币）。\n\nInfinityBook Pro 14 – Gen11 - AMD 配备 2 根热管、2 个 4707 风扇，具备 65W 解热能力",
+      "title": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
+      "link": "https://www.ithome.com/1/037/992.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:45:15 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，Anthropic 首席执行官达里奥 · 阿莫迪今天在 X 平台表示，他个人将深度参与倡导建立强有力的人工智能护栏，无论是在州层面还是联邦政府层面。\n\nIT之家注意到，这名 CEO 认为，在与美国国会沟通推进 AI 发展事宜时，采用相对非正式的监管框架或许效果更好。Anthropic 必将出台某种形式的框架，其中会包含他在《把控前沿节奏，第二部分》一文中提出的相关理念。",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -136,16 +119,67 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "TUXEDO推出搭载锐龙AI 9 HX 470的14英寸Linux笔记本，起价约1589欧元。",
+      "aiSummary": "Anthropic CEO阿莫迪称将积极倡导建立严格的AI监管护栏",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "知名科技媒体IT之家报道，引用CEO在X平台发言及署名文章，但细节较简略，缺少具体监管框架内容"
+    },
+    {
+      "title": "Windows XP 默认墙纸摄影师去世，享年 84 岁",
+      "link": "https://www.solidot.org/story?sid=86094",
+      "pubDate": "Mon, 07 Dec 2026 14:40:31 +0800",
+      "contentSnippet": "史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个下午他在 Sonoma 县 12 号公路停下车，拍下了那张被无数人看过的照片。他将这张照片取名为《Bucolic Gre",
+      "sourceName": "Solidot",
+      "sourceWeight": 75,
+      "allSources": [
+        "Solidot"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "Windows XP默认壁纸《Bliss》摄影师Charles O'Rear因癌症去世，享年84岁",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体Solidot报道，信息具体详实，含摄影师生平、拍摄背景等细节，来源可靠"
+    },
+    {
+      "title": "英国将于 2027 年底废除纸质股票，全面转向数字化交易",
+      "link": "https://www.ithome.com/1/037/986.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:40:16 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，据英国《金融时报》报道，在各界持续呼吁英国资本市场现代化、推动金融资产数字化的背景下，英国将于明年正式启动纸质股票淘汰流程。\n\n报道称，英国财政部经济秘书露西 · 里格比（Lucy Rigby）当地时间今日将宣布，纸质股权证书自 2027 年 12 月 6 日起不再具备法定效力。配套的还有一项范围更广的计划：通过协同监管行动加速金融市场数字化，该项目代号为“雅典娜计划”（Project Athena）。\n里格比同时确认，英国政府正与新成立的系统性韧性委员会密切协作。该委员会上周三与各大银行负责人召开了会议，监测前沿人工智能快速发展所带来的加密技术与网络安全相关风",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "英国将于2027年底废除纸质股票证书，全面转向数字化交易",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引金融时报报道，含具体日期、官员姓名及项目代号，信息详实可信"
+    },
+    {
+      "title": "阿里云灵骏真武 M890 超节点新增中卫可用区，单集群可达 10 万卡规模",
+      "link": "https://www.ithome.com/1/037/966.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:32:31 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫可用区，采用平头哥自研 GPU 真武 M890，单集群可达 10 万卡规模，即日起企业可在云上直接调用。\nIT之家获悉，这是该实例继今年 8 月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研 AI 算力的服务规模。\n\n官方表示，灵骏真武 M890 超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研 Switch 芯片，将 64 张真武 M890 连成一个计算单元，单实例显存 9TB，单实例内互联带宽达到 51.2TB/s。中卫可用区的全新",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "阿里云灵骏真武M890超节点新增中卫可用区，单集群可达10万卡规模",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息具体含型号、配置、价格，但缺少原始出处链接。"
+      "credibilityReason": "IT之家为知名科技媒体，信息含具体产品参数与官方数据，来源明确，但缺少第三方验证"
     },
     {
-      "title": "传音在印度推出 Itel Nano Pro 功能机：定位数字排毒伴侣，可联动智能手机",
-      "link": "https://www.ithome.com/1/037/665.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:54:51 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，传音现已在印度市场推出一款 Itel Nano Pro 功能机，该机主要作为智能机的“数字排毒伴侣”使用，不过目前官方尚未公布该机具体价格。\n\n该机提供黑白双色可选，整体尺寸类似于初代苹果 iPod Nano，正面配备一块 1.44 英寸 QVGA 显示屏，手机搭载 4MB RAM 和 4MB 存储空间，配备 0.08Mp 后置摄像头，内置 450mAh 电池。\n\n该机支持蓝牙功能，当手机来电时，Nano Pro 也会响起。同时其还能控制手机媒体播放、同步通话记录、联系人等功能。",
+      "title": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成",
+      "link": "https://www.ithome.com/1/037/958.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:28:27 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接连遭遇难题。\n\nCoreWeave Inc.、Nebius Group NV、Nscale Plc、Iren Ltd.这类新兴云算力企业，2027 至 2030 年的资本支出总额预计为 7,548 亿美元（IT之家注：现汇率约合 5.04 万亿元人民币），早前预测值为 1.27 万亿美元（现汇率约合 8.48 万亿元人民币）。该估算涵盖专门建造 AI 高性能算力数",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -153,16 +187,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "传音在印度推出Itel Nano Pro功能机，定位数字排毒伴侣，可蓝牙联动智能手机。",
+      "aiSummary": "彭博研究称AI新云厂商2030年前资本开支预期下调约四成",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转述彭博行业研究，有具体数据与机构出处，但属二手编译且预测性内容存不确定性"
+    },
+    {
+      "title": "消费IPO寒冬里的第一声钟响：为什么是袁记云饺？",
+      "link": "https://www.tmtpost.com/8231212.html",
+      "pubDate": "Mon, 07 Dec 2026 14:25:41 +0800",
+      "contentSnippet": "这早已不是凭借热门赛道便能获得高估值的年代了。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体分析袁记云饺在消费IPO寒冬中率先上市的原因",
       "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数具体，但价格未公布且缺少官方原始出处链接。"
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体钛媒体出品，选题具体，但摘要信息简略，缺少数据与原始出处"
     },
     {
-      "title": "技嘉推出三模显示器 G27Q26MT，支持 QHD 260Hz / FHD 360Hz / HD 400Hz",
-      "link": "https://www.ithome.com/1/037/663.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:47:01 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，技嘉 (GIGABYTE) 现已在其官网上线 G27Q26MT 显示器。该型号基于 27\" SuperSpeed IPS LCD 面板，支持 QHD 260Hz / FHD 360Hz / HD 400Hz。\n\nG27Q26MT 亮度典型值 350nits；灰阶 (GtG) 响应时间 1ms；色域容积可达 110% sRGB；支持 Aim Stabilizer Sync 动态图形稳定技术 + 可变刷新率；具备无闪烁、低蓝光护眼。\n其内置电源，提供 2 个 HDMI 2.1、1 个 DisplayPort 1.4、1 个 3.5mm 音频输出插孔，另有一个用于固件",
+      "title": "曜越推出处理器 AIO 液冷 WB360-S，冷头与风扇拥有木纹质感装饰",
+      "link": "https://www.ithome.com/1/037/953.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:21:13 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，曜越 (Thermaltake, Tt) 近日在官网上线了处理器 AIO 液冷散热器 WB360-S。其冷头与风扇采用木纹质感设计，为装机注入自然质感。\n\nWB360-S 配备高纯度铜底板、800~2500 RPM 水泵、460mm 橡胶水管、铝制 27mm 厚度冷排、360×120×24 (mm) 一体式连框风扇，具有 360W TDP 的解热能力。此外，其冷头集成段码数显 LCD 屏幕，可实时监控处理器状态。\n\nIT之家注意到，曜越在 WB360-S 液冷散热器上提供黑 / 白 2 种配色版本，价格均为 3,480 新台币（IT之家注：现汇率约合 704 元",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -170,16 +221,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "技嘉上线G27Q26MT三模显示器，支持QHD 260Hz/FHD 360Hz/HD 400Hz",
+      "aiSummary": "曜越推出木纹装饰WB360-S一体式水冷散热器，售价约704元",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息源自技嘉官网，参数具体详实，逻辑清晰"
+      "credibilityReason": "IT之家为知名科技媒体，产品参数详实含TDP、转速、尺寸及价格，信息具体可查"
     },
     {
-      "title": "芒米推出 AIR X Pro 掌机：骁龙 865 + 8GB + 128GB，5.5\" FHD，1199 元",
-      "link": "https://www.ithome.com/1/037/661.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:36:20 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，芒米 (MANGMI) 现已推出 Android 掌机新品 AIR X Pro。\n这一型号基于高通骁龙 865 平台，配备 8GB LPDDR4X 内存、128GB UFS 2.1 存储，拥有一块 5.5\" 1920×1080 IPS LCD 屏幕（峰值亮度 450nits），售价 1,199 元。\n\nAIR X Pro 三维 203×87×16.8 (mm)，内置主动散热系统和 5000mAh 电池，质量 289g；提供 RGB 灯环霍尔效应传感器摇杆、霍尔效应扳机、微动开关肩键，拥有六轴陀螺仪、双扬声器，覆盖亲肤哑光涂层。\n其支持 Wi-Fi 6、蓝牙 5.",
+      "title": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币",
+      "link": "https://www.ithome.com/1/037/951.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:11:01 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，《富爸爸穷爸爸》的作者罗伯特 · 清崎（Robert Kiyosaki）表示，他已经卖掉了手里所有加密货币。就在 16 天前，他还告诉粉丝，自己正等着逢低加仓比特币（BTC）。他称，促使他做出这个决定的，是一则有关人工智能可能攻破加密货币的风险警示。\n清崎当初喊出买入口号时，比特币价格略高于 6 万美元。BeInCrypto 的数据显示，如今比特币价格在 44300 美元附近。\nIT之家注意到，当地时间 12 月 6 日，清崎在 X 平台写道：“我已经百分之百清仓加密货币。好在我入场很早，还是赚了不少。在得知 AI 有可能入侵加密货币之后，我就卖出了。现在我继续",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -187,16 +238,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "芒米推出AIR X Pro安卓掌机，骁龙865+8GB+128GB，5.5英寸FHD屏，售价1199元。",
-      "credibilityScore": 85,
+      "aiSummary": "清崎因担忧AI破解风险清仓全部加密货币",
+      "credibilityScore": 75,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数具体详实，含价格和硬件细节，但缺少官方来源链接。"
+      "credibilityReason": "知名科技媒体报道，引用当事人社交平台原话及价格数据，但AI破解说法缺乏技术论证"
     },
     {
-      "title": "江苏泰州联合支付宝推出全国首张“城市生活卡”，汇集全城消费优惠",
-      "link": "https://www.ithome.com/1/037/660.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:35:56 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，江苏泰州官宣推出“泰州生活卡”，号称是“国内首个城市级生活卡”，汇集了吃、住、行、游、购、娱等多层次优惠，泰州市民和游客打开支付宝，搜索“泰州生活卡”即可领取。\n\n据介绍，“泰州生活卡”将支付宝、淘宝闪购、高德、飞猪、大麦等多平台优惠券集合到一张卡里，原本分散在不同平台的优惠券，现在通过一张卡就能集中领取，当前每张卡内的权益可帮用户省下 188 元。相关权益并非一次性优惠，还将每个月持续动态上新。\n\n此外，为充分调动商家共同参与促消费，支付宝还推出“商家经营资源包”，一方面通过“泰州生活卡”，为商家进行线上引流带动线下客流；另一方面提供 AI 生意工具、阶梯流量",
+      "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
+      "link": "https://www.ithome.com/1/037/950.htm",
+      "pubDate": "Mon, 07 Dec 2026 06:07:42 GMT",
+      "contentSnippet": "IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场，定档 12 月 10 日晚 7 点发布。\n\n\n第一人称 Vlog 相机，搭载 1/2.75″大底传感器\n\n支持 4K 全场景录制，运动防抖画面稳定\n\n\n\n据IT之家此前报道，小米 AI 眼镜旗舰新品已于 12 月 3 日在官网开启 1 元预定。公众号“XR Vision”爆料称小米 AI 眼镜 Pro 外观与一代产品差别不大，支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。\n这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES28",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -204,61 +255,10 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "泰州联合支付宝推出全国首张城市生活卡，汇集多平台消费优惠。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含平台名称和优惠金额，但缺乏官方原始链接引用。"
-    },
-    {
-      "title": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致",
-      "link": "https://www.ithome.com/1/037/659.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:29:22 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响，16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元（IT之家注：现汇率约合 2,574 元人民币），已是 2025 年 1 月上市时 120 美元（现汇率约合 802.3 元人民币）售价的 3.2 倍。\n\n对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。过去一年，相关内存价格已经上涨约 7 倍。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "树莓派5 16GB版因内存成本上涨售价达385美元，为上市价3.2倍",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用官方回应及engadget报道，数据具体，逻辑清晰"
-    },
-    {
-      "title": "索尼确认将有更多第一方和第三方硬件支持 PlayStation Link 无线技术",
-      "link": "https://www.ithome.com/1/037/658.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:27:01 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，Sony（索尼）PlayStation 当地时间本月 3 日确认，除 Backbone Neo 拉伸手柄控制器外还将有更多第一方和第三方硬件支持 PlayStation Link 无线音频技术。\nPlayStation 列出的合作伙伴包括同属索尼互动娱乐旗下的 Audeze 以及外部的 JBL、Nacon、Razer（雷蛇）、 Turtle Beach（乌龟海岸），新品将在接下来的数个月中推出。\n\n兼容 PlayStation Link 的音频设备可直接连接至 PlayStation Portal，或通过 PlayStation Link USB 适配器连接至",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "索尼确认更多第一方和第三方硬件将支持PlayStation Link无线音频技术",
+      "aiSummary": "小米AI眼镜Pro定档12月10日发布，搭载1/2.75英寸传感器支持4K录制",
       "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含合作伙伴名单，但缺乏官方原始链接及技术细节"
-    },
-    {
-      "title": "用机枪的射速打霰弹！全球首款弹链供弹霰弹机枪首次亮相 2026 中国航展",
-      "link": "https://www.ithome.com/1/037/657.htm",
-      "pubDate": "Sun, 06 Dec 2026 05:18:45 GMT",
-      "contentSnippet": "IT之家 12 月 6 日消息，据央视军事今日报道，在第十六届中国航展现场，全球首款弹链供弹霰弹机枪首次亮相。\n\n这把枪是 100 米内“无人机终结者”，可以用机枪的射速打霰弹；普通的霰弹枪只能打 20 多发，而它可以轻松打出 100 发。\n\n从视频可以看到，这款霰弹机枪可以挂装在四轮机器人上，实现更高的灵活性，一个射速拉满的能移动的“喷子”，火力可想而知。\n据IT之家此前报道，我国 CS / LM23 型 12.7 毫米重型机枪也亮相 2026 中国航展，这是全球最轻的大口径机枪。这款机枪只有约 18 公斤的重量。作为全球最轻的大口径机枪，它大幅减重，便携性更强。",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "中国航展亮相全球首款弹链供弹霰弹机枪，射速高可反无人机",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家转述央视军事报道，有具体数据和视频来源，但细节有限，属展会报道"
+      "credibilityReason": "IT之家为知名科技媒体，产品参数具体，但部分信息源自爆料，官方细节有限"
     }
   ]
 }
