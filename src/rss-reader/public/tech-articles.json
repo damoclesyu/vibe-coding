@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T07:10:02.136Z",
+  "generatedAt": "2026-12-08T10:24:51.079Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "野村证券：台积电正与客户展开 2027 年第二次涨价协商，预计自明年中生效",
-      "link": "https://www.ithome.com/1/037/993.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:45:30 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，据台媒《工商时报》今日援引野村证券最新产业调查显示，台积电正与客户展开 2027 年第二次涨价协商，预计自明年中生效。\n此外，摩根士丹利中国台湾地区研究部主管詹家鸿日前预计，台积电明年 7 纳米及以下的先进制程将涨价 5%～10%，成熟制程涨幅上看 3%，预估明年毛利率可能逼近 70%。\nIT之家从报道获悉，台积电受惠于 ASIC 芯片由 3 纳米制程升级至 2 纳米制程，以及 SoIC 先进封装技术导入，将带动台积电 2028 年 AI 半导体营收同比增长 46%，超越 CoWoS 出货量同比增长 30% 的幅度。\n相关阅读：\n\n《消息称台积电等晶圆代工厂调价",
+      "title": "中芯国际联创谢志峰：存储芯片就是超级周期，没有泡沫！2032 年中美芯片产业并驾齐驱",
+      "link": "https://www.ithome.com/1/038/626.htm",
+      "pubDate": "Tue, 08 Dec 2026 07:26:32 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，据中国基金报报道，记者专访了在半导体行业从业 40 年的上海安纳芯集成电路有限公司创始人兼董事长谢志峰。\n\n▲ 图源：上海科学与技术协会委员谢志峰微博截图\n报道提到，在谈及存储芯片是“超级周期”还是“超级泡沫”时，谢志峰直言，这就是超级周期，没有泡沫。需求方面，保守估计 5 年以后算力需求上涨 5—10 倍，但供给方面 5 年产能只能勉强翻倍。缺口怎么弥补？补不上，物理空间不可能。\n他表示，在全球集成电路 68 年的历史中，行业销售额的平均年增长率为 10% 左右。但去年到今年增长达 100%，其中 70%—80% 的增长来自产品涨价，20%—30% 来自销售量",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,84 +16,67 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "野村证券称台积电与客户协商2027年第二次涨价，预计明年中生效。",
-      "credibilityScore": 78,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家引述台媒及野村、摩根士丹利研报，信息具体有数据，但属二手转述，缺乏原始报告直接出处。"
+      "aiSummary": "谢志峰称存储芯片处超级周期无泡沫，预测2032年中美芯片并驾齐驱",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "IT之家转引中国基金报专访，有具名专家与数据，但预测性观点主观性强，缺乏多方印证"
     },
     {
-      "title": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”",
-      "link": "https://www.ithome.com/1/037/938.htm",
-      "pubDate": "Mon, 07 Dec 2026 04:59:34 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，据央视新闻报道，12 月 6 日，重庆武隆至两江新区高速公路凤来大溪河特大桥圆满完成全部 T 梁施工任务。这座主跨 580 米的上承式钢箱桁架拱桥，以世界最大跨径飞越峡谷，主体工程宣告完工。\n\n凤来大溪河特大桥全长 1,136.7 米，主桥为跨径 580 米的上承式钢箱桁架拱桥，桥面距河面高差逾 310 米。\n580 米一跨过谷，意味着这里的每一个构件都偏离了常规尺度：全桥用钢 2.58 万吨，最大单节桁片长 39.5 米、高 18 米、重 425 吨，须在 310 米高空精准对接锁定。主拱肋由两岸拱脚固结段、26 个悬臂拼装节段和跨中合龙段组成。两岸各 13",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "link": "https://www.qbitai.com/2026/12/515904.html",
+      "pubDate": "Tue, 08 Dec 2026 02:39:47 +0000",
+      "contentSnippet": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "sourceName": "量子位",
+      "sourceWeight": 80,
       "allSources": [
-        "IT之家"
+        "量子位"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "重庆凤来大溪河特大桥主体完工，主跨580米为世界最大跨径钢拱桥。",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家转引央视新闻，数据详实具体，来源权威，技术描述专业。"
+      "aiSummary": "比亚迪董事长王传福与匈牙利总理会面，深化欧洲新能源产业布局",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，内容具体但缺少原始出处，且匈牙利总理姓名疑似有误，影响可信度"
     },
     {
-      "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
-      "link": "https://www.ithome.com/1/037/926.htm",
-      "pubDate": "Mon, 07 Dec 2026 04:13:18 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，据央视新闻报道，今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑。今年 7 月，特斯拉全球整车累计交付量突破 1000 万辆，其中近一半车辆来自上海超级工厂。\n\nIT之家注意到，从 2019 年 1 月开工建设至今，特斯拉上海超级工厂已成为特斯拉全球生产和出口体系中的重要基地。在本土供应链建设方面，特斯拉上海超级工厂依托长三角地区形成的“4 小时智造圈”，持续推进零部件本土化，目前零部件本土化率已达到 98%。\n与此同时，上海超级工厂生产的车辆目前已出口至全球 50 个市场，成为特斯拉全球最大的出口中心。这也使其不仅承担中",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
+      "title": "LibTV陈冕：“超越”贾跃亭",
+      "link": "https://www.tmtpost.com/8232989.html",
+      "pubDate": "Tue, 08 Dec 2026 18:01:48 +0800",
+      "contentSnippet": "一种循环。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
       "allSources": [
-        "IT之家"
+        "钛媒体"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "特斯拉上海超级工厂第500万辆整车下线，占全球交付近半。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引央视新闻，数据具体（500万、1000万、98%本土化），来源权威，逻辑清晰。"
+      "aiSummary": "钛媒体人物报道，标题将LibTV陈冕与贾跃亭对比，正文仅一句。",
+      "credibilityScore": 35,
+      "credibilityLevel": "low",
+      "credibilityReason": "正文仅'一种循环'一句，无事实细节与数据，标题对比有噱头倾向，信息严重不足。"
     },
     {
-      "title": "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态",
-      "link": "https://www.ithome.com/1/037/997.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:49:56 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知。\n\n在当地时间周一播出的安德森 · 霍洛维茨基金（a16z）播客节目中，这位 OpenAI 首席执行官提到，深度使用人工智能的初创企业 —— 例如仅有三名创始人，却配备大规模智能体集群的公司，能够为我们窥见未来经济形态提供参考。\n奥尔特曼对 a16z 联合创始人本 · 霍洛维茨（Ben Horowitz）与埃里克 · 托伦伯格（Erik Torenberg）说道：“就在一年前，就算是对 AI 最为推崇的初创企业，也还达不到这个状态，而现在已经",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
+      "title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+      "link": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article",
+      "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
       "allSources": [
-        "IT之家"
+        "InfoQ中文"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "奥尔特曼称小团队配大量AI智能体预示未来经济形态",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体IT之家报道，引述a16z播客原始访谈，来源可溯，但内容为观点性表述，缺少具体数据支撑"
+      "aiSummary": "InfoQ报道AICon北京企业私有化推理基础设施的部署适配与优化议题",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名技术媒体InfoQ，主题专业具体，但正文仅有摘要链接，缺少实质内容与数据支撑"
     },
     {
-      "title": "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦",
-      "link": "https://www.ithome.com/1/037/996.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:47:23 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，据界面新闻今日报道，在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。\n他表示，AI 短剧火爆和参与的人数有关系，AI 降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。\n张朝阳表示，AI 短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“就是多巴胺、电子榨菜，看多了也有点烦。”\nIT之家注意到，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 20",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "张朝阳称AI短剧是电子榨菜，降低制作门槛但看多会烦",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家引述界面新闻采访，来源可追溯，内容具体但属观点性报道，技术细节有限"
-    },
-    {
-      "title": "斗战者锋 7000 锐龙版整机 9800X3D + 9070 XT 配置上架，到手价 14499 元",
-      "link": "https://www.ithome.com/1/037/995.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:46:13 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 现已上架斗战者锋 7000 锐龙版台式整机的高配版本，12 月 10 日 10:00 开售。\n\n其基于 AMD 锐龙 7 9800X3D 处理器、AMD Radeon RX 9070 XT 显卡，搭配 48GB DDR5-5600 UDIMM 内存、1TB PCIe Gen4 SSD 存储，首发价 15999 元，国家补贴后到手价 14499 元。\n这一配置的锋 7000 锐龙版内置 750W 电源；处理器散热器为 Asetek 方案 360 规格 AIO 液冷，水泵最大转速 3000R",
+      "title": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
+      "link": "https://www.ithome.com/1/038/783.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:57:37 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，腾讯 WorkBuddy 团队今日发文，宣布接入苹果 Keynote 讲演、Pages 文稿和 Numbers 表格三款办公应用，并称是国内首个接入这三款应用的办公智能体。\n\n根据官方介绍，WorkBuddy 在 Mac 上通过苹果提供的 MCP（IT之家注：Model Context Protocol，即模型上下文协议，用于让 AI 模型与外部应用和数据源交互）连接这三款应用，可以读取和编辑已在应用中打开的文件。用户在对话中说明修改内容后，改动会直接显示在原应用窗口中。\n连接后，WorkBuddy 可以找到用户已在应用中打开的文件。同时打开多份文件时，用户需要",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -102,16 +85,16 @@
       ],
       "coverageCount": 2,
       "coverageBoost": 5,
-      "aiSummary": "联想来酷斗战者锋7000锐龙版整机上架，9800X3D+9070 XT配置到手价14499元",
-      "credibilityScore": 90,
+      "aiSummary": "腾讯WorkBuddy宣布接入苹果三款办公应用，成国内首个办公智能体",
+      "credibilityScore": 87,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，配置参数、价格、开售时间等信息具体详实，来源可靠（多源覆盖 +5）"
+      "credibilityReason": "来源为IT之家等知名科技媒体，技术细节具体（MCP协议、功能描述），但缺乏官方原始链接及第三方验证（多源覆盖 +5）"
     },
     {
-      "title": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
-      "link": "https://www.ithome.com/1/037/992.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:45:15 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，Anthropic 首席执行官达里奥 · 阿莫迪今天在 X 平台表示，他个人将深度参与倡导建立强有力的人工智能护栏，无论是在州层面还是联邦政府层面。\n\nIT之家注意到，这名 CEO 认为，在与美国国会沟通推进 AI 发展事宜时，采用相对非正式的监管框架或许效果更好。Anthropic 必将出台某种形式的框架，其中会包含他在《把控前沿节奏，第二部分》一文中提出的相关理念。",
+      "title": "研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件",
+      "link": "https://www.ithome.com/1/038/780.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:54:07 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 GitHub 仓库，冒充 ChatGPT、Zoom、VMware Workstation、Adobe Premiere Pro 和 Docker Desktop 等热门软件，以此传播 ClickFix 信息窃取恶意软件。\n根据 Armel 发布的调查报告，攻击者于 11 月 22 日在不到 40 分钟内创建了 214 个 GitHub 账号。仅仅两天后，这些账号便创建了 215 个虚假软件仓库，并通过人为刷高 Star 数量，让仓库看起来更加可信。\n\n事实上，这些虚假仓库并不包含其",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -119,67 +102,34 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "Anthropic CEO阿莫迪称将积极倡导建立严格的AI监管护栏",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "知名科技媒体IT之家报道，引用CEO在X平台发言及署名文章，但细节较简略，缺少具体监管框架内容"
-    },
-    {
-      "title": "Windows XP 默认墙纸摄影师去世，享年 84 岁",
-      "link": "https://www.solidot.org/story?sid=86094",
-      "pubDate": "Mon, 07 Dec 2026 14:40:31 +0800",
-      "contentSnippet": "史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个下午他在 Sonoma 县 12 号公路停下车，拍下了那张被无数人看过的照片。他将这张照片取名为《Bucolic Gre",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
-      "allSources": [
-        "Solidot"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "Windows XP默认壁纸《Bliss》摄影师Charles O'Rear因癌症去世，享年84岁",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体Solidot报道，信息具体详实，含摄影师生平、拍摄背景等细节，来源可靠"
-    },
-    {
-      "title": "英国将于 2027 年底废除纸质股票，全面转向数字化交易",
-      "link": "https://www.ithome.com/1/037/986.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:40:16 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，据英国《金融时报》报道，在各界持续呼吁英国资本市场现代化、推动金融资产数字化的背景下，英国将于明年正式启动纸质股票淘汰流程。\n\n报道称，英国财政部经济秘书露西 · 里格比（Lucy Rigby）当地时间今日将宣布，纸质股权证书自 2027 年 12 月 6 日起不再具备法定效力。配套的还有一项范围更广的计划：通过协同监管行动加速金融市场数字化，该项目代号为“雅典娜计划”（Project Athena）。\n里格比同时确认，英国政府正与新成立的系统性韧性委员会密切协作。该委员会上周三与各大银行负责人召开了会议，监测前沿人工智能快速发展所带来的加密技术与网络安全相关风",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "英国将于2027年底废除纸质股票证书，全面转向数字化交易",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引金融时报报道，含具体日期、官员姓名及项目代号，信息详实可信"
-    },
-    {
-      "title": "阿里云灵骏真武 M890 超节点新增中卫可用区，单集群可达 10 万卡规模",
-      "link": "https://www.ithome.com/1/037/966.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:32:31 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫可用区，采用平头哥自研 GPU 真武 M890，单集群可达 10 万卡规模，即日起企业可在云上直接调用。\nIT之家获悉，这是该实例继今年 8 月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研 AI 算力的服务规模。\n\n官方表示，灵骏真武 M890 超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研 Switch 芯片，将 64 张真武 M890 连成一个计算单元，单实例显存 9TB，单实例内互联带宽达到 51.2TB/s。中卫可用区的全新",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "阿里云灵骏真武M890超节点新增中卫可用区，单集群可达10万卡规模",
+      "aiSummary": "研究人员曝光黑客在GitHub批量创建虚假仓库传播恶意软件",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息含具体产品参数与官方数据，来源明确，但缺少第三方验证"
+      "credibilityReason": "知名科技媒体，引用安全研究员具体报告，含账号数量、时间线等细节数据，但缺少原始报告链接"
     },
     {
-      "title": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成",
-      "link": "https://www.ithome.com/1/037/958.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:28:27 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接连遭遇难题。\n\nCoreWeave Inc.、Nebius Group NV、Nscale Plc、Iren Ltd.这类新兴云算力企业，2027 至 2030 年的资本支出总额预计为 7,548 亿美元（IT之家注：现汇率约合 5.04 万亿元人民币），早前预测值为 1.27 万亿美元（现汇率约合 8.48 万亿元人民币）。该估算涵盖专门建造 AI 高性能算力数",
+      "title": "宏碁 2026 年 11 月合并营收 305.68 亿新台币，单月及累计均为 13 年来最高",
+      "link": "https://www.ithome.com/1/038/779.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:53:23 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，宏碁 (Acer) 今日公布其 2026 年 11 月合并营收为 305.68 亿新台币（IT之家注：现汇率约合 61.66 亿元人民币），环比 +15.8%、同比 +24.3%。\n该公司前 11 个月累计合并营收 3,065.08 亿新台币（现汇率约合 618.23 亿元人民币），同比 +24.0%。单月和年初至今营收均创下近 13 年新高。\n\n根据宏碁披露，其电脑及显示器事业的年初至今营收实现 19.0% 同比增长；平板营收在大型标案的推动下单月同比大增 37 倍；商用产品的 11 个月累计营收增长了 36.2%。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家",
+        "少数派"
+      ],
+      "coverageCount": 2,
+      "coverageBoost": 5,
+      "aiSummary": "宏碁2026年11月合并营收305.68亿新台币，单月及累计均创13年新高",
+      "credibilityScore": 93,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家等知名科技媒体，数据具体详实，含同比环比及分业务细节，基于企业官方披露（多源覆盖 +5）"
+    },
+    {
+      "title": "黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序",
+      "link": "https://www.ithome.com/1/038/777.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:52:58 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，当地时间 12 月 7 日，CrowdStrike 披露了一起涉及 AI 的黑客攻击案例。\n据介绍，一名身份不明的攻击者疑似借助 AI 工具，在不到一周时间内连续入侵三家企业的 Apereo CAS 单点登录（SSO）系统，三次攻击分别发生在 10 月 4 日、5 日和 9 日。\nCrowdStrike 指出，三次行动的执行速度一次比一次快，攻击技术也逐步升级，显示 AI 工具正在改变网络攻击的实施方式。\n此次受害者包括一家美国物流公司、一家跨国保险公司和一家美国保险公司。Apereo CAS 是企业身份认证系统，员工通过单点登录即可访问多个关联业务应用。一旦该",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -187,16 +137,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "彭博研究称AI新云厂商2030年前资本开支预期下调约四成",
+      "aiSummary": "CrowdStrike披露黑客疑借AI一周内连续攻破三家企业的Apereo CAS系统",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家转述彭博行业研究，有具体数据与机构出处，但属二手编译且预测性内容存不确定性"
+      "credibilityReason": "IT之家为知名科技媒体，信息源自CrowdStrike官方披露，含具体时间、受害企业类型及技术细节，但正文摘要截断且缺原始报告链接"
     },
     {
-      "title": "消费IPO寒冬里的第一声钟响：为什么是袁记云饺？",
-      "link": "https://www.tmtpost.com/8231212.html",
-      "pubDate": "Mon, 07 Dec 2026 14:25:41 +0800",
-      "contentSnippet": "这早已不是凭借热门赛道便能获得高估值的年代了。",
+      "title": "加赠 1 年电信天通卫星 300 元权益：华为 Mate80 Pro Max 风驰版 16+512G 5399 元大促加码",
+      "link": "https://www.ithome.com/1/038/776.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:52:01 GMT",
+      "contentSnippet": "华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。\n今日京东以下地区支持政府补贴 500 元，折后 5499 元即可入手，今日京东部分地区补货。\n学生用户再减 100 元，仅需 5399 元新低。\n支持本次大促国补地区：辽宁、内蒙古、广东、陕西、四川、广西、西藏、青海、新疆、甘肃、北京（其他地区需自测）。\n京东 HUAWEI Mate 80 Pro Max 黑 风驰版 16GB+512GB 国补后 5499 元直达链接京东 HUAWEI Mate 80 Pro Max 金 风驰版 16GB+512GB 国补后 549",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "华为Mate80 Pro Max风驰版16+512G京东国补加学生优惠低至5399元",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，促销信息具体含价格、地区、渠道，但属导购类内容，技术信息较少"
+    },
+    {
+      "title": "大模型2026，谁在领跑谁在陪跑",
+      "link": "https://www.tmtpost.com/8233037.html",
+      "pubDate": "Tue, 08 Dec 2026 17:51:58 +0800",
+      "contentSnippet": "轮番领先成常态。",
       "sourceName": "钛媒体",
       "sourceWeight": 82,
       "allSources": [
@@ -204,16 +171,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "钛媒体分析袁记云饺在消费IPO寒冬中率先上市的原因",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体钛媒体出品，选题具体，但摘要信息简略，缺少数据与原始出处"
+      "aiSummary": "钛媒体分析2026年大模型竞争格局，指出轮番领先成常态",
+      "credibilityScore": 65,
+      "credibilityLevel": "medium",
+      "credibilityReason": "知名科技媒体但内容极简略，仅一句摘要，缺少数据与具体分析支撑"
     },
     {
-      "title": "曜越推出处理器 AIO 液冷 WB360-S，冷头与风扇拥有木纹质感装饰",
-      "link": "https://www.ithome.com/1/037/953.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:21:13 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，曜越 (Thermaltake, Tt) 近日在官网上线了处理器 AIO 液冷散热器 WB360-S。其冷头与风扇采用木纹质感设计，为装机注入自然质感。\n\nWB360-S 配备高纯度铜底板、800~2500 RPM 水泵、460mm 橡胶水管、铝制 27mm 厚度冷排、360×120×24 (mm) 一体式连框风扇，具有 360W TDP 的解热能力。此外，其冷头集成段码数显 LCD 屏幕，可实时监控处理器状态。\n\nIT之家注意到，曜越在 WB360-S 液冷散热器上提供黑 / 白 2 种配色版本，价格均为 3,480 新台币（IT之家注：现汇率约合 704 元",
+      "title": "欧盟委员会将亚马逊 AWS 和微软 Azure 列为“守门人”，需遵守《数字市场法》",
+      "link": "https://www.ithome.com/1/038/775.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:51:51 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，欧盟委员会竞争总司、通信网络、内容与技术总司今天宣布，将亚马逊云服务（AWS）和微软 Azure 列为“守门人”（Gatekeeper），两家企业须接受《数字市场法》（IT之家注：DMA）监管。\n\n欧盟委员会表示，此次决定源于 2025 年 11 月 18 日启动的两项调查。欧盟与两家企业和云计算行业进行深入沟通，参与方包括云服务客户、其他云服务提供商、独立软件供应商以及市场上的其他参与者。\n同时，欧盟作出上述决定的依据包括：\n\n两家公司是欧盟最大的云服务提供商。 AWS 和 Azure 是众多企业的重要入口，这些企业需要借助云服务部署、运营和扩展面向消费者的数",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -221,16 +188,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "曜越推出木纹装饰WB360-S一体式水冷散热器，售价约704元",
+      "aiSummary": "欧盟将AWS和Azure列为守门人，须遵守《数字市场法》监管",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数详实含TDP、转速、尺寸及价格，信息具体可查"
+      "credibilityReason": "IT之家为知名科技媒体，报道引用欧盟委员会官方决定及调查时间线，信息具体，来源明确"
     },
     {
-      "title": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币",
-      "link": "https://www.ithome.com/1/037/951.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:11:01 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，《富爸爸穷爸爸》的作者罗伯特 · 清崎（Robert Kiyosaki）表示，他已经卖掉了手里所有加密货币。就在 16 天前，他还告诉粉丝，自己正等着逢低加仓比特币（BTC）。他称，促使他做出这个决定的，是一则有关人工智能可能攻破加密货币的风险警示。\n清崎当初喊出买入口号时，比特币价格略高于 6 万美元。BeInCrypto 的数据显示，如今比特币价格在 44300 美元附近。\nIT之家注意到，当地时间 12 月 6 日，清崎在 X 平台写道：“我已经百分之百清仓加密货币。好在我入场很早，还是赚了不少。在得知 AI 有可能入侵加密货币之后，我就卖出了。现在我继续",
+      "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+      "link": "https://www.ithome.com/1/038/774.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:46:42 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。\n他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。\n马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 1 万亿美元（IT之家注：现汇率约合 6.68 万亿元人民币），也不意味着他的银行",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -238,27 +205,61 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "清崎因担忧AI破解风险清仓全部加密货币",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体报道，引用当事人社交平台原话及价格数据，但AI破解说法缺乏技术论证"
-    },
-    {
-      "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
-      "link": "https://www.ithome.com/1/037/950.htm",
-      "pubDate": "Mon, 07 Dec 2026 06:07:42 GMT",
-      "contentSnippet": "IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场，定档 12 月 10 日晚 7 点发布。\n\n\n第一人称 Vlog 相机，搭载 1/2.75″大底传感器\n\n支持 4K 全场景录制，运动防抖画面稳定\n\n\n\n据IT之家此前报道，小米 AI 眼镜旗舰新品已于 12 月 3 日在官网开启 1 元预定。公众号“XR Vision”爆料称小米 AI 眼镜 Pro 外观与一代产品差别不大，支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。\n这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES28",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "小米AI眼镜Pro定档12月10日发布，搭载1/2.75英寸传感器支持4K录制",
+      "aiSummary": "马斯克回应万亿美元身家称非现金，认为AI和机器人将缩小消费差距",
       "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "IT之家为知名科技媒体，内容引用采访原话，但采访者姓名疑似有误且缺乏原始链接"
+    },
+    {
+      "title": "盖世小鸡天启 Pro 手柄上市：赛博绿-有线 349 元、甜心彩虹-无线 449 元",
+      "link": "https://www.ithome.com/1/038/773.htm",
+      "pubDate": "Tue, 08 Dec 2026 09:46:23 GMT",
+      "contentSnippet": "IT之家 12 月 8 日消息，盖世小鸡 (GameSir) 今日正式发售了获得 XBOX 授权的天启 Pro 手柄控制器。首批推出的赛博绿配色有线款售价 349 元、甜心彩虹配色无线款则是 449 元。\n\n天启 Pro 三维 145×93×59 (mm)，质量 236g。其配备控银 JR13 TMR 传感器摇杆、两段式霍尔效应传感器线性扳机，ABXY 与 D-Pad 均为 2M 导电胶按键，提供一对背键。\n此外，天启 Pro 握把集成非对称急停转子马达，扳机集成纽扣马达；支持 RGB 炫彩灯效；握把经激光防滑处理；无线款集成 1000mAh 电池。\n京东盖世小鸡 天启 Pro 手柄 有线 3",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "盖世小鸡天启Pro手柄上市，有线349元、无线449元，获XBOX授权。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息含具体参数、价格和授权信息，但缺少原始出处链接。"
+    },
+    {
+      "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+      "link": "https://www.solidot.org/story?sid=86112",
+      "pubDate": "Tue, 08 Dec 2026 17:45:50 +0800",
+      "contentSnippet": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增加了他们的工作负担，其中 17% 称工作负担大幅增加。71% 的在职受访者表示 AI 缩短了项目周期，78% 表示 AI 增加了他们的工作压力。一位叫 Lisa 的受访者表示：“我们没有把 AI 用在真正该用的地",
+      "sourceName": "Solidot",
+      "sourceWeight": 75,
+      "allSources": [
+        "Solidot"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "调查称近八成科技从业者认为AI增加工作量与压力",
+      "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数具体，但部分信息源自爆料，官方细节有限"
+      "credibilityReason": "来源为知名科技媒体Solidot，有具体调查数据和样本量，但样本仅373人且非原始报告，代表性有限"
+    },
+    {
+      "title": "如何面试成为大厂的公关总监",
+      "link": "https://www.tmtpost.com/8232387.html",
+      "pubDate": "Tue, 08 Dec 2026 17:45:45 +0800",
+      "contentSnippet": "经济萧条，大厂招的不是公关总监，是一根保险丝。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体文章以隐喻探讨经济下行期大厂公关总监招聘的实质",
+      "credibilityScore": 55,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，但内容为观点性评论，缺乏具体事实和数据支撑"
     }
   ]
 }
