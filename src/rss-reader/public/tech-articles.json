@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T10:24:51.079Z",
+  "generatedAt": "2026-12-09T10:30:20.532Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "中芯国际联创谢志峰：存储芯片就是超级周期，没有泡沫！2032 年中美芯片产业并驾齐驱",
-      "link": "https://www.ithome.com/1/038/626.htm",
-      "pubDate": "Tue, 08 Dec 2026 07:26:32 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，据中国基金报报道，记者专访了在半导体行业从业 40 年的上海安纳芯集成电路有限公司创始人兼董事长谢志峰。\n\n▲ 图源：上海科学与技术协会委员谢志峰微博截图\n报道提到，在谈及存储芯片是“超级周期”还是“超级泡沫”时，谢志峰直言，这就是超级周期，没有泡沫。需求方面，保守估计 5 年以后算力需求上涨 5—10 倍，但供给方面 5 年产能只能勉强翻倍。缺口怎么弥补？补不上，物理空间不可能。\n他表示，在全球集成电路 68 年的历史中，行业销售额的平均年增长率为 10% 左右。但去年到今年增长达 100%，其中 70%—80% 的增长来自产品涨价，20%—30% 来自销售量",
+      "title": "理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证",
+      "link": "https://www.ithome.com/1/039/373.htm",
+      "pubDate": "Wed, 09 Dec 2026 09:56:15 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，《晚点 LatePost》昨日报道称，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。\n对此，据每日经济新闻报道，12 月 9 日，理想汽车首席技术官谢炎在社交媒体上发文称，理想汽车自研芯片马赫 M100 早在一年前就已获得美国商务部的 CCATS 分类认证，目前每月均正常生产和出货，整个生命周期内计划生产超过 200 万颗。\n谢炎透露，截至目前，马赫 M100 芯片已搭载上车超过 25 万颗，预计今年年底将超过 30 万颗。与此同时，理想汽车已收到大量外部需求，",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,67 +16,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "谢志峰称存储芯片处超级周期无泡沫，预测2032年中美芯片并驾齐驱",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家转引中国基金报专访，有具名专家与数据，但预测性观点主观性强，缺乏多方印证"
+      "aiSummary": "理想汽车CTO谢炎回应自研芯片受限传闻，称马赫M100正常生产出货，M200已获CCATS认证。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，引述晚点LatePost及每日经济新闻报道，有高管直接回应和具体数据支撑。"
     },
     {
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "link": "https://www.qbitai.com/2026/12/515904.html",
-      "pubDate": "Tue, 08 Dec 2026 02:39:47 +0000",
-      "contentSnippet": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "sourceName": "量子位",
-      "sourceWeight": 80,
+      "title": "一个排打出一个连的火力，“无人自主排”亮相 2026 中国航展",
+      "link": "https://www.ithome.com/1/039/333.htm",
+      "pubDate": "Wed, 09 Dec 2026 09:28:33 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，第十六届中国航展于 12 月 7 日在广东珠海开幕，中国人民解放军陆、海、空三军装备以体系化形式集中亮相。\n据央视新闻今日报道，在中国兵器馆，一套无人化装备系统备受关注，它们能让一个排的作战单位拥有一个连的战斗力。\n\n在兵器馆的无人自主排作战系统展台，各式机器狼、无人机组成了一套无人作战体系。\n中国兵器工业集团航展新闻发言人贲驰：我们的机器狼现在已经从单体智能到群体智能，再到小体系智能了。这些机器狼是异构的，有察打狼，有自杀狼，它们是从一个小的无人狼窝里出来的。那个是察打狼，这个是自杀狼，它是执行爆炸任务的，它带了一个炸弹。\n\n贲驰介绍，无人自主排最能体现整个中",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "量子位"
+        "IT之家"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "比亚迪董事长王传福与匈牙利总理会面，深化欧洲新能源产业布局",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，内容具体但缺少原始出处，且匈牙利总理姓名疑似有误，影响可信度"
+      "aiSummary": "中国航展亮相无人自主排作战系统，机器狼与无人机协同提升火力",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转述央视新闻报道，有官方发言人具名引述，内容具体，但技术细节有限"
     },
     {
-      "title": "LibTV陈冕：“超越”贾跃亭",
-      "link": "https://www.tmtpost.com/8232989.html",
-      "pubDate": "Tue, 08 Dec 2026 18:01:48 +0800",
-      "contentSnippet": "一种循环。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体人物报道，标题将LibTV陈冕与贾跃亭对比，正文仅一句。",
-      "credibilityScore": 35,
-      "credibilityLevel": "low",
-      "credibilityReason": "正文仅'一种循环'一句，无事实细节与数据，标题对比有噱头倾向，信息严重不足。"
-    },
-    {
-      "title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
-      "link": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article",
-      "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "InfoQ报道AICon北京企业私有化推理基础设施的部署适配与优化议题",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名技术媒体InfoQ，主题专业具体，但正文仅有摘要链接，缺少实质内容与数据支撑"
-    },
-    {
-      "title": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
-      "link": "https://www.ithome.com/1/038/783.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:57:37 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，腾讯 WorkBuddy 团队今日发文，宣布接入苹果 Keynote 讲演、Pages 文稿和 Numbers 表格三款办公应用，并称是国内首个接入这三款应用的办公智能体。\n\n根据官方介绍，WorkBuddy 在 Mac 上通过苹果提供的 MCP（IT之家注：Model Context Protocol，即模型上下文协议，用于让 AI 模型与外部应用和数据源交互）连接这三款应用，可以读取和编辑已在应用中打开的文件。用户在对话中说明修改内容后，改动会直接显示在原应用窗口中。\n连接后，WorkBuddy 可以找到用户已在应用中打开的文件。同时打开多份文件时，用户需要",
+      "title": "三星推出 Galaxy S26 Defence Edition 手机：专为欧洲武装部队设计",
+      "link": "https://www.ithome.com/1/039/317.htm",
+      "pubDate": "Wed, 09 Dec 2026 08:37:03 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，三星今日宣布推出 Galaxy S26 Defence Edition 手机，专为欧洲武装部队作战需求设计。三星在该设备研发过程中与欧洲各国国防部门进行协商，目前已在欧洲多国武装部队开展测试。\n\nIT之家了解到，这款手机配备一体式重型保护壳，外部采用坚固设计，边角处进行特殊加固，能够在严苛的野外环境中抵御跌落及其他物理损伤。\n同时，这款手机还带有夜视镜模式，能够逐个控制屏幕像素，自动降低显示屏眩光，帮助士兵在夜间行动时避免暴露位置。增强飞行模式可在硬件层面关闭所有无线信号，包括蜂窝网络、Wi-Fi、蓝牙和 NFC。\n\n此外，该手机可以同时连接两部战术无线电设备，",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -85,16 +51,16 @@
       ],
       "coverageCount": 2,
       "coverageBoost": 5,
-      "aiSummary": "腾讯WorkBuddy宣布接入苹果三款办公应用，成国内首个办公智能体",
-      "credibilityScore": 87,
+      "aiSummary": "三星推出专为欧洲武装部队设计的Galaxy S26 Defence Edition手机",
+      "credibilityScore": 80,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家等知名科技媒体，技术细节具体（MCP协议、功能描述），但缺乏官方原始链接及第三方验证（多源覆盖 +5）"
+      "credibilityReason": "来源为IT之家和Solidot，属知名科技媒体，内容具体描述产品特性，但缺少官方链接和具体数据支撑（多源覆盖 +5）"
     },
     {
-      "title": "研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件",
-      "link": "https://www.ithome.com/1/038/780.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:54:07 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 GitHub 仓库，冒充 ChatGPT、Zoom、VMware Workstation、Adobe Premiere Pro 和 Docker Desktop 等热门软件，以此传播 ClickFix 信息窃取恶意软件。\n根据 Armel 发布的调查报告，攻击者于 11 月 22 日在不到 40 分钟内创建了 214 个 GitHub 账号。仅仅两天后，这些账号便创建了 215 个虚假软件仓库，并通过人为刷高 Star 数量，让仓库看起来更加可信。\n\n事实上，这些虚假仓库并不包含其",
+      "title": "马斯克称中国太阳能发展令人惊叹、喊话美国加把劲：特斯拉、SpaceX 各自瞄准年产能 100GW",
+      "link": "https://www.ithome.com/1/039/204.htm",
+      "pubDate": "Wed, 09 Dec 2026 07:49:37 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，特斯拉 CEO 埃隆 · 马斯克今日在 X 上转发一则关于中美太阳能发展对比数据的帖子时称中国“令人惊叹”，美国需要在多个领域加快追赶，其中太阳能尤为关键。\n\n马斯克表示，特斯拉和 SpaceX 正分别朝着每年 100GW 的太阳能产能目标推进。虽然这一规模与中国约 1500GW 的太阳能产能相比仍有较大差距，但他认为这是美国朝正确方向迈出的重要一步。\n原帖用户 @XFreeze 发布的数据对比了中美两国 2026 年 1 月至 9 月的能源发展情况。数据显示，中国前三季度新增太阳能装机容量约 110.3GW，美国约 22.2GW，前者接近后者的 5 倍。\n累计",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -102,119 +68,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "研究人员曝光黑客在GitHub批量创建虚假仓库传播恶意软件",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体，引用安全研究员具体报告，含账号数量、时间线等细节数据，但缺少原始报告链接"
-    },
-    {
-      "title": "宏碁 2026 年 11 月合并营收 305.68 亿新台币，单月及累计均为 13 年来最高",
-      "link": "https://www.ithome.com/1/038/779.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:53:23 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，宏碁 (Acer) 今日公布其 2026 年 11 月合并营收为 305.68 亿新台币（IT之家注：现汇率约合 61.66 亿元人民币），环比 +15.8%、同比 +24.3%。\n该公司前 11 个月累计合并营收 3,065.08 亿新台币（现汇率约合 618.23 亿元人民币），同比 +24.0%。单月和年初至今营收均创下近 13 年新高。\n\n根据宏碁披露，其电脑及显示器事业的年初至今营收实现 19.0% 同比增长；平板营收在大型标案的推动下单月同比大增 37 倍；商用产品的 11 个月累计营收增长了 36.2%。",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家",
-        "少数派"
-      ],
-      "coverageCount": 2,
-      "coverageBoost": 5,
-      "aiSummary": "宏碁2026年11月合并营收305.68亿新台币，单月及累计均创13年新高",
-      "credibilityScore": 93,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家等知名科技媒体，数据具体详实，含同比环比及分业务细节，基于企业官方披露（多源覆盖 +5）"
-    },
-    {
-      "title": "黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序",
-      "link": "https://www.ithome.com/1/038/777.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:52:58 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，当地时间 12 月 7 日，CrowdStrike 披露了一起涉及 AI 的黑客攻击案例。\n据介绍，一名身份不明的攻击者疑似借助 AI 工具，在不到一周时间内连续入侵三家企业的 Apereo CAS 单点登录（SSO）系统，三次攻击分别发生在 10 月 4 日、5 日和 9 日。\nCrowdStrike 指出，三次行动的执行速度一次比一次快，攻击技术也逐步升级，显示 AI 工具正在改变网络攻击的实施方式。\n此次受害者包括一家美国物流公司、一家跨国保险公司和一家美国保险公司。Apereo CAS 是企业身份认证系统，员工通过单点登录即可访问多个关联业务应用。一旦该",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "CrowdStrike披露黑客疑借AI一周内连续攻破三家企业的Apereo CAS系统",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息源自CrowdStrike官方披露，含具体时间、受害企业类型及技术细节，但正文摘要截断且缺原始报告链接"
-    },
-    {
-      "title": "加赠 1 年电信天通卫星 300 元权益：华为 Mate80 Pro Max 风驰版 16+512G 5399 元大促加码",
-      "link": "https://www.ithome.com/1/038/776.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:52:01 GMT",
-      "contentSnippet": "华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。\n今日京东以下地区支持政府补贴 500 元，折后 5499 元即可入手，今日京东部分地区补货。\n学生用户再减 100 元，仅需 5399 元新低。\n支持本次大促国补地区：辽宁、内蒙古、广东、陕西、四川、广西、西藏、青海、新疆、甘肃、北京（其他地区需自测）。\n京东 HUAWEI Mate 80 Pro Max 黑 风驰版 16GB+512GB 国补后 5499 元直达链接京东 HUAWEI Mate 80 Pro Max 金 风驰版 16GB+512GB 国补后 549",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "华为Mate80 Pro Max风驰版16+512G京东国补加学生优惠低至5399元",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，促销信息具体含价格、地区、渠道，但属导购类内容，技术信息较少"
-    },
-    {
-      "title": "大模型2026，谁在领跑谁在陪跑",
-      "link": "https://www.tmtpost.com/8233037.html",
-      "pubDate": "Tue, 08 Dec 2026 17:51:58 +0800",
-      "contentSnippet": "轮番领先成常态。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析2026年大模型竞争格局，指出轮番领先成常态",
-      "credibilityScore": 65,
-      "credibilityLevel": "medium",
-      "credibilityReason": "知名科技媒体但内容极简略，仅一句摘要，缺少数据与具体分析支撑"
-    },
-    {
-      "title": "欧盟委员会将亚马逊 AWS 和微软 Azure 列为“守门人”，需遵守《数字市场法》",
-      "link": "https://www.ithome.com/1/038/775.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:51:51 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，欧盟委员会竞争总司、通信网络、内容与技术总司今天宣布，将亚马逊云服务（AWS）和微软 Azure 列为“守门人”（Gatekeeper），两家企业须接受《数字市场法》（IT之家注：DMA）监管。\n\n欧盟委员会表示，此次决定源于 2025 年 11 月 18 日启动的两项调查。欧盟与两家企业和云计算行业进行深入沟通，参与方包括云服务客户、其他云服务提供商、独立软件供应商以及市场上的其他参与者。\n同时，欧盟作出上述决定的依据包括：\n\n两家公司是欧盟最大的云服务提供商。 AWS 和 Azure 是众多企业的重要入口，这些企业需要借助云服务部署、运营和扩展面向消费者的数",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "欧盟将AWS和Azure列为守门人，须遵守《数字市场法》监管",
-      "credibilityScore": 85,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，报道引用欧盟委员会官方决定及调查时间线，信息具体，来源明确"
-    },
-    {
-      "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
-      "link": "https://www.ithome.com/1/038/774.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:46:42 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。\n他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。\n马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 1 万亿美元（IT之家注：现汇率约合 6.68 万亿元人民币），也不意味着他的银行",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "马斯克回应万亿美元身家称非现金，认为AI和机器人将缩小消费差距",
+      "aiSummary": "马斯克称中国太阳能发展令人惊叹，特斯拉和SpaceX各瞄准年产能100GW",
       "credibilityScore": 78,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "IT之家为知名科技媒体，内容引用采访原话，但采访者姓名疑似有误且缺乏原始链接"
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用马斯克X原帖及具体装机数据，但部分数据来自社交媒体用户，权威性有限"
     },
     {
-      "title": "盖世小鸡天启 Pro 手柄上市：赛博绿-有线 349 元、甜心彩虹-无线 449 元",
-      "link": "https://www.ithome.com/1/038/773.htm",
-      "pubDate": "Tue, 08 Dec 2026 09:46:23 GMT",
-      "contentSnippet": "IT之家 12 月 8 日消息，盖世小鸡 (GameSir) 今日正式发售了获得 XBOX 授权的天启 Pro 手柄控制器。首批推出的赛博绿配色有线款售价 349 元、甜心彩虹配色无线款则是 449 元。\n\n天启 Pro 三维 145×93×59 (mm)，质量 236g。其配备控银 JR13 TMR 传感器摇杆、两段式霍尔效应传感器线性扳机，ABXY 与 D-Pad 均为 2M 导电胶按键，提供一对背键。\n此外，天启 Pro 握把集成非对称急停转子马达，扳机集成纽扣马达；支持 RGB 炫彩灯效；握把经激光防滑处理；无线款集成 1000mAh 电池。\n京东盖世小鸡 天启 Pro 手柄 有线 3",
+      "title": "王兴称美团 2027 年加大线下零售推进力度，消息称覆盖零食便利、生鲜超市、加盟酒店",
+      "link": "https://www.ithome.com/1/039/443.htm",
+      "pubDate": "Wed, 09 Dec 2026 10:26:01 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，据《晚点 LatePost》今日报道，2026 年三季度财报会上，美团创始人、CEO 王兴说，公司将在 2027 年加大线下零售的推进力度。\n王兴点名小象超市线下门店和社区超市快乐猴，称两者分别代表美团的品质零售和折扣零售。\n\n报道称，美团零食折扣便利店“好运猫”已在广东开出近 10 家门店，商品全部由美团供应。美团酒旅事业部孵化的“里白”“居意”两个酒店品牌今年以来也开始获得更多资源，正在全国招商。\n报道还提到，推动美团加快走向线下的，是去年爆发的外卖大战。开打 3 个月后，原本被美团视作即时零售独家供给的闪电仓，九成奔着补贴接入了淘宝闪购和京东外卖。美团管理",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -222,44 +85,180 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "盖世小鸡天启Pro手柄上市，有线349元、无线449元，获XBOX授权。",
+      "aiSummary": "王兴称美团2027年加大线下零售力度，覆盖便利店、超市及酒店",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息含具体参数、价格和授权信息，但缺少原始出处链接。"
+      "credibilityReason": "IT之家引述晚点LatePost报道，信息具体含品牌门店数据，来源可靠，但属转述二手信息"
     },
     {
-      "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
-      "link": "https://www.solidot.org/story?sid=86112",
-      "pubDate": "Tue, 08 Dec 2026 17:45:50 +0800",
-      "contentSnippet": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增加了他们的工作负担，其中 17% 称工作负担大幅增加。71% 的在职受访者表示 AI 缩短了项目周期，78% 表示 AI 增加了他们的工作压力。一位叫 Lisa 的受访者表示：“我们没有把 AI 用在真正该用的地",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
+      "title": "2027 年高位内存千元机新玩法：曝有头部厂商做「优选 5G 手机」，ID 设计和硬件由 ODM 贴牌交付",
+      "link": "https://www.ithome.com/1/039/422.htm",
+      "pubDate": "Wed, 09 Dec 2026 10:17:39 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，博主 @数码闲聊站 刚刚发文，透露有头部厂商在做「优选 5G 手机」，属于 2027 年高位内存下的千元机新玩法。\n\n听说有头部厂商在做「优选 5G 手机」，ID 设计和硬件全都由 ODM 贴牌交付，最终直接上架商城和渠道，2027 年高位内存下的千元机新玩法……\n\n\n据IT之家此前报道，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰 12 月 7 日在微博发文谈到了今年内存涨价对科技行业的影响。他认为这是全手机行业共同面对的命题。这一年来，每家厂商都非常努力、竭尽全力。但行业里每个从业者都清楚，这一轮内存涨价远未结束，手机价格接下来还会继续上涨。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
-        "Solidot"
+        "IT之家"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "调查称近八成科技从业者认为AI增加工作量与压力",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体Solidot，有具体调查数据和样本量，但样本仅373人且非原始报告，代表性有限"
-    },
-    {
-      "title": "如何面试成为大厂的公关总监",
-      "link": "https://www.tmtpost.com/8232387.html",
-      "pubDate": "Tue, 08 Dec 2026 17:45:45 +0800",
-      "contentSnippet": "经济萧条，大厂招的不是公关总监，是一根保险丝。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体文章以隐喻探讨经济下行期大厂公关总监招聘的实质",
+      "aiSummary": "曝头部厂商2027年推ODM贴牌千元5G手机应对内存涨价",
       "credibilityScore": 55,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但内容为观点性评论，缺乏具体事实和数据支撑"
+      "credibilityReason": "IT之家为知名科技媒体，但核心信息源自博主爆料，无官方确认，细节有限"
+    },
+    {
+      "title": "联想拯救者预告 200W 多口屏显充电器：游戏本 / 平板 / 手机同充",
+      "link": "https://www.ithome.com/1/039/412.htm",
+      "pubDate": "Wed, 09 Dec 2026 10:13:24 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，联想拯救者今日发文预告了一款 200W 电竞多口电源适配器，命名为“LEGION 200W 超能矩阵”。\n据介绍，这款充电器支持多种主流快充协议，可同时为游戏本、平板和手机补能，并配备屏显功能，可实时显示输出功率。\n\n“多口”与“屏显”是这款预告信息中最明确的两个功能点。联想拯救者现有便携适配器多为单 C 口或通过一拖二线材实现双设备供电，而“超能矩阵”的命名暗示其在多设备功率分配上做了重新设计。\n作为参考，2025 年 3 月开售的拯救者 170W 氮化镓一拖二版本，首发价 299 元，为游戏本提供 140W 快充，同时可给第二台设备分配 30W 功率。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "联想拯救者预告200W多口屏显充电器，可同充游戏本平板手机",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息具体含产品命名、功能及前代价格参考，但属预告性质缺原始出处"
+    },
+    {
+      "title": "蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中",
+      "link": "https://www.tmtpost.com/8234370.html",
+      "pubDate": "Wed, 09 Dec 2026 18:10:03 +0800",
+      "contentSnippet": "从创新药、新材料到脑机接口，AI的投资价值最终取决于产业需求与商业兑现。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "蓝驰创投戎璟谈AI投资价值取决于产业需求与商业兑现",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体钛媒体，内容为投资人观点，逻辑清晰但缺具体数据细节"
+    },
+    {
+      "title": "独家 | 它石智航完成股改，传瑞银背景CFO加盟",
+      "link": "https://www.tmtpost.com/8233926.html",
+      "pubDate": "Wed, 09 Dec 2026 18:08:40 +0800",
+      "contentSnippet": "此次CFO人选的调整传闻，与它石智航股份制改造的时间节点较为接近，也进一步增加了外界对于其未来资本市场布局的想象空间。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "它石智航完成股改，传瑞银背景CFO加盟，引发资本市场布局猜测。",
+      "credibilityScore": 65,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体钛媒体，但核心信息为传闻，缺乏官方确认和具体数据支撑。"
+    },
+    {
+      "title": "导演罗素兄弟呼吁粉丝不要剧透《复仇者联盟 5：毁灭之日》，内地定档 12 月 16 日全球领先上映",
+      "link": "https://www.ithome.com/1/039/392.htm",
+      "pubDate": "Wed, 09 Dec 2026 10:02:23 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，导演罗素兄弟今日发布长文，呼吁粉丝不要剧透《复仇者联盟 5：毁灭之日》，并称本片并非终结，而是新的开始。\n\n据IT之家此前报道，漫威最新力作《复仇者联盟 5：毁灭之日》内地已定档 12 月 16 日全球领先上映。众多新老角色将齐聚一堂，开启漫威宇宙下一阶段。截至 12 月 5 日，本片预售总票房已突破 1 亿。\n\n影片将讲述多元宇宙的故事，会链接 X 战警、神奇四侠等超级英雄的世界。而毁灭博士在故事里将执行他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙。\n公开资料显示，《复仇者联盟 5：毁灭之日》将由罗素兄弟回归执导，小罗伯特・",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "罗素兄弟呼吁粉丝勿剧透《复仇者联盟5》，内地12月16日领先上映。",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，含定档、预售票房等具体信息，但属娱乐新闻且正文不完整。"
+    },
+    {
+      "title": "SEMI 报告：预计 2028 年全球半导体设备销售额将达 2790 亿美元",
+      "link": "https://www.ithome.com/1/039/390.htm",
+      "pubDate": "Wed, 09 Dec 2026 10:01:30 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，SEMI 近日公布《年终全球半导体设备预测报告》。\n该报告预测，2026 年全球原始设备制造商（OEM）的半导体制造设备销售额将达到创纪录的 1,820 亿美元（IT之家注：现汇率约合 1.22 万亿元人民币），较上一年 1,347 亿美元（现汇率约合 9,004.56 亿元人民币）的历史纪录同比增长 35.1%。\n该机构预计，半导体制造设备销售额将持续增长至 2028 年，2027 年和 2028 年分别达到 2,400 亿美元（现汇率约合 1.6 万亿元人民币）和 2,790 亿美元（现汇率约合 1.87 万亿元人民币）。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "SEMI预测2026年全球半导体设备销售额达1820亿美元，2028年增至2790亿美元",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家，引用SEMI权威报告，含具体年份数据和同比增速，信息详实可溯源"
+    },
+    {
+      "title": "苹果就 18.4 亿欧元欧盟反垄断罚款上诉：法院开庭审理，涉及 App Store 音乐流媒体规则",
+      "link": "https://www.ithome.com/1/039/388.htm",
+      "pubDate": "Wed, 09 Dec 2026 10:01:22 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，据道琼斯今日报道，苹果公司律师代表于当地时间 12 月 9 日上午出席欧盟普通法院庭审，对欧盟反垄断机构开出的 18.4 亿欧元（现汇率约合 133.5 亿元人民币）罚款提出上诉。\n公开报道显示，欧盟委员会于 2020 年开始调查苹果 App Store 条款。调查起因是 Spotify 提交的投诉。Spotify 的音乐流媒体业务与苹果自家的 Apple Music 存在竞争。\n欧盟委员会在 2024 年认定，苹果以不公平的方式阻止 Spotify 等音乐流媒体公司告知 iPhone 用户，App Store 之外还有更便宜的支付方式。\n苹果方面表示，监管机构",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "苹果就欧盟18.4亿欧元反垄断罚款出庭上诉，涉App Store音乐流媒体规则",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引道琼斯报道，事件、金额、时间、起因具体，有原始出处，属知名科技媒体"
+    },
+    {
+      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+      "link": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Wed, 09 Dec 2026 10:00:03 +0000",
+      "contentSnippet": "卡住苹果的，又是 AI\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
+      "sourceWeight": 82,
+      "allSources": [
+        "爱范儿"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "苹果台灯机器人计划明年入家，但Siri AI能力不足成阻碍",
+      "credibilityScore": 65,
+      "credibilityLevel": "medium",
+      "credibilityReason": "知名科技媒体但正文信息简略，缺乏具体数据与原始出处，标题含推测性表述"
+    },
+    {
+      "title": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
+      "link": "https://www.ithome.com/1/039/372.htm",
+      "pubDate": "Wed, 09 Dec 2026 09:56:12 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，据新华社从南京大学获悉，南京大学张爱铖教授与国家纳米科学中心郑强研究员组成的联合团队，利用国家航天局提供的嫦娥六号月壤样品，发现了特殊的纳米级磁铁矿细脉，首次为月球曾有液态水活动提供了岩石学证据。\n随着探测技术和样品分析能力进步，科学家相继在月球火山玻璃、月球矿物和月球表面探测到氢元素相关信号，并在月球极区发现了水冰存在的证据。\n\n“然而发现氢元素和水冰，与发现液态水，是两个不同的科学问题。”张爱铖说，水冰可以长期储存在寒冷环境中，而液态水不仅能迁移，还能溶解物质、参与化学反应，甚至改变岩石和矿物的组成。\nIT之家获悉，嫦娥六号任务从月球背面南极-艾特肯盆地取回",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "嫦娥六号月壤发现纳米级磁铁矿细脉，首次为月球曾有液态水活动提供岩石学证据",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转引新华社及南京大学研究成果，来源权威、细节具体、表述客观"
+    },
+    {
+      "title": "银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”",
+      "link": "https://www.ithome.com/1/039/352.htm",
+      "pubDate": "Wed, 09 Dec 2026 09:45:43 GMT",
+      "contentSnippet": "IT之家 12 月 9 日消息，据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示，2028 年具身智能将迎来属于自己的“ChatGPT 时刻”。\nIT之家从原报道获悉，王鹤表示，届时银河通用人形机器人的自主部署量将达到 1 万台，到 2030 年这一数字有望升至几十万台。\n至于具身智能进入“ChatGPT”时刻后是否还需要大量数据，王鹤进一步表示，“不是说我们不需要数据了，而是我们的模型已经吸收了足量的数据。”\n他类比当下的大模型，即问它什么问题，并不需要再单独给这个领域的专门数据做训练，它就能回答，只是能力有强有弱。具身大模",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "银河通用王鹤预测2028年具身智能迎ChatGPT时刻，部署量达1万台",
+      "credibilityScore": 72,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转述新浪科技对创始人的采访，有具体预测数据，但属企业高管愿景性言论"
     }
   ]
 }
