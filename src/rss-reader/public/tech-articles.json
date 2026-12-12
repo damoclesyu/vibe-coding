@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T14:19:02.502Z",
+  "generatedAt": "2026-12-12T14:12:00.608Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "美国网络司令部内网遭入侵，五角大楼已下令隔离软件开发系统",
-      "link": "https://www.ithome.com/1/040/755.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:16:51 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，据 NBC News 当地时间 12 月 10 日报道，美国网络司令部（US Cyber Command）旗下两处内网遭到外部入侵。目前尚不清楚入侵造成了多大程度的影响，也没有公开信息确认攻击者的身份、入侵途径以及是否有数据遭到窃取。\n与此同时，五角大楼（美国国防部，又称战争部）已下令暂停并隔离整个部门的软件开发系统，要求相关系统在出台新的安全要求前保持离线状态。\n\n据报道，五角大楼此次采取措施，源于一场针对美国国防部软件供应链的独立网络攻击活动。一家商业软件供应商此前通知美国国防部，其源代码遭到未经授权的修改。与此同时，攻击者还试图针对五角大楼用于构建、测试",
+      "title": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入",
+      "link": "https://www.ithome.com/1/041/034.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:20:26 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，据新华社报道，12 月 12 日，蚂蚁集团董事长井贤栋在香港举行的 ATEC2026 科技精英赛总决赛上致辞表示，蚂蚁集团将在 AI 时代加大在港战略投入，围绕 AI 科研、AI 应用等领域开展探索，参与香港人工智能产业生态建设。\n井贤栋表示，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，又与大湾区深度联动。科研成果有机会在丰富的产业场景中接受检验，也有机会更好地迈向全球市场。“这是香港对全球科技创新的独特价值。”\n“香港一直是蚂蚁迈向全球市场的重要支点。”井贤栋说，近年来蚂蚁持续投入 AI 基础研究与应用探索，希望让 AI 走进真实世界、惠",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,84 +16,205 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "美网络司令部内网遭入侵，五角大楼隔离软件开发系统",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家转引NBC News，来源较可靠，但细节有限且未获官方证实，影响范围不明"
-    },
-    {
-      "title": "消息称苹果新测 4 款 Pro 机型，明年 iPhone 新机数量或刷记录",
-      "link": "https://www.ithome.com/1/040/733.htm",
-      "pubDate": "Fri, 11 Dec 2026 11:26:46 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，博主 @数码闲聊站 今日爆料，苹果新测了 4 款 Pro 机型，除了已知的两个无边四曲屏，还会有两个直屏版，如果最终量产这个方案，明年 iPhone 新机型的数量有望刷新记录。\n\nIT之家注意到，今日早些时候，据韩媒 ETNews 援引供应链消息人士称，苹果目前正在开发两种版本的 iPhone 20 Pro 机型，一种版本采用全新的四曲面屏幕技术，实现近乎无边框的视觉效果；另外一种版本则继续沿用现有屏幕设计。\n报道称，这两种设计的机型在屏幕尺寸及其他硬件规格方面基本相同，主要区别在于屏幕边框设计。苹果之所以考虑同时推出两种版本，是担心并非所有 iPhone P",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "博主爆料苹果测试4款Pro机型，或刷新明年iPhone新机数量记录",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，但核心信息源自博主爆料，缺乏官方证实，仅韩媒供应链消息佐证"
-    },
-    {
-      "title": "钱学森 1992 年就建言发展新能源汽车，邹家华回信称“有远见”",
-      "link": "https://www.ithome.com/1/040/687.htm",
-      "pubDate": "Fri, 11 Dec 2026 10:42:32 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，据《科技日报》今日报道，上海交通大学钱学森图书馆三楼近期展出了十余封钱学森亲笔信的影印件。\n其中一封写于 1992 年 8 月 22 日的信件，记录了钱学森建议中国汽车工业跳过汽油、柴油阶段，直接发展新能源汽车的主张。\n该信件的收件人为时任国务院副总理邹家华。钱学森在信中建议，中国汽车工业应跳过汽油、柴油阶段，直接进入减少环境污染的新能源阶段。\n\n钱学森分析称，1992 年我国汽车产量预计达 65 万辆，到 21 世纪二三十年代可能增至 1000 万辆，环境保护将不可忽视。\n当时美国、日本及西欧已开始研发高效蓄电池和电动汽车。钱学森认为中国不应等待，应尽快制定",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钱学森1992年信件建议中国跳过燃油车直接发展新能源汽车",
+      "aiSummary": "蚂蚁集团董事长井贤栋宣布将在AI时代加大在港战略投入",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引《科技日报》报道及钱学森图书馆展品，有原始信件出处，信息具体可信"
+      "credibilityReason": "来源为IT之家转引新华社报道，有明确人物、场合和具体表态，信息可信度较高"
     },
     {
-      "title": "泰国反对党领导人成为间谍软件的目标",
-      "link": "https://www.solidot.org/story?sid=86142",
-      "pubDate": "Fri, 11 Dec 2026 16:10:58 +0800",
-      "contentSnippet": "加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。公民实验室的分析认为，手机遭到了 Paragon 公司间谍软件的入侵。从 2026 年 2 月至 6 月这部 iPhone 至少遭到过五次入侵。Natthaphong 以及民主党领导人和前总理 ​Abhisit Vejjajiva 在 11 月表示他们收到了苹果的安全警告，称他们的手机成为间谍软件的攻击目标。公民实验室是应 Natthaphong 本人的请求对手机进行了分析，经其同意发布了调查结果。",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
+      "title": "商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场，提醒不要做有损中美经贸关系稳定的事",
+      "link": "https://www.ithome.com/1/041/026.htm",
+      "pubDate": "Sat, 12 Dec 2026 11:15:07 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，商务部新闻发言人今日就约谈通用汽车等美国车企有关问题答记者问。\n发言人确认，商务部近日约谈了通用汽车等美国车企，了解《2026 年网联汽车安全法案》具体情况，并提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。\n他表示，长期以来中国政府欢迎美国车企来华投资兴业，致力于提供稳定、公平和可预期的营商环境，使外国企业在华与中国企业、中国产品开展公平公正竞争。中方信守承诺、履行世贸组织规则。\n发言人指出，美国近年来保护主义大行其道，对中国汽车加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用。\n现在美方又以",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
       "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "商务部约谈通用汽车等美车企，就网联汽车安全法案表明立场",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，引述商务部发言人答记者问，来源权威，内容具体，但正文摘要不完整"
+    },
+    {
+      "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+      "link": "https://www.ithome.com/1/040/962.htm",
+      "pubDate": "Sat, 12 Dec 2026 07:49:43 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，国家企业信用信息公示系统显示，OpenAI 在华落地的首家实体公司“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。\n据路透社报道，一位 OpenAI 发言人表示，子公司“奥链”的设立是为支持供应链运营。\n该发言人表示，OpenAI 需要从中国供应商处采购部分专用零部件，这与苹果、谷歌、Meta 和亚马逊等其他开发",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "OpenAI在华设立首家子公司奥链，回应称支持供应链运营",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家报道，引用国家企业信用公示系统及路透社，信息具体有据"
+    },
+    {
+      "title": "奇瑞、蔚来、江淮等拟新设合营企业，从事纯电动乘用车相关技术研发、供应链管理服务等",
+      "link": "https://www.ithome.com/1/040/955.htm",
+      "pubDate": "Sat, 12 Dec 2026 07:28:36 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，上海市市场监督管理局于 12 月 10 日公示了奇瑞汽车股份有限公司与蔚来控股有限公司等经营者新设合营企业案。\n\n公示表显示，奇瑞汽车股份有限公司（“奇瑞汽车”）与蔚来控股有限公司（“蔚来控股”）、安徽江淮汽车集团股份有限公司（“江淮汽车”）、安徽星丛云创科技有限公司（“星丛云创”）及安徽省未来智车创新科技有限公司（“创新科技”）等相关方签署合资协议，拟在中国境内新设合营企业（以下称“本次交易”）。\n合营企业主要从事纯电动乘用车相关技术研发、供应链管理服务、人力资源外包服务、工业软件销售等业务。\n本次交易完成后，奇瑞汽车、蔚来控股分别持有合营企业 20% 股权",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "奇瑞、蔚来、江淮等签署协议拟新设合营企业，从事纯电动乘用车技术研发等业务",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家报道，引用上海市市监局公示信息，含股权比例等具体细节，来源可查证"
+    },
+    {
+      "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
+      "link": "https://www.ithome.com/1/041/045.htm",
+      "pubDate": "Sat, 12 Dec 2026 13:38:45 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。\n报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元（IT之家注：现汇率约合 133.8 万元人民币）基本年薪及股票期权。三星泰勒工厂同等资历工程师基本年薪约 12 万美元（现汇率约合 80.3 万元人民币），特斯拉开出的底薪高出近 70%，计入股权激励后总薪酬约为两倍。\n据报道，三星目前在奥斯汀雇用约 3000 人，在泰勒雇用约 1500 人。泰勒 Fab 1 已进入试",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "韩媒称特斯拉高薪挖角三星工程师，底薪高近70%",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转引韩媒报道，含具体薪资与人数数据，但属二手转述、单一信源"
+    },
+    {
+      "title": "光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化",
+      "link": "https://www.ithome.com/1/041/043.htm",
+      "pubDate": "Sat, 12 Dec 2026 13:08:27 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，光荣特库摩今日发布了《三国志》系列 40 周年纪念视频。并宣布《三国志 15》目前正在全力开发中，并表示新作将带来“前所未见的进化”。\n\n《三国志》系列于 1985 年 12 月 10 日推出首部作品，至今已有 40 年历史。光荣特库摩发布的纪念视频回顾了系列发展历程，并以《三国志 15》的开发消息作为后续作品的预告。\n\n目前，官方尚未公布《三国志 15》的具体玩法、游戏系统、发售平台及上市时间等信息。IT之家后续将保持关注。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "光荣特库摩宣布《三国志15》全力开发中，称将带来前所未见的进化",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息源自官方40周年纪念视频，但细节有限、无具体数据"
+    },
+    {
+      "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+      "link": "https://www.ithome.com/1/041/042.htm",
+      "pubDate": "Sat, 12 Dec 2026 13:07:08 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0  将带来改善：开启防窥后，亮度比上代提高 40%。\n\nIT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。\n在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "博主爆料三星S27 Ultra防窥屏2.0开启防窥后亮度提升40%",
+      "credibilityScore": 62,
+      "credibilityLevel": "medium",
+      "credibilityReason": "知名科技媒体转载，但核心数据源自博主爆料，无官方确认，细节有限"
+    },
+    {
+      "title": "漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映",
+      "link": "https://www.ithome.com/1/041/041.htm",
+      "pubDate": "Sat, 12 Dec 2026 13:01:06 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，漫威影业今日宣布《复仇者联盟 5》预售票房破 2 亿，中国内地将于 12 月 16 日全球领先上映。\n\n《复仇者联盟 5》电影票预售于 12 月 4 日正式开启，影片将讲述多元宇宙的故事，会链接 X 战警、神奇四侠等超级英雄的世界。而毁灭博士在故事里将执行他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙。\n\nIT之家注意到，目前，《复仇者联盟 5》发行通知已出，12 月 16 日 9 点中国大陆首映，没有像《复仇者联盟 4》那样的零点场首映。\n本片将由罗素兄弟回归执导，小罗伯特・唐尼、克里斯・埃文斯、克里斯・海姆斯沃斯、佩德罗・",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "漫威宣布《复仇者联盟5》中国内地预售票房破2亿，12月16日全球领先上映",
+      "credibilityScore": 75,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息含具体日期、票房数据及发行细节，但属娱乐新闻且缺少官方原始链接"
+    },
+    {
+      "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
+      "link": "https://www.ithome.com/1/041/040.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:51:41 GMT",
+      "contentSnippet": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。\n大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高度源于向下的积累，昇腾将进一步与产业界深入实践交流，为开发者带来成就、为伙伴带来增长、为客户带来价值。\n\nIT之家在现场获悉，过去一年，越来越多客户和伙伴基于昇腾原生合作，推出有竞争力的模型和能力并开源反哺产业，如 DeepSeek、MiniMax、Kimi、GLM、讯飞星火、电信星辰等。\n明年，国内大模型参数规模从 T 级加速迈向 10T 级规模，昇腾超节",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "华为张熙伟称明年国内大模型迈向10T级，昇腾提升软件生态易用性",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家现场报道，引述华为高管具体言论及大会信息，来源明确，但技术细节有限"
+    },
+    {
+      "title": "原道 B90 动圈平头耳机开售：14.8mm 动圈、类钢琴烤漆幻彩腔体，249 元起",
+      "link": "https://www.ithome.com/1/041/039.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:37:06 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，原道 B90 动圈平头耳机现已开售，售价 249 元起：\n\n3.5mm 无麦：249 元\n\n3.5mm 带麦：259 元\n\n4.4mm 平衡：269 元\n\n\n这款耳机搭载 14.8mm 全频动圈单元，振膜部分采用镀钛球顶复合振膜，音圈采用 CCAW 轻量高效音圈；沿用经典 PK 开放式腔体，采用后腔泄压、前腔出音的结构设计；腔体表面采用 UV 光固化工艺，呈现类钢琴烤漆质感。\n\n这款耳机标配双绞高纯度无氧铜镀银线材，提供 3.5mm 单端（无麦 / 带麦可选）与 4.4mm 平衡版本可选；标配实心与中空两种调音海绵套，可裸塞直接聆听，也可根据耳廓贴合度与听音偏",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "原道B90平头耳机开售，14.8mm镀钛动圈，249元起",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，产品参数、价格、工艺细节具体，信息源自厂商发布"
+    },
+    {
+      "title": "领克 900L 旗舰大七座 SUV 上市：全系标配 EM-P 900V 超级电混，限时置换价 28.98 万元起",
+      "link": "https://www.ithome.com/1/041/037.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:35:43 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 上市，搭载 900V 超级电混，共推出四款车型，官方指导价 30.98 万元起，限时置换价 28.98 万元起。\n\n320 长续航 Halo 官方指导价 30.98 万元，限时置换价 28.98 万元\n\n320 长续航 Ultra 官方指导价 32.98 万元，限时置换价 30.98 万元\n\n430 超长续航 Ultra 官方指导价 34.98 万元，限时置换价 32.98 万元\n\n430 长续航 Ultra+ 官方指导价 36.98 万元，限时置换价 34.98 万元\n\n\n据IT之家了解，新车长宽高分别为 5280/199",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "领克900L旗舰大七座SUV上市，全系标配900V超级电混，限时置换价28.98万元起。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含车型价格配置，但正文摘要不完整且缺少原始出处引用。"
+    },
+    {
+      "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19",
+      "link": "https://www.ithome.com/1/041/036.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:31:45 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。\n作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。\n\n新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和 CLI 连接器管理能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉等官方连接器，支持统一管理账号与授权、按需加载 MCP 工具，以及从 Codex 和 Claude Code 导入 MCP 服务器。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家",
+        "钛媒体",
         "Solidot"
       ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "公民实验室报告泰国反对党领导人iPhone遭Paragon间谍软件多次入侵",
-      "credibilityScore": 82,
+      "coverageCount": 3,
+      "coverageBoost": 10,
+      "aiSummary": "DeepSeek Harness 0.3.0首个候选版发布，新增代码审阅与多平台连接器",
+      "credibilityScore": 92,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体Solidot，引用多伦多大学公民实验室原始报告，细节具体，但缺少官方回应与独立验证"
+      "credibilityReason": "来源为IT之家等知名科技媒体，版本号、功能细节具体，但缺少官方原始链接（多源覆盖 +10）"
     },
     {
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "link": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
-      "pubDate": "Fri, 11 Dec 2026 14:00:00 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "DoorDash将大模型搜索成本降低98%，但原生搜索在信息时效性上仍占优。",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名技术媒体InfoQ，标题含具体数据，但正文缺失无法核实细节。"
-    },
-    {
-      "title": "长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行",
-      "link": "https://www.ithome.com/1/040/762.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:59:22 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，长城汽车董事长魏建军今日发布视频，表示自己作为一名骑车近 40 年的摩友，就摩托车和产业政策，有些心里话和大家分享。\n\n魏建军回顾了建国后摩托车从进口到国产的历程，1986 年成为摩托车 13 年报废政策的重要起点。（IT之家注：1986 年，国家经委、计委等部委联合发布了 《关于加速老旧汽车报废更新的暂行规定》（经机〔1986〕560 号），这被普遍视为国内机动车强制报废制度的早期框架。）\n魏建军指出，在新时代下，摩托车不再只是生产资料，更是体育娱乐和新生活方式的表达。他引用数据称，2025 年中国摩托车出口达 800 亿元，本田摩托车板块年收入 1900",
+      "title": "海康威视：终止分拆控股子公司海康机器人上市",
+      "link": "https://www.ithome.com/1/041/035.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:26:56 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案，同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件。\n公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。\n\nIT之家注意到，海康威视筹划海康机器人分拆上市已久。公告显示，2021 年 12 月，海康威视董事会同意授权公司经营层启动分拆海康机器人至境内上市的前期筹备工作。2022 年，海康威视董事会、股东大会审议通过相关分拆上市议案。2023 年 3 月，海康机器人向深交所创业板递交申请材料并获受理。\n公开资料显示，海康机器人是面向",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -101,33 +222,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "魏建军呼吁改革摩托车13年报废政策，称旧规束缚市场与国际竞争力",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引述企业高管公开视频及政策文号，信息具体，但数据引用不完整"
-    },
-    {
-      "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
-      "link": "https://www.ithome.com/1/040/761.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:42:02 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。\n公告依据《生成式人工智能服务管理暂行办法》等法规制定，旨在维护平台交易秩序。闲鱼公告列出六类重点治理对象。IT之家附原文如下：\n1、境外大模型相关商品及服务\n\n平台禁止发布或交易境外大模型账号买卖、出租、共享服务，会员订阅代购、代充值服务，以及面向境外大模型提供的代注册、代下载、代部署、代问答、代生成内容等服务。本条涉及的产品包括但不限于 ChatGPT、Claude、Gemini、Sora 等。商品及服务的认定以实际提供的内容为准。通过变更名称、隐去模型",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "闲鱼发布AI商品治理公告，禁止境外大模型账号及API中转交易",
+      "aiSummary": "海康威视公告终止分拆海康机器人至创业板上市并撤回申请",
       "credibilityScore": 88,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用官方公告原文及法规依据，信息具体详实"
+      "credibilityReason": "IT之家报道，引用公司公告及时间线，信息具体，来源可靠"
     },
     {
-      "title": "899 元铭瑄 MS-eSport B850M PRO WIFI6E 主板开售：10+2+1 相 55A 供电，三 M.2",
-      "link": "https://www.ithome.com/1/040/760.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:39:24 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，铭瑄 MS-eSport B850M PRO WIFI6E「大天王星」主板已正式开售，京东售价为 899 元，学生 879 元。\n京东铭瑄 MS-eSport B850M PRO WIFI6E 大天王星主板支持 7800X3D/9800X3D/9700X (AMD B850/socket AM5)899 元直达链接\n该主板采用标准 Micro ATX 板型，尺寸为 245×245mm，外观方面采用「冰蓝星环」设计语言，黑色 PCB 搭配银灰色阳极散热装甲，并提供 3 年质保。\n它提供了 4 条内存插槽，搭载 10+2+1 相 55A DrMOS 供电，提供 2",
+      "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
+      "link": "https://www.ithome.com/1/041/033.htm",
+      "pubDate": "Sat, 12 Dec 2026 12:15:12 GMT",
+      "contentSnippet": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 495 处理器，并提供最高 192GB LPDDR5X 统一内存，面向专业 3D 设计、渲染以及本地 AI 模型运行等工作负载。\n这款新机预计将于 2027 年 2 月在惠普官网开售，目前官方尚未公布具体售价。\n\n据惠普官方介绍，Z2 Mini G3a 机身尺寸为 8.55 × 16.8 × 20cm，体积约 2.87L，重约 2.3kg 起；内置 300W 电源，最高能效为 92%，支持有源功率因数",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -135,15 +239,15 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "铭瑄MS-eSport B850M PRO WIFI6E主板开售，售价899元",
+      "aiSummary": "惠普发布Z2 Mini G3a迷你工作站，搭载AMD锐龙AI Max+ PRO 495及192GB内存",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息含具体规格参数、价格及购买链接，来源可靠"
+      "credibilityReason": "IT之家为知名科技媒体，产品参数具体详实，引用惠普官方介绍，信息可核验"
     },
     {
-      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "link": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
-      "pubDate": "Fri, 11 Dec 2026 13:36:15 GMT",
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+      "pubDate": "Sat, 12 Dec 2026 12:00:00 GMT",
       "contentSnippet": "点击查看原文>",
       "sourceName": "InfoQ中文",
       "sourceWeight": 78,
@@ -152,112 +256,10 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "讯飞AIKit为物联网设备提供三项离线语音能力，InfoQ实测。",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名技术媒体InfoQ，主题具体，但正文缺失，无法核实技术细节与数据。"
-    },
-    {
-      "title": "vivo 声明：S70 系列新品发布会采用定向邀约制，未开放任何售票渠道",
-      "link": "https://www.ithome.com/1/040/759.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:32:47 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，vivo 今晚发布官方声明：vivo S70 系列新品发布会采用定向邀约制，未开放任何售票渠道，亦未授权任何第三方售卖入场资格。\n声明提到，针对目前网络上出现的各类声称可代购、转售发布会门票的虚假信息，vivo 在此郑重提醒广大消费者与粉丝，请大家切勿轻信，谨防受骗。\n\nvivo S70 系列手机定档 12 月 14 日 19:00 发布，新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买），分为 vivo S70、S70 旗舰版两款机型。官方现已公布新机三款配色：雪地精灵、晴空蓝、星空黑。\n\n\n\nvivo 官方今日宣布，vivo S70",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "vivo声明S70发布会为定向邀约制，未售票并提醒防骗",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容基于vivo官方声明，信息具体且客观，但缺少原始声明链接"
-    },
-    {
-      "title": "卢放因工作安排调整辞任岚图汽车董事长，蒋焘接任",
-      "link": "https://www.ithome.com/1/040/758.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:27:04 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，岚图汽车今日晚间在港交所发布公告，因工作安排调整，卢放已辞任公司董事长、执行董事等职务，执行董事蒋焘获选举为董事会董事长，均自 2026 年 12 月 11 日起生效。\n公告显示，卢放已确认其与董事会并无意见分歧，亦无其他与辞任有关的事项须提请股东及联交所垂注。辞任生效后，董事会成员由 9 名变为 8 名，未低于《公司法》规定的法定最低人数，公司正物色合适人选填补空缺，并将适时完成委任程序。\n\n▲ 卢放\n\n▲ 左：蒋焘\n据公告披露，蒋焘现年 47 岁，现任公司董事长、党委书记、执行董事、总经理、首席执行官。他于 2021 年 6 月公司成立以来一直担任首席运营",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "卢放辞任岚图汽车董事长，执行董事蒋焘接任",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家报道，引用港交所公告原文，信息具体含人事细节，来源可靠"
-    },
-    {
-      "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
-      "link": "https://www.ithome.com/1/040/757.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:27:03 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，12 月初，苹果在上海办了一场 Apple at Work 活动，这个活动主要就是面向企业客户的商务解决方案与案例展示项目，而这次活动到场分享的四家企业分别是三顿半、哈啰、小鹏和汪氏皮影。\n四家企业代表轮流上台，分享了他们是如何把 AI 模型放进自家的 Mac 和 iPad 里跑、怎么把端侧 AI 塞进日常工作流的。看完之后，相信大家对苹果在 AI 产业落地方面所能够做到的事情会有新的认识。\n\n一台 Mac mini，数完 4800 万个空罐\n三顿半的字母系列咖啡有 26 款不同风味，顾客常按喜好散买，结账时店员要逐颗区分清点，一直是门店效率的瓶颈。现在这个环",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "苹果在上海举办Apple at Work活动，展示四家企业用Mac和iPad运行端侧AI的案例。",
+      "aiSummary": "InfoQ报道AICon北京数字员工Agent架构设计与落地实践",
       "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容具体有企业案例，但缺少原始出处和独立验证。"
-    },
-    {
-      "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
-      "link": "https://www.tmtpost.com/8237630.html",
-      "pubDate": "Fri, 11 Dec 2026 21:22:38 +0800",
-      "contentSnippet": "宝利国际的第二曲线就在眼前。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "宝利国际3.14亿收购光模块资产，池州国资入主后转型提速",
-      "credibilityScore": 75,
-      "credibilityLevel": "high",
-      "credibilityReason": "钛媒体为知名科技媒体，标题含具体金额与主体，但正文摘要过简，缺少交易细节与原始出处"
-    },
-    {
-      "title": "iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》",
-      "link": "https://www.ithome.com/1/040/756.htm",
-      "pubDate": "Fri, 11 Dec 2026 13:21:17 GMT",
-      "contentSnippet": "IT之家 12 月 11 日消息，近期 AI 逆向实现了很多有趣的项目，让不少设备有了新玩法。而其中最受大家关注的就包括让小米手机刷入苹果 iOS。此前，开发者 @江灵夏草 就在 REDMI K90 Pro Max 上成功刷入 iOS 17 系统。\n\nIT之家注意到，B站 UP 主“iiiiol”最新分享，他成功为小米 REDMI K90 手机刷入了苹果 iOS 26 系统。经过优化调试，目前已实现在 iOS 系统下 120 帧游玩《王者荣耀》。\n\n这名 UP 主在评论区还透露了最新的优化进度，目前 REDMI K90 刷入 iOS 系统还没到完美的地步：桌面、Wi-Fi、相机、外放、王者这些",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "B站UP主称REDMI K90刷入iOS 26并实现120帧玩王者荣耀",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，但消息源自B站UP主个人项目，缺乏官方或原始技术出处验证"
-    },
-    {
-      "title": "告别规模安慰，出行市场进入盈利验证期",
-      "link": "https://www.tmtpost.com/8237674.html",
-      "pubDate": "Fri, 11 Dec 2026 21:14:09 +0800",
-      "contentSnippet": "2026年出行行业并没有变坏，只是回到了更真实的经营环境。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体称2026年出行行业回归真实经营环境，进入盈利验证期",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体钛媒体，但摘要仅一句观点性表述，缺少数据与原始出处支撑"
+      "credibilityReason": "InfoQ为知名技术媒体，主题专业，但正文缺失仅有标题摘要，细节无法核实"
     }
   ]
 }
