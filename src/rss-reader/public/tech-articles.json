@@ -1,48 +1,14 @@
 {
-  "generatedAt": "2026-12-14T13:14:29.578Z",
+  "generatedAt": "2026-12-15T19:01:01.000Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价",
-      "link": "https://www.ithome.com/1/041/729.htm",
-      "pubDate": "Mon, 14 Dec 2026 10:38:23 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，据台媒《经济日报》援引供应链消息，台积电下季度成熟制程价格涨幅约一成，部分 IC 设计公司为转移成本，也将对客户调价，瑞昱即为代表厂商之一。\n报道称台积电向来不评论价格问题，先前已强调定价始终以策略导向，而非以机会导向，持续与客户紧密合作以提供价值。\n瑞昱也不评论价格议题。该公司先前在业绩说明会提到，晶圆代工与委外封测的成本仍处于波动状态，将采取审慎的定价策略，而非仅为了拉高毛利率而调涨价格，目前正与供应链伙伴及客户合作，寻求双方都能接受的方案以因应成本压力。\nIT之家注意到，有 IC 设计公司高管指出，今年涨过一次价，只有部分较低端产品的订单流失，明年 1",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "台积电成熟制程下季涨价约一成，部分IC设计公司跟涨",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为IT之家转引台媒供应链消息，台积电与瑞昱均未证实，缺乏官方数据支撑"
-    },
-    {
-      "title": "东航 C919 将执飞上海 — 澳门航线，实现港澳航点全覆盖",
-      "link": "https://www.ithome.com/1/041/641.htm",
-      "pubDate": "Mon, 14 Dec 2026 09:18:22 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，中国东航今日宣布，2026 年 12 月 19 日，在澳门回归祖国 27 周年之际，东航计划新开由 C919 执飞的上海-澳门航线。该航线开通后，将成为澳门地区首条 C919 定期商业航线，也标志着东航 C919 实现港澳航点全覆盖。\n新航线计划每天一班，去程 MU2007 航班 12:50 从上海浦东国际机场起飞，15:30 抵达澳门；回程航班 16:30 从澳门起飞，18:55 抵达上海（航班具体时刻信息以系统查询为准）。\n\n作为 C919 全球首发用户，东航目前拥有国内航司规模最大的 C919 机队。截至 2026 年 12 月，东航 C919 飞机已累",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "东航C919将于12月19日新开上海—澳门航线，实现港澳航点全覆盖。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含航班号与时刻，引用东航官方宣布，但正文摘要截断缺少完整数据。"
-    },
-    {
-      "title": "造车12年，贾跃亭错过了中国汽车工业的黄金十年",
-      "link": "https://www.tmtpost.com/8239646.html",
-      "pubDate": "Mon, 14 Dec 2026 16:58:53 +0800",
-      "contentSnippet": "十二年后，中国汽车供应链已经能把整套量产方案打包出口，贾跃亭却在这场长跑的终点前，把整车业务摆上了投行的待售清单",
+      "title": "从制造到调用，187页报告，拆解中美算力布局",
+      "link": "https://www.tmtpost.com/8239519.html",
+      "pubDate": "Tue, 15 Dec 2026 21:51:56 +0800",
+      "contentSnippet": "73倍、11倍和8倍。",
       "sourceName": "钛媒体",
       "sourceWeight": 82,
       "allSources": [
@@ -50,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "贾跃亭造车12年未果，FF整车业务挂牌待售，错失中国汽车黄金期",
-      "credibilityScore": 78,
+      "aiSummary": "钛媒体发布187页报告，拆解中美算力布局与差距倍数。",
+      "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "钛媒体为知名科技媒体，内容有行业背景支撑，但摘要偏评论性，缺少具体数据与原始出处"
+      "credibilityReason": "来源为知名科技媒体钛媒体，报告篇幅具体，但摘要仅列倍数缺细节，未见原始报告出处。"
     },
     {
-      "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
-      "link": "https://www.ithome.com/1/041/635.htm",
-      "pubDate": "Mon, 14 Dec 2026 08:54:54 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。\n为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。\n\nIT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。\n此前，三星电子曾在第三季度业绩发布电话会议上表示，将于明年上半年启动 HBM4E 量产，并从下半年开始正式扩大产能。\n三星电子今年 5 月在全球首次向客户供应了",
+      "title": "量子计算公司 Quantinuum 向 Monarch Quantum 投资 4000 万美元，加码美国光子技术供应链",
+      "link": "https://www.ithome.com/1/042/465.htm",
+      "pubDate": "Tue, 15 Dec 2026 13:29:50 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，量子计算公司 Quantinuum 宣布向先进光子技术开发商及制造商 Monarch Quantum 战略投资 4,000 万美元（IT之家注：现汇率约合 2.68 亿元人民币）。此次投资采用优先有担保可转换票据的形式，并可追加投资 2,000 万美元（现汇率约合 1.34 亿元人民币）。\nIT之家了解到，此次深化合作建立在双方此前为 Apollo 开发激光光源引擎的基础之上。作为参考，Apollo 是 Quantinuum 计划于 2029 年推出的全容错量子计算机。双方将加快相关研发工作，并将合作范围扩展至 Lumos 的激光光源引擎子系统。\nMonarc",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -67,33 +33,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "三星电子拟明年3月全球首量产HBM4E，提前配合英伟达新加速器上市。",
+      "aiSummary": "Quantinuum向Monarch Quantum战略投资4000万美元，加码光子技术供应链",
       "credibilityScore": 78,
       "credibilityLevel": "medium-high",
-      "credibilityReason": "IT之家引韩媒Sedaily，信息具体含时间节点与客户背景，但属转述未获官方确认。"
+      "credibilityReason": "知名科技媒体IT之家报道，含具体投资金额、票据形式及产品细节，信息较详实，但缺少原始出处链接"
     },
     {
-      "title": "GitHub 放弃 CSS-in-JS，转而采用 CSS Modules，经过三年迁移后服务器端渲染（SSR）速度提升了 55%",
-      "link": "https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&utm_medium=article",
-      "pubDate": "Mon, 14 Dec 2026 13:00:00 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "GitHub弃用CSS-in-JS转CSS Modules，三年迁移后SSR速度提升55%",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "InfoQ为知名技术媒体，报道含具体迁移周期与性能数据，但正文摘要缺失，无法核验原始出处"
-    },
-    {
-      "title": "瑞芯微创始人励民拟向浙大教育基金会捐赠 85-90 万股，价值约 1.8 亿元-1.9 亿元",
-      "link": "https://www.ithome.com/1/041/771.htm",
-      "pubDate": "Mon, 14 Dec 2026 12:48:01 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，瑞芯微今日晚间公告，公司股东励民拟向浙江大学教育基金会无偿捐赠其直接持有的 85-90 万股瑞芯微无限售条件流通股。按 12 月 14 日收盘价 213.37 元 / 股计算，对应市值约 1.8 亿～1.9 亿元。\n\n\n公告显示，2026 年 12 月 11 日，励民与浙江大学教育基金会签订《捐赠协议书》及其补充协议，自愿向母校无偿捐赠上述股份，所涉股份占公司总股本的 0.20%-0.21%。捐赠前，励民直接持有公司股份 157,504,892 股，占总股本 37.20%；捐赠后持股数量为 156,604,892~156,654,892 股，持股比例降至 36",
+      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+      "link": "https://www.ithome.com/1/042/521.htm",
+      "pubDate": "Tue, 15 Dec 2026 18:15:39 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。\n   \n 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。\n 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。\n 附 visionOS 27 发布历史：\n  \n2026-12-15：visionOS 27.3 (24N311)\n \n2026-12-08：visionOS 27.3 RC (24N31",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -101,67 +50,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "瑞芯微创始人励民拟向浙大教育基金会捐赠85-90万股，市值约1.8-1.9亿元。",
-      "credibilityScore": 92,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引用公司公告，数据具体（股价、股数、持股比例），信息详实有原始出处。"
-    },
-    {
-      "title": "315 米世界第一高坝：四川双江口水电站全容量投产，设计年均发电量约 77 亿千瓦时",
-      "link": "https://www.ithome.com/1/041/770.htm",
-      "pubDate": "Mon, 14 Dec 2026 12:46:04 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，据央视新闻报道，12 月 14 日，大渡河双江口水电站 1 号机组顺利通过 72 小时试运行，至此，电站 4 台机组全部投产发电，总装机容量达 200 万千瓦，为西南地区能源保供和新型能源体系建设再添支撑。\n\nIT之家注：双江口水电站由国家能源集团开发建设，位于四川省阿坝藏族羌族自治州境内。电站大坝设计坝高 315 米，为世界第一高坝；安装 4 台单机容量 50 万千瓦的混流式水轮发电机组，设计多年平均发电量约 77 亿千瓦时。作为大渡河上游控制性水库和龙头电站，工程以发电为主，兼顾防洪。\n双江口水电站于 2015 年开工建设，2026 年 6 月首台机组投产",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "四川双江口水电站4台机组全投产，总装机200万千瓦，世界第一高坝。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "引用央视新闻，数据具体（坝高、装机、发电量），来源权威，信息详实。"
-    },
-    {
-      "title": "玛莎拉蒂换标尊界，究竟是谁高攀了谁？",
-      "link": "https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pubDate": "Mon, 14 Dec 2026 12:37:21 +0000",
-      "contentSnippet": "生意，不过是各取所需。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "sourceName": "爱范儿",
-      "sourceWeight": 82,
-      "allSources": [
-        "爱范儿"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "爱范儿评论玛莎拉蒂与尊界换标合作，探讨双方各取所需。",
-      "credibilityScore": 55,
+      "aiSummary": "苹果推送visionOS 27.4开发者预览版Beta，版本号24N5531g，距上次更新8天。",
+      "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但正文仅一句评论，缺少事实细节与数据支撑，信息量不足。"
+      "credibilityReason": "来源为知名科技媒体IT之家，版本号等细节具体，但由机器人发布且无更新内容，属常规推送简讯。"
     },
     {
-      "title": "vivo 头戴降噪耳机推出“暮夜黑”版本：重 238g、至高 75 小时续航，439 元起",
-      "link": "https://www.ithome.com/1/041/769.htm",
-      "pubDate": "Mon, 14 Dec 2026 12:35:04 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，vivo S70 系列新品发布会今晚举行，除了手机产品外，vivo 头戴降噪耳机还推出了全新“暮夜黑”版本，官方零售价依旧为 499 元（京东自营标价 439 元）。\n\n\nvivo 头戴降噪耳机于今年 5 月发布，采用人体工程学设计，整体重量 238g，首发可选云雾白、微风紫两种配色，拥有“发丝友好转轴”，号称调节时能够有效避免夹头发。\n该耳机搭载 40mm 动圈单元，拥有 Hi-Res 小金标认证，同时其延迟低至 47ms，支持空间音效功能，支持连接多台设备。耳机内置电池提供至高 75 小时续航。\nIT之家附录耳机参数：\n\n京东 vivo 头戴降噪耳机 暮夜",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "vivo头戴降噪耳机新增暮夜黑配色，重238g，续航75小时，售价439元起。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体IT之家，参数具体，价格明确，但缺少官方直接引用。"
-    },
-    {
-      "title": "比特币的知名投资者纷纷退出",
-      "link": "https://www.solidot.org/story?sid=86161",
-      "pubDate": "Mon, 14 Dec 2026 20:28:15 +0800",
-      "contentSnippet": "在经历 14 个月的熊市之后，比特币的知名投资者选择了退出。他们决定退出的理由并不相同。《富爸爸穷爸爸(Rich Dad Poor Dad)》作者 Robert Kiyosaki 是在目睹 AI 技术足够先进到能破解加密技术后决定退出。虽然 NSA 强调 AI 目前还不会构成直接威胁，尽管如此数天内有很多多年来一直没有移动的比特币进行了转移，其中包括 2009 年的比特币。库班（Mark Cuban）接受采访时表示，他是在 2020 年左右首次买入比特币，将其视为一种容易转移的数字黄金。很多投资者都认为在地缘政治或金融动荡时期人们更可能转向比特币。库班指出，当动荡真的发生时，比特币的表现和其它",
+      "title": "死亡星系周围仍然有大量气体",
+      "link": "https://www.solidot.org/story?sid=86177",
+      "pubDate": "Wed, 16 Dec 2026 00:50:22 +0800",
+      "contentSnippet": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约",
       "sourceName": "Solidot",
       "sourceWeight": 75,
       "allSources": [
@@ -169,16 +67,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "比特币熊市持续14个月，知名投资者因AI破解风险等不同理由退出。",
-      "credibilityScore": 62,
+      "aiSummary": "ALMA观测发现早期死亡星系周围仍有大量造星气体，但分布稀疏未能形成新恒星。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体Solidot，内容基于ALMA实际观测，技术细节具体，逻辑清晰，但缺少原始论文引用。"
+    },
+    {
+      "title": "韩国全民 AI 服务启用第一天故障频发",
+      "link": "https://www.solidot.org/story?sid=86175",
+      "pubDate": "Wed, 16 Dec 2026 00:06:54 +0800",
+      "contentSnippet": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
+      "sourceName": "Solidot",
+      "sourceWeight": 75,
+      "allSources": [
+        "Solidot"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "韩国全民AI服务首日故障频发，涉及答案错误、搜索失灵和访问卡顿。",
+      "credibilityScore": 75,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技社区，但内容简略、缺乏具体数据与原始出处，AI破解加密说法未充分核实。"
+      "credibilityReason": "来源为知名科技媒体，内容具体但缺少官方数据或原始出处，故障细节较简略。"
     },
     {
-      "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
-      "link": "https://www.ithome.com/1/041/766.htm",
-      "pubDate": "Mon, 14 Dec 2026 12:08:09 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高 4K 的几何分辨率和 8K 的纹理分辨率，同时 Seed3D 3.0 针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。\n\n据介绍，本次升级主要体现在三个方面：\n\n几何生成更精细，结构还原更完整：Seed3D 3.0 最高支持 4K 级几何分辨率，并提供五档几何生成精度供选择，兼顾快速预览与精细制作需求。模型支持输入 1–6 张多视角参考图，通过补充侧面、背面等视角信息，能更完整、准确地还原物体结",
+      "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+      "link": "https://www.ithome.com/1/042/514.htm",
+      "pubDate": "Tue, 15 Dec 2026 16:00:00 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。\n据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元。城市票房方面，上海、北京、广州、成都、深圳、杭州位居前列。\n\nIT之家此前报道，该影片将于 12 月 16 日上午 9 时起片，没有零点场，制式覆盖 2D、3D、CINITY、IMAX、中国巨幕与杜比影院。中国内地是全球唯一可观看 IMAX 版本的市场。\n\n首波社交媒体口碑解禁后，评价呈现两极分化。好评多围绕小罗伯特 · 唐尼饰演的毁灭博士展开，有影评人认为其角色塑造“比花了十年时间打造",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -186,32 +101,15 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "字节发布Seed3D 3.0，支持4K几何与8K纹理分辨率及多视图参考生成。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，报道含具体参数与功能细节，但缺少官方原始链接。"
+      "aiSummary": "漫威《复仇者联盟5》中国内地上映，预售破3亿，口碑两极分化。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用灯塔专业版数据，信息具体；但属娱乐新闻非科技报道，且口碑评价缺少具体出处。"
     },
     {
-      "title": "vivo S70 系列手机发布：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起",
-      "link": "https://www.ithome.com/1/041/765.htm",
-      "pubDate": "Mon, 14 Dec 2026 12:06:08 GMT",
-      "contentSnippet": "IT之家 12 月 14 日现场消息，vivo S70 系列新品发布会今晚举行，分为标准版和旗舰版两款机型，国补价 2899 元起。\nIT之家从发布会现场获悉，新机由田曦薇担任 S70 系列美学大使，她首先介绍了新机的三款配色，分别为雪地精灵、晴空蓝、星空黑。此外，新机还提供田曦薇定制主题、罗小黑定制主题、《光 · 遇》定制主题。\n\n\n\n\n\n\n影像方面，新机目标是做行业最好的 Live，行业首发 4K「超」原生 Live，打造 NICE 画质引擎 3.0（12GB 版本支持）。此外，新机还行业首发小红书 3D 空间 Live 直发。\n\n\n\nvivo S70 搭载 S 系列标准版迄今最强芯片 —",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "vivo S70系列发布，搭天玑8450/骁龙8s，国补价2899元起",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家现场报道，含具体芯片、价格、配色及影像功能细节，来源可信但正文截断"
-    },
-    {
-      "title": "DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性",
-      "link": "https://www.infoq.cn/article/93P52WdjF6PLmiug7UN7?utm_source=rss&utm_medium=article",
-      "pubDate": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
+      "link": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
+      "pubDate": "Tue, 15 Dec 2026 15:48:48 GMT",
       "contentSnippet": "点击查看原文>",
       "sourceName": "InfoQ中文",
       "sourceWeight": 78,
@@ -220,46 +118,146 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "DoorDash将派单规模扩大10倍，峰值可用性保持99.99%。",
-      "credibilityScore": 78,
+      "aiSummary": "InfoQ报道亚马逊云科技通过越界实验展示AI安全新方案",
+      "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "InfoQ为知名技术媒体，标题含具体数据，但正文缺失无法核实细节与原始出处。"
+      "credibilityReason": "来源为知名技术媒体InfoQ，主题具体但正文摘要缺失，缺少数据细节和原始出处引用"
     },
     {
-      "title": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
-      "pubDate": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "contentSnippet": "点击查看原文>",
-      "sourceName": "InfoQ中文",
-      "sourceWeight": 78,
-      "allSources": [
-        "InfoQ中文",
-        "Solidot"
-      ],
-      "coverageCount": 2,
-      "coverageBoost": 5,
-      "aiSummary": "InfoQ报道AICon北京关于LoRA与Model-as-a-Harness构建个人Agent的工程实践",
-      "credibilityScore": 77,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名技术媒体InfoQ，主题具体且具工程实践性，但正文摘要缺失，无法核实技术细节与数据支撑（多源覆盖 +5）"
-    },
-    {
-      "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
-      "link": "https://www.ithome.com/1/041/764.htm",
-      "pubDate": "Mon, 14 Dec 2026 11:49:22 GMT",
-      "contentSnippet": "IT之家 12 月 14 日消息，DeepSeek 宣布 V4.1 Flash 1214 现已发布。\nDeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 模型已同步变更为新模型，API 调用方式与价格保持不变。\n\nDeepSeek Flash 官方价格\n百万 tokens 输入\n（缓存命中）空闲时段0.02 元\n高峰时段0.04 元\n百万 tokens 输入\n（缓存未命中）空闲时段1 元\n高峰时段2 元\n百万 tokens 输出空闲时段4 元\n高峰时段8 元\n\n新版",
+      "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+      "link": "https://www.ithome.com/1/042/513.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:46:22 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 1.0 版本的 4 倍。\n\nIT之家附该报告核心数据如下：\n一、年轻人引领全球 AI 普及\n该报告数据显示，全球已有近 100 个国家 / 地区进入 AI 普及的“早期大众”阶段，即至少有 16% 的成年人口使用对话式 AI。\n从全球来看，18 至 34 岁年轻人的 AI 使用率是 45 至 64 岁人群的两倍，在",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
-        "IT之家",
-        "Solidot"
+        "IT之家"
       ],
-      "coverageCount": 2,
-      "coverageBoost": 5,
-      "aiSummary": "DeepSeek发布V4.1 Flash-1214，Agent能力提升，强化长程复杂任务执行。",
-      "credibilityScore": 87,
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "谷歌报告分析6000万次AI交互，显示年轻人引领普及，AI渗透多数职业。",
+      "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家和Solidot，信息具体含价格细节，但缺少官方原始链接和训练细节验证。（多源覆盖 +5）"
+      "credibilityReason": "来源为IT之家，引用谷歌官方报告，数据具体且覆盖广泛，但缺乏独立验证。"
+    },
+    {
+      "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+      "link": "https://www.ithome.com/1/042/512.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:44:28 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示，预计通用 DRAM 价格将在 2028 年转向下跌。\n分析师在报告中指出，大宗内存产品价格在 2026~2029 年的变化将分别是 +322%、+30%、-12%、-30%。这意味着其在 2029 年的价格仍将达到 2025 年水平的 3.4 倍左右。\n与此同时，随着新晶圆厂的逐步上线和工艺的持续升级，DRAM 整体产能将加速增长，以容量计算的产出增幅将从 2027 年的 22% 上升至 2028 年的 23% 和 2029 年的 27%。",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "Omdia预测通用DRAM价格2028年转跌12%，2029年再跌30%。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "引用路透社及Omdia分析师具体数据，来源权威，信息详实。"
+    },
+    {
+      "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
+      "link": "https://www.ithome.com/1/042/511.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:34:42 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，塔防游戏《植物大战僵尸 2》官方今日宣布，本作的鸿蒙版本将于 12 月 16 日上线，号称“还是原来的味道”。\n\n据IT之家此前报道，2024 年 2 月，拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应用开发，该应用基于 HarmonyOS NEXT 打造，宣称在游戏场景、玩法和体验上有更多可能性。本作于 2013 年 8 月 1 日正式登陆中国大陆市场，至今已有 10 余年历史，实行“免费下载、道具内购”模式。\n\n去年 9 月，华为鸿蒙 HarmonyOS 系统的游戏中心 App 上线预约入口。当时预约入口就直接上线了《植物大战僵尸 2》《狂野飙车 9》《鹅",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "《植物大战僵尸2》鸿蒙版官宣12月16日上线，号称保留原味。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，信息具体含时间线与开发背景，但缺少官方原始链接。"
+    },
+    {
+      "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
+      "link": "https://www.ithome.com/1/042/497.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:21:53 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，梅赛德斯-AMG 今日在美国正式发布了 2028 款高性能 SUV 纯电车型 AMG GLC 53 4MATIC Electric。\n\n类似于上周发布的 C53 轿车，新 SUV 搭载前后双电机，综合功率 671 马力，0-60 英里 / 小时（IT之家注：约 96.6 km/h）加速 3.3 秒；配备 94kWh 电池，WLTP 续航超 600 公里。此外，新车还支持模拟六缸发动机声浪和换挡体验。\n\n根据梅赛德斯-奔驰官方新闻稿，新车搭载 AMG Performance 4MATIC 全可变四轮驱动系统，峰值扭矩为 797 磅英尺（约 1081 牛 · 米）",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "梅赛德斯-AMG发布纯电GLC 53 SUV，671马力，续航超600公里。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家报道，引用官方新闻稿，技术参数具体详实，来源可靠。"
+    },
+    {
+      "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
+      "link": "https://www.ithome.com/1/042/496.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:20:57 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 15 日，剔除免费游戏），新作《酒鬼女神的酒诡》空降全球收费游戏榜首。\n\n同时，上周冠军《战锤 40K：战争黎明 4》退居第二，《空洞骑士：丝之歌》在国区飙升 31 位进入收费游戏前三。IT之家汇总如下：\n全球榜单：\n\n《酒鬼女神的酒诡》\n\n《战锤 40K：战争黎明 4》\n\n《黎明杀机》\n\n《GTA 5 增强版》\n\n《EA SPORTS FC 27》\n\n《僵尸毁灭工程》\n\n《Dirt Town》\n\n《方舟：生存飞升》\n\n《战锤 40K：暗潮》\n\n\n国区",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "Steam新一周销量榜：《酒鬼女神的酒诡》登顶，《GTA 5增强版》仍在榜。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，内容具体列出榜单，但缺少数据支撑和原始出处引用。"
+    },
+    {
+      "title": "全球仅 2077 块，玩家称希捷擅自丢弃送保的《赛博朋克 2077》限量版 SSD 并拒赔",
+      "link": "https://www.ithome.com/1/042/495.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:17:35 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，Reddit 网友 u/Avrona 今日发文，分享自己将希捷《赛博朋克 2077》联名固态硬盘寄回维修的不愉快经历。\n\n这名用户表示，他手里这块 SSD 不久前出现故障，由于还在保修期内，他将硬盘寄给希捷售后，希望进行数据恢复。\n考虑到这块 SSD 配备《赛博朋克 2077》定制散热片，该用户最初担心如果被拒保硬盘可能拿不回来，因此他希望希捷无论如何都要将其寄回。\n希捷客服人员最初表示，他们已经将硬盘散热器附上备注，但最终由于硬盘无法修复，散热器连着硬盘一起被丢弃。\n希捷客服对此表示：“我们理解这块散热片的价值可能超过 SSD，我们也理解您对这一结果感到沮丧",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "玩家送保赛博朋克2077限量SSD被希捷丢弃并拒赔，全球仅2077块。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "IT之家为知名科技媒体，引用Reddit用户原文及客服回应，但属单一信源，缺少希捷官方声明核实。"
+    },
+    {
+      "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
+      "link": "https://www.ithome.com/1/042/494.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:16:12 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。据北京日报报道，《我爱我家》著作权方发布了版权维权声明，要求停止侵权并即刻下架涉案视频。目前，B站用户“吐嚎影院”的主页已无法搜索到“我爱我家”相关内容。\n\nIT之家注意到，“吐嚎影院”今日在微博发布了致歉声明：\n\n【致歉声明】\n今日看到《我爱我家》著作权人委托律师事务所发布的版权维权声明，我深感自责。在此，我谨代表“吐嚎影院”，向《我爱我家》版权方以及原剧所有主创人员，致以最诚挚的歉意。\n作为从小看《我爱我家》长大的老剧迷，此前我出于对经典作品的喜爱与怀念，尝试使用 A",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "《我爱我家》AI续集因侵权被下架，制作者致歉并删除内容",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，引用北京日报及版权方声明，信息具体，但缺少技术细节"
+    },
+    {
+      "title": "《魔兽世界》12.2“临界蚀刻”延期更新，为打磨质量留出更多时间",
+      "link": "https://www.ithome.com/1/042/493.htm",
+      "pubDate": "Tue, 15 Dec 2026 15:12:19 GMT",
+      "contentSnippet": "IT之家 12 月 15 日消息，《魔兽世界》执行制作人 Ion Hazzikostas 当地时间昨日宣布，《魔兽世界》：“至暗之夜”战役终章“临界蚀刻”(12.2) 将延期发布，为打磨质量留出更多时间。\n\nIon Hazzikostas 坦言，《魔兽世界》自 2023 年以来大致遵循 8 周一次版本更新的规律以保持热度，但固守这一节奏反倒时常折损游戏品质。\n有鉴于此，“临界蚀刻”版本的上线档期将从预期的 2027 年 1 月末调整至 2 月中旬，以确保最终呈现在正式服的版本配得上它应有的水准。\n而在“临界蚀刻”之后，《魔兽世界》团队也将会重新审视版本的更新频率，以及每次更新最适合承载哪些内容",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "《魔兽世界》12.2版本延期至2027年2月中旬，以打磨质量。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家，引述执行制作人官方声明，信息具体，但属游戏资讯非硬科技。"
     }
   ]
 }
