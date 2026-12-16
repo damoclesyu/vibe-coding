@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T19:01:01.000Z",
+  "generatedAt": "2026-12-16T11:26:46.057Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "从制造到调用，187页报告，拆解中美算力布局",
-      "link": "https://www.tmtpost.com/8239519.html",
-      "pubDate": "Tue, 15 Dec 2026 21:51:56 +0800",
-      "contentSnippet": "73倍、11倍和8倍。",
+      "title": "充电宝还没用旧，换新需求先来了",
+      "link": "https://www.tmtpost.com/8243298.html",
+      "pubDate": "Wed, 16 Dec 2026 17:54:33 +0800",
+      "contentSnippet": "消费者依然需要价格合理的充电宝，中国企业也依然拥有通过技术创新和供应链协作降低制造成本、推动技术普及的能力。  一个更加成熟的消费电子产业，应当有能力让安全与可靠，成为每一位普通消费者都能负担的产品价值。",
       "sourceName": "钛媒体",
       "sourceWeight": 82,
       "allSources": [
@@ -16,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "钛媒体发布187页报告，拆解中美算力布局与差距倍数。",
+      "aiSummary": "钛媒体评论充电宝换新需求，呼吁以技术创新降低安全可靠产品的成本。",
       "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体钛媒体，报告篇幅具体，但摘要仅列倍数缺细节，未见原始报告出处。"
+      "credibilityReason": "来源为知名科技媒体，观点明确但正文摘要缺少具体数据与原始出处，属评论性报道。"
     },
     {
-      "title": "量子计算公司 Quantinuum 向 Monarch Quantum 投资 4000 万美元，加码美国光子技术供应链",
-      "link": "https://www.ithome.com/1/042/465.htm",
-      "pubDate": "Tue, 15 Dec 2026 13:29:50 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，量子计算公司 Quantinuum 宣布向先进光子技术开发商及制造商 Monarch Quantum 战略投资 4,000 万美元（IT之家注：现汇率约合 2.68 亿元人民币）。此次投资采用优先有担保可转换票据的形式，并可追加投资 2,000 万美元（现汇率约合 1.34 亿元人民币）。\nIT之家了解到，此次深化合作建立在双方此前为 Apollo 开发激光光源引擎的基础之上。作为参考，Apollo 是 Quantinuum 计划于 2029 年推出的全容错量子计算机。双方将加快相关研发工作，并将合作范围扩展至 Lumos 的激光光源引擎子系统。\nMonarc",
+      "title": "香港拟设个人资料外泄事故 48 小时强制通报机制，违者最高罚 800 万港元或 10% 营业额",
+      "link": "https://www.ithome.com/1/042/906.htm",
+      "pubDate": "Wed, 16 Dec 2026 08:34:52 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，据香港电台今日报道，香港特区政府建议修订相关条例，设立强制性个人信息泄露通报机制，要求数据使用方在发现个人信息泄露事件后 48 小时内，向私隐专员通报。\n\n此外，官方建议引入机制，授权私隐专员可直接对违规的数据使用方及数据处理方处以行政罚款，最高罚款额为 800 万港元（IT之家注：现汇率约合 685 万元人民币）；若数据使用方全年营业额超过 8,000 万港元（现汇率约合 6,849.6 万元人民币），最高罚款则为营业额的 10%。\n香港特区政府向立法会政制事务委员会提交的文件显示，今年截至 11 月底，公署共接获 345 起信息泄露事件通报，较去年同期增加",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -33,83 +33,84 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "Quantinuum向Monarch Quantum战略投资4000万美元，加码光子技术供应链",
+      "aiSummary": "香港拟强制48小时内通报个人资料外泄，最高罚800万港元或营业额10%。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引香港电台及立法会文件，数据具体，来源可追溯，内容客观。"
+    },
+    {
+      "title": "荣耀 Power3 手机高清外观图曝光：有望搭载 14000mAh 电池，1 月 14 日开启预约",
+      "link": "https://www.ithome.com/1/043/081.htm",
+      "pubDate": "Wed, 16 Dec 2026 11:06:38 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，在今日的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀 Power3 手机官宣将于 2027 年 1 月 14 日开启预约。新机宣传语为“最强户外轻旗舰”，是 Power 系列的最新一代。\n\nIT之家注意到，博主 @数码闲聊站 刚刚曝光了荣耀 Power3 的高清外观图。从画面可以看到，该机延续了家族化外观设计，后置矩阵镜组，疑似拥有两颗闪光灯。新机还提供一款酒红配色，机身背板印有“Power”小金标。\n\n据博主 @数码闲聊站 爆料，荣耀 Power3 手机疑似备案。他透露，新机代号 Krupp，搭载天玑 8500 系增强芯、拥有 14000mAh± 超大电",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "荣耀Power3官宣1月14日预约，博主曝光外观及14000mAh电池爆料。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "IT之家来源可靠，官宣信息明确，但电池等核心参数来自博主爆料，未获官方证实。"
+    },
+    {
+      "title": "大模型ARR破500亿，字节AI摊牌了",
+      "link": "https://www.tmtpost.com/8243543.html",
+      "pubDate": "Wed, 16 Dec 2026 19:02:01 +0800",
+      "contentSnippet": "字节跳动大模型业务的总体ARR突破500亿元人民币，豆包工作日活用户突破1200万，与飞书合计的企业客户ARR超过65亿元。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "字节大模型业务ARR破500亿元，豆包工作日活1200万，企业客户ARR超65亿。",
       "credibilityScore": 78,
       "credibilityLevel": "medium-high",
-      "credibilityReason": "知名科技媒体IT之家报道，含具体投资金额、票据形式及产品细节，信息较详实，但缺少原始出处链接"
+      "credibilityReason": "钛媒体为知名科技媒体，数据具体但缺少原始出处和官方确认，标题略夸张。"
     },
     {
-      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
-      "link": "https://www.ithome.com/1/042/521.htm",
-      "pubDate": "Tue, 15 Dec 2026 18:15:39 GMT",
-      "contentSnippet": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。\n   \n 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。\n 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。\n 附 visionOS 27 发布历史：\n  \n2026-12-15：visionOS 27.3 (24N311)\n \n2026-12-08：visionOS 27.3 RC (24N31",
+      "title": "共振成势：TikTok for Business 年度出海营销峰会揭示 2027 年新方向",
+      "link": "https://www.tmtpost.com/8243605.html",
+      "pubDate": "Wed, 16 Dec 2026 19:01:12 +0800",
+      "contentSnippet": "面对复杂多变的全球市场，平台、品牌、代理商三方如何协同释放势能、挖掘新周期增长曲线，成为行业共同关注的命题。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "TikTok for Business年度出海营销峰会提出2027年新方向，聚焦平台、品牌、代理商三方协同。",
+      "credibilityScore": 65,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体钛媒体，但内容为营销峰会报道，缺乏技术细节和数据支撑，偏向行业活动宣传。"
+    },
+    {
+      "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
+      "link": "https://www.ithome.com/1/043/079.htm",
+      "pubDate": "Wed, 16 Dec 2026 11:00:05 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，迷你主机制造商 GEEKOM（积核）预览了首款已知的搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。\nA10 Ultra 三维 147×118×46.3 (mm)，拥有金属机身，内置均热板 + 双风扇 80W 散热系统。\n其相当新颖地采用 LPDDR5X-8533 LPCAMM2 内存模组，兼具带宽和可更换性；配备 2 个 M.2 2280 (PCIe Gen4 ×4) 插槽；无线网卡支持 Wi-Fi 7 & 蓝牙 5.4。\n该迷你主机正面提供 4 个 USB-C 10Gbps (2A2C)",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "苹果推送visionOS 27.4开发者预览版Beta，版本号24N5531g，距上次更新8天。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，版本号等细节具体，但由机器人发布且无更新内容，属常规推送简讯。"
-    },
-    {
-      "title": "死亡星系周围仍然有大量气体",
-      "link": "https://www.solidot.org/story?sid=86177",
-      "pubDate": "Wed, 16 Dec 2026 00:50:22 +0800",
-      "contentSnippet": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
-      "allSources": [
+        "IT之家",
         "Solidot"
       ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "ALMA观测发现早期死亡星系周围仍有大量造星气体，但分布稀疏未能形成新恒星。",
-      "credibilityScore": 82,
+      "coverageCount": 2,
+      "coverageBoost": 5,
+      "aiSummary": "GEEKOM预览首款AMD Medusa Point迷你主机A10 Ultra，采用LPCAMM2内存。",
+      "credibilityScore": 83,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为知名科技媒体Solidot，内容基于ALMA实际观测，技术细节具体，逻辑清晰，但缺少原始论文引用。"
+      "credibilityReason": "来源为IT之家和Solidot，信息具体含规格细节，但属预览报道，缺少官方确认和原始出处。（多源覆盖 +5）"
     },
     {
-      "title": "韩国全民 AI 服务启用第一天故障频发",
-      "link": "https://www.solidot.org/story?sid=86175",
-      "pubDate": "Wed, 16 Dec 2026 00:06:54 +0800",
-      "contentSnippet": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
-      "allSources": [
-        "Solidot"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "韩国全民AI服务首日故障频发，涉及答案错误、搜索失灵和访问卡顿。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，内容具体但缺少官方数据或原始出处，故障细节较简略。"
-    },
-    {
-      "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
-      "link": "https://www.ithome.com/1/042/514.htm",
-      "pubDate": "Tue, 15 Dec 2026 16:00:00 GMT",
-      "contentSnippet": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。\n据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元。城市票房方面，上海、北京、广州、成都、深圳、杭州位居前列。\n\nIT之家此前报道，该影片将于 12 月 16 日上午 9 时起片，没有零点场，制式覆盖 2D、3D、CINITY、IMAX、中国巨幕与杜比影院。中国内地是全球唯一可观看 IMAX 版本的市场。\n\n首波社交媒体口碑解禁后，评价呈现两极分化。好评多围绕小罗伯特 · 唐尼饰演的毁灭博士展开，有影评人认为其角色塑造“比花了十年时间打造",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "漫威《复仇者联盟5》中国内地上映，预售破3亿，口碑两极分化。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，引用灯塔专业版数据，信息具体；但属娱乐新闻非科技报道，且口碑评价缺少具体出处。"
-    },
-    {
-      "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
-      "link": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
-      "pubDate": "Tue, 15 Dec 2026 15:48:48 GMT",
+      "title": "JDK 28 让 ZGC 自己调堆大小，但得手动开启",
+      "link": "https://www.infoq.cn/article/0iHS9q9vAdFteeeEvsN9?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00 GMT",
       "contentSnippet": "点击查看原文>",
       "sourceName": "InfoQ中文",
       "sourceWeight": 78,
@@ -118,101 +119,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "InfoQ报道亚马逊云科技通过越界实验展示AI安全新方案",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名技术媒体InfoQ，主题具体但正文摘要缺失，缺少数据细节和原始出处引用"
-    },
-    {
-      "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
-      "link": "https://www.ithome.com/1/042/513.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:46:22 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 1.0 版本的 4 倍。\n\nIT之家附该报告核心数据如下：\n一、年轻人引领全球 AI 普及\n该报告数据显示，全球已有近 100 个国家 / 地区进入 AI 普及的“早期大众”阶段，即至少有 16% 的成年人口使用对话式 AI。\n从全球来看，18 至 34 岁年轻人的 AI 使用率是 45 至 64 岁人群的两倍，在",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "谷歌报告分析6000万次AI交互，显示年轻人引领普及，AI渗透多数职业。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引用谷歌官方报告，数据具体且覆盖广泛，但缺乏独立验证。"
-    },
-    {
-      "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
-      "link": "https://www.ithome.com/1/042/512.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:44:28 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示，预计通用 DRAM 价格将在 2028 年转向下跌。\n分析师在报告中指出，大宗内存产品价格在 2026~2029 年的变化将分别是 +322%、+30%、-12%、-30%。这意味着其在 2029 年的价格仍将达到 2025 年水平的 3.4 倍左右。\n与此同时，随着新晶圆厂的逐步上线和工艺的持续升级，DRAM 整体产能将加速增长，以容量计算的产出增幅将从 2027 年的 22% 上升至 2028 年的 23% 和 2029 年的 27%。",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "Omdia预测通用DRAM价格2028年转跌12%，2029年再跌30%。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "引用路透社及Omdia分析师具体数据，来源权威，信息详实。"
-    },
-    {
-      "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
-      "link": "https://www.ithome.com/1/042/511.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:34:42 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，塔防游戏《植物大战僵尸 2》官方今日宣布，本作的鸿蒙版本将于 12 月 16 日上线，号称“还是原来的味道”。\n\n据IT之家此前报道，2024 年 2 月，拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应用开发，该应用基于 HarmonyOS NEXT 打造，宣称在游戏场景、玩法和体验上有更多可能性。本作于 2013 年 8 月 1 日正式登陆中国大陆市场，至今已有 10 余年历史，实行“免费下载、道具内购”模式。\n\n去年 9 月，华为鸿蒙 HarmonyOS 系统的游戏中心 App 上线预约入口。当时预约入口就直接上线了《植物大战僵尸 2》《狂野飙车 9》《鹅",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《植物大战僵尸2》鸿蒙版官宣12月16日上线，号称保留原味。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息具体含时间线与开发背景，但缺少官方原始链接。"
-    },
-    {
-      "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
-      "link": "https://www.ithome.com/1/042/497.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:21:53 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，梅赛德斯-AMG 今日在美国正式发布了 2028 款高性能 SUV 纯电车型 AMG GLC 53 4MATIC Electric。\n\n类似于上周发布的 C53 轿车，新 SUV 搭载前后双电机，综合功率 671 马力，0-60 英里 / 小时（IT之家注：约 96.6 km/h）加速 3.3 秒；配备 94kWh 电池，WLTP 续航超 600 公里。此外，新车还支持模拟六缸发动机声浪和换挡体验。\n\n根据梅赛德斯-奔驰官方新闻稿，新车搭载 AMG Performance 4MATIC 全可变四轮驱动系统，峰值扭矩为 797 磅英尺（约 1081 牛 · 米）",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "梅赛德斯-AMG发布纯电GLC 53 SUV，671马力，续航超600公里。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家报道，引用官方新闻稿，技术参数具体详实，来源可靠。"
-    },
-    {
-      "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
-      "link": "https://www.ithome.com/1/042/496.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:20:57 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 15 日，剔除免费游戏），新作《酒鬼女神的酒诡》空降全球收费游戏榜首。\n\n同时，上周冠军《战锤 40K：战争黎明 4》退居第二，《空洞骑士：丝之歌》在国区飙升 31 位进入收费游戏前三。IT之家汇总如下：\n全球榜单：\n\n《酒鬼女神的酒诡》\n\n《战锤 40K：战争黎明 4》\n\n《黎明杀机》\n\n《GTA 5 增强版》\n\n《EA SPORTS FC 27》\n\n《僵尸毁灭工程》\n\n《Dirt Town》\n\n《方舟：生存飞升》\n\n《战锤 40K：暗潮》\n\n\n国区",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "Steam新一周销量榜：《酒鬼女神的酒诡》登顶，《GTA 5增强版》仍在榜。",
+      "aiSummary": "JDK 28 为 ZGC 新增自动调整堆大小功能，需手动开启。",
       "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容具体列出榜单，但缺少数据支撑和原始出处引用。"
+      "credibilityReason": "InfoQ 为知名技术媒体，主题专业具体，但正文缺失、无原始出处引用，细节有限。"
     },
     {
-      "title": "全球仅 2077 块，玩家称希捷擅自丢弃送保的《赛博朋克 2077》限量版 SSD 并拒赔",
-      "link": "https://www.ithome.com/1/042/495.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:17:35 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，Reddit 网友 u/Avrona 今日发文，分享自己将希捷《赛博朋克 2077》联名固态硬盘寄回维修的不愉快经历。\n\n这名用户表示，他手里这块 SSD 不久前出现故障，由于还在保修期内，他将硬盘寄给希捷售后，希望进行数据恢复。\n考虑到这块 SSD 配备《赛博朋克 2077》定制散热片，该用户最初担心如果被拒保硬盘可能拿不回来，因此他希望希捷无论如何都要将其寄回。\n希捷客服人员最初表示，他们已经将硬盘散热器附上备注，但最终由于硬盘无法修复，散热器连着硬盘一起被丢弃。\n希捷客服对此表示：“我们理解这块散热片的价值可能超过 SSD，我们也理解您对这一结果感到沮丧",
+      "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
+      "link": "https://www.ithome.com/1/043/078.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:58:14 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。\n\n\n据介绍，山猫 P50 全地形负载可达 70kg，一次可搭载多件装备，减少分批往返、提高作业效率。\n\n续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。\n\n山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，可翻越 1m 高台，适应多种复杂环境。\n\n此外，山猫 P50 可在 -30°C 至 55°C 宽温域稳定运行，整机具备 IP67、轮关节达 IP68。IT之家附完整参数如下：",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -220,44 +136,129 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "玩家送保赛博朋克2077限量SSD被希捷丢弃并拒赔，全球仅2077块。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，引用Reddit用户原文及客服回应，但属单一信源，缺少希捷官方声明核实。"
-    },
-    {
-      "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
-      "link": "https://www.ithome.com/1/042/494.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:16:12 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。据北京日报报道，《我爱我家》著作权方发布了版权维权声明，要求停止侵权并即刻下架涉案视频。目前，B站用户“吐嚎影院”的主页已无法搜索到“我爱我家”相关内容。\n\nIT之家注意到，“吐嚎影院”今日在微博发布了致歉声明：\n\n【致歉声明】\n今日看到《我爱我家》著作权人委托律师事务所发布的版权维权声明，我深感自责。在此，我谨代表“吐嚎影院”，向《我爱我家》版权方以及原剧所有主创人员，致以最诚挚的歉意。\n作为从小看《我爱我家》长大的老剧迷，此前我出于对经典作品的喜爱与怀念，尝试使用 A",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《我爱我家》AI续集因侵权被下架，制作者致歉并删除内容",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用北京日报及版权方声明，信息具体，但缺少技术细节"
-    },
-    {
-      "title": "《魔兽世界》12.2“临界蚀刻”延期更新，为打磨质量留出更多时间",
-      "link": "https://www.ithome.com/1/042/493.htm",
-      "pubDate": "Tue, 15 Dec 2026 15:12:19 GMT",
-      "contentSnippet": "IT之家 12 月 15 日消息，《魔兽世界》执行制作人 Ion Hazzikostas 当地时间昨日宣布，《魔兽世界》：“至暗之夜”战役终章“临界蚀刻”(12.2) 将延期发布，为打磨质量留出更多时间。\n\nIon Hazzikostas 坦言，《魔兽世界》自 2023 年以来大致遵循 8 周一次版本更新的规律以保持热度，但固守这一节奏反倒时常折损游戏品质。\n有鉴于此，“临界蚀刻”版本的上线档期将从预期的 2027 年 1 月末调整至 2 月中旬，以确保最终呈现在正式服的版本配得上它应有的水准。\n而在“临界蚀刻”之后，《魔兽世界》团队也将会重新审视版本的更新频率，以及每次更新最适合承载哪些内容",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "《魔兽世界》12.2版本延期至2027年2月中旬，以打磨质量。",
+      "aiSummary": "云深处发布山猫P50轮足机器人，负载70kg，续航40km，可翻越1m高台。",
       "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引述执行制作人官方声明，信息具体，但属游戏资讯非硬科技。"
+      "credibilityReason": "知名科技媒体IT之家报道，产品参数具体详实，含负载、续航、速度等数据，来源明确。"
+    },
+    {
+      "title": "小米汽车、特来电合作充电站落地京沪：支持最高 480kW/720kW 功率",
+      "link": "https://www.ithome.com/1/043/077.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:57:04 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，今日有用户发现，小米汽车与特来电的合作充电站已经在小米汽车 App 充电地图中上线，目前仅在北京和上海两地开通 7 个站点，其名称均带有“小米合作充电站（邀请体验）”字样。\n\n如图所示，北京地区列出大兴区滨河公园南区停车场、通州区通朝大街及通州区太玉园 3 座站点，最大充电功率均为 480kW，价格区间为 0.92 元 / 度至 0.99 元 / 度。\n上海地区列出浦发惠南第 30 检测站、张江中兴智慧园液冷超充站及虹桥梦百合大厦 3 座站点，最大功率分别为 720kW、720kW 和 600kW。\nIT之家注意到，这些站点均标注“优选”“特来电”“充电权益卡",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "小米汽车与特来电合作充电站京沪上线，最高720kW功率",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体，信息具体含站点功率价格，但来源为用户发现，缺少官方确认"
+    },
+    {
+      "title": "10 款取消备案、15 款被约谈、26 款被通报，超百款 App 涉诈情况突出",
+      "link": "https://www.ithome.com/1/043/076.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:56:35 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，据工信部披露，公安机关近期通报显示，26 款 App 被不法分子利用实施电信网络诈骗活动。请相关互联网服务提供者严格按照《中华人民共和国反电信网络诈骗法》相关要求，承担风险防控责任，履行合理注意义务，及时采取有效措施进行整改，对于整改不到位、涉诈情况持续突出的，主管部门将依法依规予以处理。\n前期，针对通报的三批次共 103 款涉诈情况突出的 App，有关移动智能终端企业和分发平台依法对相关 App 采取了风险提示、应用下架等措施。同时，对通报后涉诈仍然突出的 25 款 App 及备案主体，行业主管部门已依法采取行政约谈、取消备案等处置措施。\nIT之家 2026",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "工信部披露超百款App涉诈，26款被通报，25款遭约谈或取消备案。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用工信部官方通报，数据具体，但缺少原始文件链接。"
+    },
+    {
+      "title": "世嘉新作《异于天堂》配置要求公开， 2027 年 1 月 15 日发售",
+      "link": "https://www.ithome.com/1/043/075.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:54:45 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，世嘉新作《异于天堂》（STRANGER THAN HEAVEN）PC 版配置要求现已公布。本作将在 2027 年 1 月 15 日正式发售，登陆 XBOX Series X|S、PC (Steam)、PlayStation 5 平台。\n\nIT之家附本作具体配置要求如下：\n\n\n最低配置推荐配置\n操作系统Windows 11Windows 11\n处理器英特尔酷睿 i5-8400,2.8GHz 或 AMD 锐龙 5 2500X,3.6GHz英特尔酷睿 i7-8700K,3.7GHz 或 AMD 锐龙 5 3600,3.6GHz\n内存10GB16GB\n显卡RTX 20",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "世嘉新作《异于天堂》PC配置要求公布，2027年1月15日发售",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含配置细节，但正文摘要截断、缺少原始出处引用"
+    },
+    {
+      "title": "荣耀官宣 X 系列手机累计用户突破 1.7 亿，全新 X90 Pro Max“年年有鱼”外观同步公开",
+      "link": "https://www.ithome.com/1/043/072.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:43:27 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，荣耀手机官方今日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。\n\n荣耀官方还顺势公布了即将发布的荣耀 X90 Pro Max 的红色外观。可以看到，新机换用了星环设计，镜组中心位置印有“X SERIES”的字样，机身则有“年年有鱼”的主题图案。\n据IT之家今日早些时候报道，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO 李健宣布荣耀 X90 Pro Max 即刻开启预约，该机号称“史上最强荣耀 X 系列”。\n\n爆料显示，该机配备 6.96 / 7 英寸 1.5K 超大屏、内置 13",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "荣耀宣布X系列累计用户突破1.7亿，并公开X90 Pro Max红色外观。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用官方数据及CEO发言，但部分配置信息来自爆料，缺乏原始出处。"
+    },
+    {
+      "title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
+      "link": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article",
+      "pubDate": "Wed, 16 Dec 2026 10:42:53 GMT",
+      "contentSnippet": "点击查看原文>",
+      "sourceName": "InfoQ中文",
+      "sourceWeight": 78,
+      "allSources": [
+        "InfoQ中文"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "InfoQ报道阿里云专家解题力通过Personal Agent放大的AICon北京演讲，但正文缺失无法核实。",
+      "credibilityScore": 55,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名技术媒体InfoQ，但正文摘要缺失、无具体技术细节和数据支撑，信息完整性不足。"
+    },
+    {
+      "title": "甲骨文修复存在 24 年的漏洞：无需账号密码即可访问目标数据库，CVSS 评分 9.8",
+      "link": "https://www.ithome.com/1/043/071.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:41:30 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，当地时间周二，甲骨文（Oracle）宣布其修复了一个存在约 24 年的数据库严重安全漏洞。\n该漏洞编号为 CVE-2026-127507，被命名为 Oracle24Shell，攻击者无需数据库账号和密码，只要能够通过网络接触目标数据库，就可能在数据库服务器上执行系统命令，CVSS 评分 9.8 分。\n\n安全研究团队 Xint 于 12 月 16 日发布技术报告，称 Oracle24Shell 存在于 Oracle Database 内置组件 XML DB（XDB）中。该组件负责处理 Web 风格的请求，其身份验证处理代码存在内存越界写入问题，攻击者可以利用经过",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "甲骨文修复存在24年的数据库严重漏洞，CVSS 9.8，无需账号密码即可执行系统命令。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体IT之家报道，漏洞编号、CVSS评分、组件细节及研究团队来源明确，信息具体。"
+    },
+    {
+      "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
+      "link": "https://www.ithome.com/1/043/070.htm",
+      "pubDate": "Wed, 16 Dec 2026 10:38:57 GMT",
+      "contentSnippet": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。\n根据新的协议，意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.7966 美元。\nIT之家注意到，意法与 AWS 双方在今年 2 月签署的首份数十亿美元协议覆盖混合信号处理、MCU、模拟和电源集成电路等产品类别，今天的新协议则聚焦高速高效数据传输所需的激光器，合作版图",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "意法与AWS签第二份数十亿美元协议，供应AI数据中心激光器并授认股权证",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体，信息具体含产品类别、股数与行权价，引用官方公告，逻辑清晰"
     }
   ]
 }
