@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T04:47:18.624Z",
+  "generatedAt": "2026-12-22T06:01:53.773Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资",
-      "link": "https://www.ithome.com/1/044/986.htm",
-      "pubDate": "Mon, 21 Dec 2026 04:15:14 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。\n报道援引一位长期关注科技行业的投资人士消息称，今年 8 月，MiMo 负责人罗福莉确实曾接触数家基金，不过其个人出面得到的融资规模和估值并不理想。最后雷军出面对外募资，主动接触多家基金机构。\n\n报道还提到，外界一度传闻，雷军与罗福莉在 MiMo 是否独立融资的问题上存在分歧。但实际情况或许并非如此。上述人士称，参照 DeepSeek，假使 MiMo 的融资规模落在 500 亿元左右，包括雷军在内的小米创业元老及关联企业，可能需要先筹措 200 亿-300 亿元作为资金底座",
+      "title": "最高法：依法规制校园周边“隐形网吧”、练歌房",
+      "link": "https://www.ithome.com/1/045/563.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:28:05 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，据中国之声今日报道，最高人民法院近日发布典型案例，依法规制校园周边“隐形网吧”、练歌房，强调经营者未尽到保护未成年人的主体责任，要承担法律后果。\n文具店向学生提供手机寄存及 WiFi 服务，被提起公益诉讼\n最高法发布的典型案例中，某中学周边部分商户以“手机寄存”“按小时租机”为名，向在校学生提供手机保管及有偿 WiFi 上网服务，容留学生在店内打游戏、刷视频，部分学生因此逃课、荒废学业。\n最高人民法院民一庭四级高级法官助理徐上：经联合执法整治，20 多家商户签署承诺书，承诺不向学生提供手机寄存及 WiFi 服务。但经复查发现，有一家文具店仍继续向学生提供手机寄",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "小米MiMo大模型被曝谋求独立融资，雷军亲自接触基金机构。",
-      "credibilityScore": 62,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为IT之家转引白鲸实验室匿名信源，缺少官方确认，融资细节未证实。"
+      "aiSummary": "最高法发布典型案例，规制校园周边商户向学生提供手机寄存和WiFi上网服务。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家转引中国之声，引述最高法典型案例及法官表述，信息具体，但属转载且非科技核心议题。"
     },
     {
-      "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
-      "link": "https://www.ithome.com/1/044/985.htm",
-      "pubDate": "Mon, 21 Dec 2026 04:08:39 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，两周前，YouTube 博主 AnotherFunkingGamer 发现了一件怪事。由 Psygnosis 开发的 PS1 游戏《Team Buddies》竟然登陆了 Steam。\n\n然而，Steam 商店页面列出的开发者却是 Kaeru Interactive 和清水弘（Hiroshi Shimizu，音译），发行商同样为 Kaeru Interactive，原开发商 Psygnosis 和索尼的名字则只字未提。\n尽管商店页面并未披露使用 AI 的情况，但玩家发现，游戏纹理存在 AI 超分辨率处理的痕迹，甚至整段过场动画都被替换成了 AI 生成的版本。此外",
+      "title": "澳总理阿尔巴尼斯：面对网络攻击，政府将全力确保供应链正常运转",
+      "link": "https://www.ithome.com/1/045/532.htm",
+      "pubDate": "Tue, 22 Dec 2026 03:08:00 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，据路透社报道，当地时间 22 日，澳大利亚总理安东尼 · 阿尔巴尼斯表示，面对近期接连发生的网络攻击，政府正全力保护消费者和企业，确保圣诞节期间至新年伊始供应链正常运转。\n过去两周，澳大利亚企业接连遭遇网络攻击，涉及零售、银行、医疗保健和服务等行业，内政部等多个联邦和州政府部门也受到波及。\n据IT之家了解，澳大利亚最大连锁超市伍尔沃思受冲击尤为严重，供应链因网络攻击陷入混乱，部分超市货架空空如也。伍尔沃思的线上购物服务中断至今已有两周，预计很难在新年前恢复。\n澳大利亚联邦政府和各州政府领导人就这轮网络攻击召开视频会议。会后，阿尔巴尼斯告诉记者，伍尔沃思各门店照",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -33,153 +33,153 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "两款PS1老游戏悄然登陆Steam，原开发商未署名，玩家质疑AI重编译制作。",
+      "aiSummary": "澳总理称政府全力应对网络攻击，保障圣诞新年供应链正常运转",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家引述路透社，信息具体含受影响行业和企业细节，但缺少攻击技术细节和官方原始声明链接"
+    },
+    {
+      "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
+      "link": "https://www.ithome.com/1/045/566.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:59:17 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣布签署 2 项 AI 相关法案，从而提高 AI 模型的透明度和问责制。\n其中，《数字内容溯源法案》（S6954B/A6540E）要求 AI 服务提供商在 AI 生成内容中加入元数据，明确标明内容由 AI 生成，帮助公众辨别真伪，识别网络上的深度伪造图像。\n另一项法案（A6578B/S6955A）要求 AI 开发者在线公布训练数据的相关信息，提供模型开发所用数据集的概要。\n州议员博雷斯称，这相当于为 AI 模型加上“营养标签”，方便消费者了解潜在偏见和是否使用私人信息，也让艺术",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "纽约州签署两项AI法案，要求AI生成内容标注元数据并公开训练数据概要。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，报道含法案编号、签署时间及具体条款，信息具体且逻辑清晰，但缺少官方公告链接等原始出处。"
+    },
+    {
+      "title": "小米 18T 标准版手机入网，有望首发联发科天玑 8600 芯片",
+      "link": "https://www.ithome.com/1/045/565.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:46:18 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博，称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。\nIT之家查询公开资料，小米 18T 标准版内部代号为 Q22，共有 M299EA（国行）、27022PT99G（国际版）以及 27022PT99I（印度版）型号，从型号数字来看会在明年 2 月后发布。\n\n在 5G 网络支持方面，认证文件显示这款手机不支持 N79 5G 频段。IT之家注：n79 是 5G NR 的 TDD 频段，范围约 4400–5000 MHz，属于 C 波段以上的中高频段",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "小米18T标准版入网，或首发天玑8600芯片，海外新增Pro Max版。",
       "credibilityScore": 75,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容具体有细节，但信息源自YouTube博主和玩家发现，缺少官方证实。"
+      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含型号和频段细节，但核心芯片信息依赖博主爆料，缺乏官方确认。"
     },
     {
-      "title": "ENERMAX 推出 PlatiCore 850W 铂金电源：标准尺寸 ATX 全模组，599 元起",
-      "link": "https://www.ithome.com/1/044/983.htm",
-      "pubDate": "Mon, 21 Dec 2026 04:03:46 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，ENERMAX（保锐 / 安耐美）近日在电商平台上架了 PlatiCore 850W 电源。这一型号基于标准 ATX 外形规格，配备全模组线材，获得 80 PLUS 铂金转换效率认证。\n\nPlatiCore 850W 符合 ATX12V 3.1 和 PCIe CEM 5.1 规范，提供 600W 12V-2×6 供电。其电解电容与固态电容均来自尼吉康，耐温 105℃，主电容规格 560μF / 420V；内置 120mm FDB 轴承智能启停风扇；配套扁平压纹线材，内芯为纯铜材质。\nIT之家了解到，这款电源具备 OVP、OCP、OPP、SCP、UVP、NLO、",
+      "title": "印度首款自主设计制造量子芯片发布，10 量子比特",
+      "link": "https://www.ithome.com/1/045/564.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:34:47 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，印度量子硬件制造企业 Srsti Quantum 当地时间昨日在安得拉邦阿马拉瓦蒂量子谷举办的 2026 年量子飞跃日活动上发布了该国首款自主设计制造的量子芯片。\nIT之家了解到，这款芯片采用超导量子比特技术路线，尺寸 10×10 (mm)，集成 10 个量子比特，已在＜4K 的低温下通过测试。\nSrsti Quantum 还计划在阿马拉瓦蒂建设开放式量子晶圆厂，为印度本土企业打造一个集成量子芯片设计、仿真、制造、封装、测试的综合性平台。\n\n在本次量子飞跃日上，印度安得拉邦还宣布向欧美出口本地制造量子系统、向美国出口量子布线，推出了 18 项量子生态系统促进举",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "印度Srsti Quantum发布首款自主设计10量子比特超导量子芯片。",
+      "credibilityScore": 75,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，技术细节具体（超导路线、尺寸、低温测试），但缺少原始出处和第三方验证。"
+    },
+    {
+      "title": "校园 AI 假条陡增，韩国加强管控",
+      "link": "https://www.ithome.com/1/045/562.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:19:19 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，据央视新闻今日援引韩媒报道的韩国教育部 21 日数据，韩国校方发现，越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可，这引发了人们对学校出勤记录真实性的担忧。韩国教育部正计划对此加强管控。\n今年 11 月底至 12 月初的一项调查显示，全国初高中今年已发现 701 起利用 AI 伪造出勤相关文件的案例，而去年仅发生 29 起。在这 730 起案例中，高中占 706 起，其中京畿道最多，其次是大田和首尔。\n报告此类不当行为的学校数量从 2025 年的 11 所跃升至今年的 208 所，其中包括 24 所初中和 184 所高中。\n大多",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "韩国初高中AI伪造请假文件案例激增，教育部加强管控",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家援引央视新闻及韩媒，引用教育部具体数据，来源可追溯，但缺少原始报告链接"
+    },
+    {
+      "title": "美国三大传统电信运营商选定首个设备直连卫星网络战略合作伙伴 AST SpaceMobile",
+      "link": "https://www.ithome.com/1/045/560.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:12:39 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，美国星基蜂窝网络企业 AST SpaceMobile 当地时间 21 日宣布，美国三大传统电信运营商 (AT&T, T-Mobile, Verizon) 合资企业选定其为首个设备直连 (D2D) 卫星网络战略合作伙伴。\n\nSpaceX 正逐步将其通信业务从天地宽带扩展至地面网络，这一资金实力雄厚的竞争者对美国电信“御三家”构成直接挑战。在此背景下，AT&T、T-Mobile、Verizon 抱团成立卫星通信合资企业，以降低扩展信号覆盖时的基础建设成本。\nAST SpaceMobile 的卫星星座目前已包括 13 颗卫星，当前世代的卫星可为标准智能手机提供 10",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "美三大运营商合资企业选定AST SpaceMobile为首个D2D卫星网络战略合作伙伴",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "知名科技媒体IT之家报道，信息具体含运营商名称、卫星数量等细节，但正文摘要截断且缺少原始公告链接"
+    },
+    {
+      "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+      "link": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Tue, 22 Dec 2026 05:08:47 +0000",
+      "contentSnippet": "去掉减速器，让力变透明。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
+      "sourceWeight": 82,
+      "allSources": [
+        "爱范儿"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "爱范儿对话本末科技张笛，探讨直驱电机与AI机器人身体选择。",
+      "credibilityScore": 68,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，但正文摘要极简，缺少技术细节与数据支撑，信息量不足。"
+    },
+    {
+      "title": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍",
+      "link": "https://www.ithome.com/1/045/559.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:08:10 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，科技媒体 phoronix 昨日（12 月 21 日）发布博文，报道称 Linux 7.5 内核社区已合并针对 FAT32 的优化，初步测试结果显示廉价 U 盘的写入速度可提升 2 至 3 倍。\n在现有 Linux 发行版中，使用廉价 U 盘拷贝大文件时，进度条往往走得特别慢。其背后的主要原因是 FAT32 格式 U 盘常以 flush 选项挂载（UDisks 的默认设置），而该模式下，FAT 驱动不会为正在回写的文件设置 I_SYNC 标志。\nIT之家援引博文介绍，I_SYNC 标志主要用于告诉内核，某个 inode（即文件在内核中的记录）正处于回写状态。",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
         "IT之家",
-        "少数派"
+        "Solidot"
       ],
       "coverageCount": 2,
       "coverageBoost": 5,
-      "aiSummary": "ENERMAX上架PlatiCore 850W铂金全模组ATX电源，599元起",
+      "aiSummary": "Linux 7.5内核合并FAT32优化，廉价U盘写入速度提升2至3倍。",
       "credibilityScore": 87,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家等知名科技媒体，产品规格参数具体详实，含认证与元件细节，但缺少官方原始出处链接（多源覆盖 +5）"
+      "credibilityReason": "引用Phoronix原始报道，技术细节具体，来源可靠，但缺少官方数据验证。（多源覆盖 +5）"
     },
     {
-      "title": "消费税大变局",
-      "link": "https://www.tmtpost.com/8247657.html",
-      "pubDate": "Mon, 21 Dec 2026 11:54:43 +0800",
-      "contentSnippet": "结合美国、日本经验看，本轮消费税改的影响与传导路径。",
-      "sourceName": "钛媒体",
+      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "link": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Tue, 22 Dec 2026 05:01:05 +0000",
+      "contentSnippet": "让机器人适应人的世界\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
       "sourceWeight": 82,
       "allSources": [
-        "钛媒体"
+        "爱范儿"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "钛媒体结合美日经验分析本轮消费税改影响与传导路径",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名财经科技媒体，选题具体但摘要信息简略，缺少数据与原始出处，属分析评论类报道"
-    },
-    {
-      "title": "4000张票1秒被抢空，董宇辉要开跨年晚会",
-      "link": "https://www.tmtpost.com/8247723.html",
-      "pubDate": "Mon, 21 Dec 2026 11:50:35 +0800",
-      "contentSnippet": "商业的长期主义，不在于注册了几家公司、开了几个账号，而在于董宇辉不出镜的日子里，有多少生意仍然能自己跑起来。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "董宇辉跨年晚会4000张票1秒售罄，钛媒体评其商业长期主义。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体钛媒体，但内容偏商业评论，缺少具体数据支撑和原始出处。"
-    },
-    {
-      "title": "谷歌和OpenAI，抢的是还没读的那封邮件",
-      "link": "https://www.tmtpost.com/8247716.html",
-      "pubDate": "Mon, 21 Dec 2026 11:50:29 +0800",
-      "contentSnippet": "谷歌手里有原件，ChatGPT手里可能有前因后果。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析谷歌与OpenAI在邮件场景的AI竞争，但正文信息极简。",
-      "credibilityScore": 58,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但正文仅一句比喻性描述，缺少技术细节、数据与原始出处，信息量不足。"
-    },
-    {
-      "title": "八位堂预热 CES 2027 手柄新品：支持 XBOX / 任天堂 2 种 ABXY 布局切换",
-      "link": "https://www.ithome.com/1/044/981.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:45:50 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，八位堂 (8BitDo) 本月 19 日放出 CES 2027 新品预告，展示了一款即将推出的非对称式设计手柄控制器新品。\n\nIT之家注意到，该控制器的 ABXY 按键支持 XBOX 与 任天堂 2 种硬件布局，用户在游戏生态间切换时无需更换手柄，只需对其配置进行调节。这一设备还提供配套的底座，应该配备内置可充电电池并支持无线连接。\n\n\n相关阅读：\n\n《八位堂公布老爷车主题 Riviera 键鼠套装，灵感源于上世纪汽车工业设计》\n\n《八位堂公布其首款磁轴键盘 Retro 68HE：铝制机身，银色金属漆键帽》",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "八位堂预热CES 2027非对称手柄，支持XBOX与任天堂ABXY布局切换。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体但细节有限，属预告性质报道，缺少官方参数与原始出处。"
-    },
-    {
-      "title": "奶茶二手设备回收商章鱼哥：我不想再被叫“收尸人”",
-      "link": "https://www.tmtpost.com/8247692.html",
-      "pubDate": "Mon, 21 Dec 2026 11:45:22 +0800",
-      "contentSnippet": "“收破烂”也越来越不好干了。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体专访奶茶二手设备回收商章鱼哥，讲述行业现状与转型困境。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体钛媒体，选题具体但正文摘要过简，缺少数据与细节支撑。"
-    },
-    {
-      "title": "OPPO 晕动舒缓白皮书发布：车内看屏易头晕，根源在于视觉与前庭系统的信号错位",
-      "link": "https://www.ithome.com/1/044/980.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:42:30 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，据 OPPODAILY 消息，OPPO 与上汽集团、浙江大学、同济大学近日联合发布《晕动舒缓白皮书》，系统梳理晕动症的产生机理与相关核心技术。\n\n白皮书指出，车内看屏易头晕，根源在于视觉与前庭系统的信号错位。眼睛盯着相对静止的屏幕，视觉系统传递“静止”信号；车辆的加减速、转弯则让前庭系统传递“运动”信号。二者不一致，就会引发头晕、恶心等症状。\nIT之家注意到，白皮书还提到，进入新能源车时代，这一矛盾进一步突出。\n行业公开数据显示，新能源车内晕动症发生率较传统燃油车提升 2.3 倍，约 38% 的新能源网约车乘客报告过头晕、恶心等不适。大屏化、多屏化也推高了人在",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "OPPO联合上汽、浙大、同济发布晕动舒缓白皮书，解析车内看屏头晕机理。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "IT之家为知名科技媒体，内容引用白皮书及行业数据，机理阐述专业，但数据来源未详述。"
-    },
-    {
-      "title": "《GTA 6》非官方 Linux 移植版在 AMD 平台平均帧率突破 30fps，可玩性评分达 97.2%",
-      "link": "https://www.ithome.com/1/044/979.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:38:35 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，《GTA 6》非官方 PC 移植项目持续取得显著进展，一款名为 PengVIn 的 Linux 独占移植项目，如今在 AMD 硬件平台上的平均帧率已超过 30fps。此时距离 R 星正式推出《GTA 6》主机版仅过去约一个月。\n\n据 Tom's Hardware 发现，在由玩家社区运营、专门追踪各类《GTA 6》非官方 PC 移植项目进展的 PortWatch VI 平台上，PengVIn 以 97.2% 的可玩性评分位居榜首。据悉，该项目约有一半的测试者实现了 35fps 左右的帧率。\n需要说明的是，PortWatch VI 的可玩性评分综合考虑了游戏流程推",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "IT之家报道GTA6非官方Linux移植版在AMD平台平均帧率超30fps，可玩性评分97.2%。",
+      "aiSummary": "爱范儿报道自变量发布通用服务机器人「椰仔」，称可适应复杂生活场景。",
       "credibilityScore": 55,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为IT之家，但内容依赖玩家社区平台数据，缺乏官方或原始技术出处，细节有限。"
+      "credibilityReason": "来源为知名科技媒体，但正文仅一句宣传语，缺乏技术细节、数据与原始出处，标题带推广倾向。"
     },
     {
-      "title": "微软 Windows NT 4.0 的 AVI 驱动暗藏彩蛋，按 2-4-2 节奏点击可唤出开发人员名单",
-      "link": "https://www.ithome.com/1/044/977.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:37:48 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，Hacker News 用户 bienestre 今日发帖称，他在微软 Windows NT 4.0 的 AVI 视频播放驱动中发现了一处隐藏彩蛋。播放视频时，在画面上按“2-4-2”的节奏单击鼠标左键，视频就会停下来，黑色背景上随即滚动浮现一串彩色的开发人员姓名。\n\n据发帖者介绍，用户可打开系统自带的媒体播放器（mplay32.exe），随便打开一个 AVI 视频 —— 比如作者演示中用的就是系统目录下的 clock.avi。等视频在默认播放窗口中开始播放，用鼠标左键先连点两下，稍停片刻，再连点四下，停顿后再点两下。同一组内相邻两次点击的间隔须短于 0.3",
+      "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
+      "link": "https://www.ithome.com/1/045/558.htm",
+      "pubDate": "Tue, 22 Dec 2026 04:48:58 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，他已收到特斯拉发来的购车款汇款指引，预计将在 24 至 48 小时内提车。\n\n美国中部时间 12 月 20 日晚 8 时 56 分（北京时间 12 月 21 日上午 10 时 56 分），霍姆在 X 平台发布视频，并配文称：“圣诞老人刚刚给我发来了汇款指引！”\n霍姆在视频中表示，虽然目前还不能打包票，但他预计能在本周圣诞节前拿到新车。他计划乘坐自己的 Cybercab 在奥斯汀市区兜风，并在提车后的次日下午举办一场线下聚会，让大家近距",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -187,33 +187,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "Windows NT 4.0 AVI驱动藏彩蛋，按2-4-2节奏点击可显示开发者名单",
-      "credibilityScore": 78,
+      "aiSummary": "特斯拉首批Cybercab买家收到付款通知，预计48小时内交付。",
+      "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "IT之家为知名科技媒体，内容具体含操作细节，但原始出处为Hacker News用户帖，缺少官方证实"
+      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含时间人物，但核心依据为个人社交媒体爆料，缺乏特斯拉官方确认。"
     },
     {
-      "title": "一起盘算盘算，2026 到底哪家盘划算？",
-      "link": "https://sspai.com/post/121117",
-      "pubDate": "Mon, 21 Dec 2026 11:30:00 +0800",
-      "contentSnippet": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文",
-      "sourceName": "少数派",
-      "sourceWeight": 78,
-      "allSources": [
-        "少数派"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "少数派盘点2026年各平台1元消费性价比，但正文摘要信息极少。",
-      "credibilityScore": 45,
-      "credibilityLevel": "low",
-      "credibilityReason": "来源为知名社区但内容为消费盘点非科技新闻，摘要空洞缺数据与出处，标题口语化。"
-    },
-    {
-      "title": "荣耀平板 X10 Note 亮相：7.5 英寸大直屏、双扬声器 400% 大音量模式",
-      "link": "https://www.ithome.com/1/044/976.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:27:36 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，荣耀官方今日正式开启了对荣耀平板 X10 Note 的预热，新机今日正式亮相。\n\n\n\n根据官方最新情报，荣耀平板 X10 Note 将配备一块 7.5 英寸大直屏，支持简易模式，同时配有双扬声器 400% 大音量模式。\n综合IT之家此前报道，荣耀 X10 Note 提供曜石黑、月影白和鸿福红三款配色，搭载骁龙入门级 5G 芯片 SM4450P（注：骁龙 4 Gen2 标准版内部编号为 SM4450，预计 SM4450P 是其变体），匹配 50MP 主摄，手机内置 8800mAh 电池，支持 5G 插卡通信。新品预计 12 月 25 日开售。\n相关阅读：\n\n《荣",
+      "title": "手慢无：苹果 Apple 账户充值立享 10% 额外奖励，最高可充 1000 元",
+      "link": "https://www.ithome.com/1/045/557.htm",
+      "pubDate": "Tue, 22 Dec 2026 04:46:36 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，“AppStore 充值卡”公众号今天（12 月 22 日）发布公告，宣布启动新一轮充值优惠活动，充值 50~1,000 元，可以额外获得 10% 奖励。\n\nIT之家附上苹果官方公告内容如下：\n\n即日起，通过直接充值，向与你 Apple 账户关联的数字 Apple 账户余额中添加符合条件的金额，即可立即获得额外 10% 奖励。\n充值金额介于 ¥5.00 至 ¥1,000.00 之间时，可享受此优惠。优惠数量有限，先到先得，仅限前 100,000 笔充值。\n优惠仅适用于中国大陆范围内，优惠有效期间 Apple 账户上首笔符合条件的充值订单。\n向 Apple 账户",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -221,44 +204,65 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "荣耀平板X10 Note亮相，配7.5英寸直屏、双扬声器400%大音量模式。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体但多为官方预热，缺少深度技术细节和原始出处。"
-    },
-    {
-      "title": "撼讯半高全长双槽 Radeon RX 9050 8GB 显卡在日本发布，含税价 4.78 万日元",
-      "link": "https://www.ithome.com/1/044/974.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:24:16 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，PowerColor（撼讯）合作伙伴 Crowxis 当地时间本月 18 日正式面向日本市场发布了半高全长双槽 Radeon RX 9050 8GB GDDR6 显卡。\n\nIT之家了解到，该型号也被 Crowxis 称为 \"CXA-RX9050-8G/TF/ LP / BK\"，含税定价 4.78 万日元（IT之家注：现汇率约合 1,982 元人民币），将于 12 月 25 日正式发售。\n\n这一显卡三维 205×69×40 (mm)，需求 1 组 PCIe 8-Pin 供电（系统电源至少应有 400W），提供 1 个 DisplayPort 2.1a、1 个 H",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "撼讯半高全长双槽RX 9050 8GB显卡在日本发布，含税价4.78万日元",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含型号、尺寸、供电和价格，但缺少原始出处链接，且RX 9050型号真实性存疑"
-    },
-    {
-      "title": "C# 失守 3% 关口：TIOBE 2026 年 12 月编程语言排行榜公布",
-      "link": "https://www.ithome.com/1/044/969.htm",
-      "pubDate": "Mon, 21 Dec 2026 03:22:26 GMT",
-      "contentSnippet": "IT之家 12 月 21 日消息，TIOBE 编程社区指数是一个衡量编程语言受欢迎程度的指标，评判的依据来自世界范围内的工程师、课程、供应商及搜索引擎，目前 TIOBE 官网公布了 2026 年 12 月的编程语言排行榜，IT之家整理如下：\n\nPython 排行第一：占比 22.49%，同比下降 1.15%\n\nC 排行第二：占比 12.13%，同比上涨 2.03%\n\nJava 排行第三：占比 9.39%，同比上涨 0.69%\n\nC++ 排行第四：占比 8.04%，同比下降 0.91%\n\nC# 排行第五：占比 2.99%，同比下降 4.27%\n\nJavaScript 排行第六：占比 2.72%，",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "TIOBE 2026年12月榜单：Python居首，C#跌破3%关口",
+      "aiSummary": "苹果中国大陆Apple账户充值限时享10%额外奖励，最高充1000元，限前10万笔。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引用TIOBE官方数据，含具体占比与同比变化，信息可核验"
+      "credibilityReason": "IT之家为知名科技媒体，引用苹果官方公告，信息具体含金额、限额等细节，但属促销资讯技术含量低。"
+    },
+    {
+      "title": "九年三度追投，蔚来与光谷洽谈新能源零部件制造基地项目",
+      "link": "https://www.ithome.com/1/045/556.htm",
+      "pubDate": "Tue, 22 Dec 2026 04:37:45 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，“中国光谷”公众号今天（22 日）上午发文披露，蔚来正与光谷洽谈新能源零部件制造基地项目。这是继蔚来能源总部、蔚能之后，蔚来在光谷的又一次重磅追投，双方合作正从能源服务向新能源产业链制造环节纵深推进。\n\n据介绍，蔚来追投光谷的故事始于 9 年前的 2017 年。当年 4 月，武汉蔚来能源有限公司在东湖高新区成立，投资 50 亿元建设蔚来能源总部一期项目。2024 年 5 月，总部二期项目落户光谷，东湖高新区出资 10 亿元，共同打造“行业最具影响力”的第三方汽车充换电服务企业。\n蔚来能源在当地聚集了能源产品研发、智能算法、区域运营等核心团队。其全球最大能源产品",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "蔚来与光谷洽谈新能源零部件制造基地，系九年三度追投。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家，引用官方公众号，信息具体含时间地点投资额，但项目尚在洽谈阶段。"
+    },
+    {
+      "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+      "link": "https://www.tmtpost.com/8249081.html",
+      "pubDate": "Tue, 22 Dec 2026 12:31:17 +0800",
+      "contentSnippet": "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into how AI is moving beyond the screen and into the real world.",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体",
+        "量子位",
+        "少数派",
+        "InfoQ中文",
+        "Solidot"
+      ],
+      "coverageCount": 5,
+      "coverageBoost": 20,
+      "aiSummary": "八家初创公司在NEX-T 2026展示AI原型，推动AI从屏幕走向现实世界。",
+      "credibilityScore": 75,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为多家科技媒体聚合，但正文仅一句概括，缺少具体公司、技术细节和数据支撑。（多源覆盖 +20）"
+    },
+    {
+      "title": "法国一银行遭黑客入侵，检方初步估算损失达 2.2 亿欧元",
+      "link": "https://www.ithome.com/1/045/554.htm",
+      "pubDate": "Tue, 22 Dec 2026 04:30:36 GMT",
+      "contentSnippet": "IT之家 12 月 22 日消息，当地时间 20 日，据法国财经日报《回声报》报道，法国互助信贷阿凯亚银行遭遇黑客入侵，2.2 亿欧元（IT之家注：现汇率约合 15.79 亿元人民币）资金被盗。\n法国检方指出，2.2 亿欧元（现汇率约合 15.79 亿元人民币）只是初步估算的损失金额。巴黎检察院发言人在回应媒体询问时证实，这一数字确实是检方提供的，具体损失仍未确定，“绝不能”将 2.2 亿欧元（现汇率约合 15.79 亿元人民币）视为最终损失金额。\n检方初步估算的损失是阿凯亚银行上月公布的 1 亿欧元（现汇率约合 7.18 亿元人民币）的两倍多，发言人也证实了案件的进展。\n当地时间 18 日，",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "法国互助信贷阿凯亚银行遭黑客入侵，检方初步估算损失2.2亿欧元。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家，引用《回声报》及巴黎检察院发言人，信息具体，但损失金额仍为初步估算。"
     }
   ]
 }
