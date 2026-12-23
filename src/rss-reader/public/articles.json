@@ -1,236 +1,117 @@
 {
-  "generatedAt": "2026-12-22T06:00:42.297Z",
+  "generatedAt": "2026-12-23T05:24:51.422Z",
   "totalSources": 6,
   "totalArticles": 15,
   "category": "国际新闻",
   "articles": [
     {
-      "title": "上海电气助力印尼首座垃圾焚烧电厂投运",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752857.shtml",
-      "pubDate": "Tue, 22 Dec 2026 13:58:00 +0800",
-      "contentSnippet": "当地时间12月7日，印度尼西亚首座垃圾焚烧发电项目——巨港垃圾焚烧发电项目正式投运。印度尼西亚总统普拉博沃出席投运仪式并为项目揭幕，中印尼两国政要及社会各界代表共同见证。上海电气旗下上海电气电站集团为该项目提供汽轮机、发电机、电机等设备，以硬核设备助力共建“一带一路”能源合作，为当地绿色低碳发展注入动能。",
+      "title": "国台办回应台南设安倍晋三铜像：“媚日卖台”注定失败",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753406.shtml",
+      "pubDate": "Wed, 23 Dec 2026 13:06:24 +0800",
+      "contentSnippet": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者就台南设立日本前首相安倍晋三纪念铜像一事提问。",
       "sourceName": "中国新闻网",
       "sourceWeight": 82,
       "allSources": [
-        "中国新闻网"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "印尼首座垃圾焚烧发电项目巨港电厂投运，上海电气提供核心设备。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "中新网为权威媒体，时间地点人物具体，但缺少直接引述和独立交叉验证。"
-    },
-    {
-      "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752856.shtml",
-      "pubDate": "Tue, 22 Dec 2026 13:53:08 +0800",
-      "contentSnippet": "新华社北京12月22日电 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持会议并发表重要讲话。",
-      "sourceName": "中国新闻网",
-      "sourceWeight": 82,
-      "allSources": [
-        "中国新闻网"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "中共中央政治局常委会12月22日开会，部署甘肃会宁抗震救灾，习近平主持并讲话。",
-      "credibilityScore": 95,
-      "credibilityLevel": "high",
-      "credibilityReason": "新华社通稿、中国新闻网转载，来源权威，时间地点人物明确，表述客观规范。"
-    },
-    {
-      "title": "月租300元换来伪劣锂电池 上海警方查扣2000余个伪劣锂电池",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752850.shtml",
-      "pubDate": "Tue, 22 Dec 2026 13:49:34 +0800",
-      "contentSnippet": "中新网上海12月22日电 (记者 李姝徵)每月花费300元，外卖员、快递员便可通过街头的智能换电柜为电动自行车更换电池。然而，换电柜中等待取用的锂电池，竟是用不合格电芯组装而成的伪劣产品。",
-      "sourceName": "中国新闻网",
-      "sourceWeight": 82,
-      "allSources": [
-        "中国新闻网"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "上海警方查扣2000余个伪劣锂电池，涉事换电柜月租300元供外卖员使用。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "中新网为权威媒体，记者署名，时间地点数据具体，用词客观，事实可查证。"
-    },
-    {
-      "title": "靖安县召开党外人士大调研协商座谈会",
-      "link": "https://www.chinanews.com.cn/txy/2026/12-22/10752835.shtml",
-      "pubDate": "Tue, 22 Dec 2026 13:29:41 +0800",
-      "contentSnippet": "12月21日，靖安县召开党外人士大调研协商座谈会，听取民革靖安县总支、县工商联、县知联会调研成果汇报，交流思路想法、听取意见建议，共同为推动靖安高质量发展凝聚共识、汇聚力量。",
-      "sourceName": "中国新闻网",
-      "sourceWeight": 82,
-      "allSources": [
-        "中国新闻网"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "靖安县12月21日召开党外人士大调研协商座谈会，听取民革、工商联等调研成果汇报。",
-      "credibilityScore": 78,
-      "credibilityLevel": "high",
-      "credibilityReason": "中新网为较权威媒体，时间地点人物具体，内容属常规政务报道，但无直接引述，细节较简略。"
-    },
-    {
-      "title": "格陵兰岛总理披露，曾为遭美国绑架做准备：“把我抓走可以，但要放过其他人”",
-      "link": "https://m.thepaper.cn/newsDetail_forward_34759892",
-      "pubDate": "Tue, 22 Dec 2026 05:01:51 GMT",
-      "contentSnippet": "据央视新闻援引丹麦消息报道，12月21日，格陵兰岛自治政府总理尼尔森透露，今年早些时候格陵兰岛问题引发的危机期间，他们曾为应对美方可能绑架他的情况制定应急预案。",
-      "sourceName": "澎湃新闻",
-      "sourceWeight": 82,
-      "allSources": [
+        "中国新闻网",
         "澎湃新闻"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "格陵兰总理称曾为美方可能绑架制定应急预案，报道援引央视新闻转丹麦消息。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "澎湃新闻转引央视及丹麦消息，来源较权威但为二手转述，缺少直接引述与多源交叉验证。"
-    },
-    {
-      "title": "雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml",
-      "pubDate": "Tue, 22 Dec 2026 13:01:17 +0800",
-      "contentSnippet": "中新网12月22日电 据《以色列时报》《耶路撒冷邮报》等以色列媒体报道，以色列前总理内塔尼亚胡卸任后，新任总理艾森科特及其团队入驻总理办公室时，发现办公室几乎被清空，电脑数据遭清除，涉及外交、安全等领域的文件和报告也不见踪影。",
-      "sourceName": "中国新闻网",
-      "sourceWeight": 82,
-      "allSources": [
-        "中国新闻网"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "以媒报道内塔尼亚胡卸任后总理办公室文件与电脑数据被清空，新总理团队发现后披露。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "中新网转引以色列时报等媒体，来源较权威但属二手转述，细节具体，缺乏直接引述与官方回应。"
-    },
-    {
-      "title": "斐济明年2月3日举行大选及修宪公投",
-      "link": "https://www.zaobao.com.sg/news/world/story20261222-10189629",
-      "pubDate": "Tue, 22 Dec 2026 04:15:58 GMT",
-      "contentSnippet": "南太平洋岛国斐济宣布，将于明年2月3日举行大选，并在同一天举行全民公投，决定是否以新宪法取代2013年颁布的现行宪法。\n综合路透社和新华社报道，斐济总统拉拉巴拉武星期一（12月21日）宣布，他已根据总理兰布卡的建议，正式颁布大选及公投令。斐济国会已于星期天（20日）正式解散。 \n根据政府声明，登记选民将在公投中决定是否支持旨在取代现行宪法的《2026年宪法修正法案》。 \n斐济政府此前展开宪法审查工作，包括征询公众意见，并针对国家治理框架提出改革建议。国会于本月17日三读通过修宪法案。\n拟议改革涉及国会代表制度、宪法机构，以及文官政府与军方之间的关系。\n拉拉巴拉武呼吁各政党、候选人及选民以和平方",
-      "sourceName": "联合早报·国际",
-      "sourceWeight": 80,
-      "allSources": [
-        "联合早报·国际"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "斐济宣布明年2月3日举行大选，同日就新宪法举行全民公投。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "联合早报综合路透社与新华社报道，引述总统声明及具体日期，事实可查证。"
-    },
-    {
-      "title": "新疆生产建设兵团原副司令员李旭被公诉",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752827.shtml",
-      "pubDate": "Tue, 22 Dec 2026 12:00:23 +0800",
-      "contentSnippet": "中新社北京12月22日电 (记者 张素)中国官方22日通报新疆生产建设兵团原党委常委、副司令员李旭涉嫌受贿一案进展。经最高人民检察院指定管辖，陕西省人民检察院依法以涉嫌受贿罪对李旭作出逮捕决定。",
-      "sourceName": "中国新闻网",
-      "sourceWeight": 82,
-      "allSources": [
-        "中国新闻网"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "新疆生产建设兵团原副司令员李旭涉嫌受贿被陕西检方公诉。",
-      "credibilityScore": 92,
-      "credibilityLevel": "high",
-      "credibilityReason": "中新社为权威通讯社，报道引述官方通报，时间地点人物具体，事实可查证。"
-    },
-    {
-      "title": "释疑丨内塔尼亚胡煽动“街头起义”，以色列新政府如何应对？",
-      "link": "https://m.thepaper.cn/newsDetail_forward_34759373",
-      "pubDate": "Tue, 22 Dec 2026 03:31:49 GMT",
-      "contentSnippet": "近日，以色列特拉维夫爆发反政府示威，部分示威者与警方发生激烈冲突。以色列前总理内塔尼亚胡呼吁示威民众持续抗议，直至推翻新政府。为何换了总理，以色列街头仍不得安宁？内塔尼亚胡是否还有机会重新掌权？埃森科特政府面临哪些执政考验？就此，澎湃新闻记者连线绍兴大学中国-中东中心主任，新加坡国立大学访问学者范鸿达教授进行解读。",
-      "sourceName": "澎湃新闻",
-      "sourceWeight": 82,
-      "allSources": [
-        "澎湃新闻"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "以色列特拉维夫爆发反政府示威，内塔尼亚胡呼吁持续抗议推翻新政府，专家解读局势。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "澎湃新闻为知名媒体，有专家连线解读，但报道简短，缺少直接引述和多方交叉验证。"
-    },
-    {
-      "title": "环时社评：中国自主创新打破美对华最严禁令的神话",
-      "link": "https://www.zaobao.com.sg/news/china/story20261222-10189062",
-      "pubDate": "Tue, 22 Dec 2026 02:29:28 GMT",
-      "contentSnippet": "中国官媒《环球时报》发布时评指出，中国的自主创新打破美对华最严禁令的神话。\n美国参议院和众议院先后在星期天（12月20日）和星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。法案将交由总统特朗普签署，白宫尚未表明特朗普是否会签署成法。\n这项立法整合了三项法案，分别为《人工智能监管法案》《晶片安全法案》和《硬件技术管制多边协调法案》。\n中国外交部在美国众院通过上述法案前，反对美方泛化国家安全，滥用出口管制，滥行非法制裁，并敦促美方停止将经贸问题政治化、武器化。\n《环球时报》星期二（12月22日）在社",
-      "sourceName": "联合早报·中港台",
-      "sourceWeight": 80,
-      "allSources": [
-        "联合早报·中港台"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "联合早报报道环球时报社评称中国自主创新打破美对华最严禁令神话，并提及美参众两院通过收紧对华AI芯片出口管制法案。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名媒体联合早报，转述官媒社评，含具体立法细节与时间，但正文摘要截断、缺少直接引述，属评论性报道。"
-    },
-    {
-      "title": "美国批准对沙特120亿美元军售计划",
-      "link": "https://www.zaobao.com.sg/news/world/story20261222-10189001",
-      "pubDate": "Tue, 22 Dec 2026 02:24:25 GMT",
-      "contentSnippet": "在沙特阿拉伯与也门胡塞武装战事加剧之际，美国国务院批准一项总值120亿美元的对沙特军售计划，拟向沙特出售弹道导弹预警和卫星通信系统及相关设备。 \n路透社报道，美国国务院星期一（12月21日）发表声明说，沙特已要求购买弹道导弹预警卫星、卫星地面控制站，以及其他通信安全装置和通信设备。\n国务院说，已于12月18日向国会提交必要的证明文件，通报这项军售计划。美国政府将通过竞争性招标选定主要承包商。\n沙特是美国的重要盟友，也是全球最大的原油出口国。伊朗支持的胡塞武装不断出动无人机和发射导弹，袭击沙特能源基础设施和商业场所，沙特也加大对胡塞武装在也门据点的空袭力度。\n胡塞武装控制的也门萨巴通讯社本月较早",
-      "sourceName": "联合早报·国际",
-      "sourceWeight": 80,
-      "allSources": [
-        "联合早报·国际"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "美国国务院批准对沙特120亿美元军售，拟售弹道导弹预警与卫星通信系统。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "转引路透社，含国务院声明、具体金额与时间节点，细节可查证，用词客观。"
-    },
-    {
-      "title": "联合国或迎史上首位女领导人，获推为代理秘书长的波拉德是谁？",
-      "link": "https://m.thepaper.cn/newsDetail_forward_34758292",
-      "pubDate": "Tue, 22 Dec 2026 02:20:12 GMT",
-      "contentSnippet": "据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。\n安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会21日下午召开闭门会议通过第2846号决议，建议联大任命波拉德为联合国代理秘书长，并决定不考虑任命波拉德为下一任联合国秘书长。\n中国常驻联合国代表傅聪在决议通过后表示，波拉德工作能力强，有很长时间联合国工作经验，中国支持她担任代理秘书长，全力支持她作为代理秘书长的工作。\n联合国大会预计将在未来几天审议这一任命。如果获得批准，现年66岁的波拉德将成为联合国成立81年来首位女",
-      "sourceName": "澎湃新闻",
-      "sourceWeight": 82,
-      "allSources": [
-        "澎湃新闻"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "安理会推荐联合国副秘书长波拉德任代理秘书长，任期2027年1月至2月，待联大批准。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "引述新华社及安理会决议编号、官员表态，细节具体可查证，来源较权威。"
-    },
-    {
-      "title": "人民日报再评宰销濒死猪肉事件：病猪事件追责升级，更要查透责任链",
-      "link": "https://m.thepaper.cn/newsDetail_forward_34758775",
-      "pubDate": "Tue, 22 Dec 2026 02:13:02 GMT",
-      "contentSnippet": "哈尔滨濒死病猪非法屠宰销售事件的处置有新进展：国务院食安办挂牌督办，四部门约谈市政府主要负责人，黑龙江省委、省政府提级调查，60名涉案人员被采取刑事强制措施，相关责任人员的追责问责同步推进。这一系列举措，彰显了对食品安全违法“零容忍”的鲜明态度。但要清醒看到，严惩涉案人员只是第一步，更要穿透案件表象，顺着整条责任链条查深查透。\n暗访镜头之下，濒死病猪被猪贩子低价收购，套上假耳标，堂而皇之进入定点屠宰企业，出场时竟带着盖章的肉品品质检验合格证，跨区域流入市场。此案最令人警醒之处，是“合法流程”对不法行为的一路绿灯。本该筑牢安全闸门的定点屠宰场，沦为黑色产业链的关键节点；本应层层把关的检疫核验，简",
-      "sourceName": "澎湃新闻",
-      "sourceWeight": 82,
-      "allSources": [
-        "澎湃新闻",
-        "联合早报·中港台"
       ],
       "coverageCount": 2,
       "coverageBoost": 5,
-      "aiSummary": "哈尔滨濒死病猪非法屠宰案追责升级，国务院食安办挂牌督办，60人被采取刑事强制措施。",
+      "aiSummary": "国台办例行发布会回应台南设立安倍晋三铜像，称“媚日卖台”注定失败。",
       "credibilityScore": 93,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为澎湃新闻及联合早报，引述国务院食安办等官方处置措施，细节具体可查证，用词客观。（多源覆盖 +5）"
+      "credibilityReason": "来源为中新网、澎湃新闻，属官方发布会报道，有明确时间地点，引述国台办表态，事实可查证。（多源覆盖 +5）"
     },
     {
-      "title": "中国黑客被指劫持美媒爆料专线 冒充记者套取机密文件",
-      "link": "https://www.zaobao.com.sg/news/china/story20261222-10188661",
-      "pubDate": "Tue, 22 Dec 2026 01:14:34 GMT",
-      "contentSnippet": "中国黑客被指暗中接管美国调查新闻媒体《截击》（The Intercept）的保密爆料专线，并冒充记者，试图获取美国政府的敏感文件。\n据彭博社报道，调查新闻机构Hewa Network星期一（12月21日）发布报告称，多项数字取证结果指向中国，包括涉事设备的系统语言设为中文、时区设为中国时区，以及涉事人员使用中国的云端基础设施。\nHewa认为，这很可能是一起有针对性的情报搜集行动，而非旨在勒索钱财。 \nHewa还说：“这次行动所采用的手法、涉及范围及目标的选择，强烈显示行动由与中国政府有关联的人员实施。” \n中国外交部没有回应彭博社的置评请求。\nHewa是一家新成立的调查新闻机构，由曾在英国《卫",
+      "title": "天天学习丨美美与共",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753395.shtml",
+      "pubDate": "Wed, 23 Dec 2026 12:38:16 +0800",
+      "contentSnippet": "“坚持美人之美、美美与共。”习近平主席这样阐释不同文明之间的正确相处之道，“各种文明本没有冲突，只是要有欣赏所有文明之美的眼睛。”",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "中国新闻网报道习近平关于文明互鉴的论述，强调美美与共。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为权威媒体中国新闻网，直接引述习近平原话，内容可查证，用词客观。"
+    },
+    {
+      "title": "特朗普当面点评以色列新总理：“听说他挺强硬的”",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34767059",
+      "pubDate": "Wed, 23 Dec 2026 04:18:56 GMT",
+      "contentSnippet": "当地时间12月22日，美国总统特朗普与以色列新任总理埃森科特在佛罗里达州海湖庄园开始举行首次面对面会谈。特朗普在海湖庄园的一处入口迎接埃森科特，并对记者表示，这位以色列新领导人“在我看来是个不错的人”。特朗普还称：“我听说他也相当强硬。”",
+      "sourceName": "澎湃新闻",
+      "sourceWeight": 82,
+      "allSources": [
+        "澎湃新闻"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "特朗普在海湖庄园会见以色列新总理埃森科特，称其“不错”且“相当强硬”。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "澎湃新闻为知名媒体，有直接引述和具体时间地点，但非一线通讯社，细节有限。"
+    },
+    {
+      "title": "美国芯片出口管制法案签署暂时悬置：“对手与盟友”罕见一致反对，反噬效应初显",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34766868",
+      "pubDate": "Wed, 23 Dec 2026 04:07:56 GMT",
+      "contentSnippet": "美国总统特朗普对国会近日通过的芯片出口管制一揽子法案表示质疑，尚未决定是否签署该法案。一揽子方案包含五项法案，将限制向中国等国家出口先进芯片。中国、欧盟和日本一致反对美国旨在限制半导体出口的立法。\n据央视新闻报道，12月22日，商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》表示，美此举泛化“国家安全”，严重破坏国际经贸秩序。美法案违背市场规律，严重冲击全球产供链稳定。美方滥施单边霸权，严重阻碍科技普惠发展与良性竞争。\n《2026出口管制现代化法案》将禁止向中国及其他受关注国家出售最先进的人工智能芯片，并要求美国商务部在批准性能较低的芯片出口许可前15天通知国会。法案还要求企业",
+      "sourceName": "澎湃新闻",
+      "sourceWeight": 82,
+      "allSources": [
+        "澎湃新闻"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "美芯片出口管制法案签署悬置，中欧日罕见一致反对，反噬效应初显。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "澎湃新闻为知名媒体，引述央视及商务部表态，但法案细节与特朗普立场缺少直接出处，交叉验证有限。"
+    },
+    {
+      "title": "上海：百年砥砺辟新天，勇立潮头敢为先",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34767528",
+      "pubDate": "Wed, 23 Dec 2026 04:03:25 GMT",
+      "contentSnippet": "长江自青藏高原而下，蜿蜒奔腾万里，在上海吴淞口与黄浦江交汇，一跃而入东海。\n站上“中国第一高楼”上海中心大厦，目光穿过浦江两岸的万千气象，人们看见的是百年时光中一个国家的沧海桑田。\n习近平总书记在亚太经合组织第三十三次领导人非正式会议欢迎宴会上发表致辞时指出，“看一百年的中国去上海”。\n这里是中国共产党的诞生地、初心始发地，也是中国改革开放的排头兵、创新发展的先行者。百余年来，上海不断从深厚的革命传统和红色基因中汲取奋进力量，在中国革命、建设、改革不同历史时期创造伟大成就。今天，上海以加快建设国际经济中心、国际金融中心、国际贸易中心、国际航运中心、国际科技创新中心为主攻方向，统筹牵引经济社会发",
+      "sourceName": "澎湃新闻",
+      "sourceWeight": 82,
+      "allSources": [
+        "澎湃新闻"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "澎湃新闻刊文回顾上海百年发展历程，引述习近平讲话强调上海历史地位与当前建设目标。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "来源为国内知名媒体澎湃新闻，内容引述官方讲话，事实可查证，但属宣传性报道，缺乏多源交叉验证。"
+    },
+    {
+      "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753390.shtml",
+      "pubDate": "Wed, 23 Dec 2026 11:40:55 +0800",
+      "contentSnippet": "中新网北京12月23日电  当前，全球绿色低碳转型持续推进，正在重塑国际贸易的产品结构、生产方式和竞争格局。绿色低碳要求不仅影响产品设计和市场需求，也逐步融入原材料采购、生产制造、供应链管理和国际经贸规则。如何以全面绿色转型培育贸易发展新动能，成为推动高质量发展与全球可持续发展的重要课题。",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "中新网解读《中国绿色贸易发展实践》，阐述绿色转型对国际贸易格局的影响。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "来源为中新网较权威，内容为政策解读，用词客观，但缺少具体数据和直接引述。"
+    },
+    {
+      "title": "中国对美稀土磁体出口量创2025年初以来新高",
+      "link": "https://www.zaobao.com.sg/news/china/story20261223-10194887",
+      "pubDate": "Wed, 23 Dec 2026 03:23:37 GMT",
+      "contentSnippet": "中国11月对美国的稀土磁体出口量大幅攀升，创近两年来新高。\n据彭博社报道，中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。稀土磁体广泛应用于电动汽车、消费电子产品和武器装备，已成为北京在对美贸易谈判中的关键筹码。\n特朗普和中国国家主席习近平上星期在迈阿密附近举行的二十国集团（G20）峰会期间会晤，但双方并未宣布进一步延长将于明年1月10日到期的贸易休战协议。\n随后，中国商务部表明，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境，但未透露具体延期期限。\n中国去年对部分稀土及相关产品实施",
       "sourceName": "联合早报·中港台",
       "sourceWeight": 80,
       "allSources": [
@@ -238,16 +119,135 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "联合早报援引彭博社报道，称调查机构Hewa指中国黑客劫持美媒爆料专线，中方未回应。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为联合早报转引彭博社，有具体报告和引述，但核心指控方Hewa为新成立机构，缺乏多源独立验证。"
+      "aiSummary": "中国11月对美稀土磁体出口环比增20%至678吨，创特朗普重返白宫以来新高。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "转引彭博社及中国海关数据，含具体时间、数量与环比增幅，事实可查证，用词客观。"
     },
     {
-      "title": "特朗普宣布对进口无烟煤征收100%关税",
-      "link": "https://www.zaobao.com.sg/news/world/story20261222-10188611",
-      "pubDate": "Tue, 22 Dec 2026 01:03:12 GMT",
-      "contentSnippet": "美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%关税，但与美国达成贸易协议的部分发达经济体可享有较低税率。\n综合法新社和新华社报道，特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤（Anthracite coal）的数量及相关情况已威胁美国国家安全。\n公告指出：“美国拥有丰富的优质无烟煤资源，但以不公平低价进口的外国无烟煤，过去几年显著增加，并持续侵占美国市场。” \n新关税将于明年1月11日生效。英国的关税税率上限为10%，欧盟成员国、日本、韩国、台湾、瑞士及列支敦士登的税率上限则为15%。\n美国本身也是无烟煤出口国。美国商务部今年6月依据1962年《贸易扩展法》第232条",
+      "title": "国台办：为台企通过大陆资本市场参与高质量发展营造良好环境",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753375.shtml",
+      "pubDate": "Wed, 23 Dec 2026 11:23:20 +0800",
+      "contentSnippet": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近日，台资企业上市政策说明会在江苏昆山举行，受到两岸工商界广泛关注。请介绍有关情况。",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "国台办例行发布会回应台企上市政策说明会，称将营造良好环境支持台企参与高质量发展。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为中新网官方通稿，引述国台办例行发布会，时间地点明确，属权威发布。"
+    },
+    {
+      "title": "国台办：“2026上海台北城市论坛”取得新成果",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753356.shtml",
+      "pubDate": "Wed, 23 Dec 2026 11:20:51 +0800",
+      "contentSnippet": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，12月16日，“2026上海台北城市论坛”在台北举行，请发言人介绍本次论坛主要成果。",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "国台办例行发布会介绍2026上海台北城市论坛主要成果。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "中新网为权威媒体，引述国台办发布会，时间地点明确，内容可查证。"
+    },
+    {
+      "title": "大连、辽阳两地工商联联合举办执委会班子成员暨商协会会长履职能力培训班",
+      "link": "https://www.chinanews.com.cn/txy/2026/12-23/10753373.shtml",
+      "pubDate": "Wed, 23 Dec 2026 11:17:03 +0800",
+      "contentSnippet": "为助力民营经济高质量发展，进一步提升新一届工商联领导班子履职水平，深化两地交流协作，近日，大连市工商联、辽阳市工商联在大连企业家学院联合举办为期三天的执委会班子成员暨商协会会长履职能力培训班。大连市工商联主席王华、辽阳市工商联主席尚冰、两地工商联执委会领导班子成员、区市县工商联主要负责人、相关商协会负责人等 70 余人参加培训。大连市工商联党组成员、副主席刘志林主持开班式。",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "大连、辽阳两地工商联联合举办为期三天的履职能力培训班，70余人参加。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为中国新闻网，属权威媒体；时间、地点、人物、人数等细节具体，用词客观中性。"
+    },
+    {
+      "title": "国台办批日本新版安保三文件",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753388.shtml",
+      "pubDate": "Wed, 23 Dec 2026 11:16:15 +0800",
+      "contentSnippet": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近日，日本政府通过新版“安保三文件”，妄称台海和平与稳定是国际社会安全与繁荣不可或缺的要素，声称台湾对日本而言是“极为重要的伙伴”。请问对此有何评论？",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "国台办例行发布会回应日本新版安保三文件涉台表述，批其妄称台海稳定关乎国际安全。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "官方发布会实录，来源权威，时间地点明确，引述记者提问，内容可查证。"
+    },
+    {
+      "title": "国台办：民进党出卖台湾产业利益损台胞福祉",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753387.shtml",
+      "pubDate": "Wed, 23 Dec 2026 11:14:09 +0800",
+      "contentSnippet": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近日，台积电宣布赴美国得州投资226亿美元建置2纳米厂，“美国在台协会”因促成台积电对美巨额投资而获奖。台经济部门负责人称，台积电最先进的技术与制程会留在台湾；2030年前，台积电1.6纳米或1.4纳米制程只会在台湾生产。请问对此有何评论？",
+      "sourceName": "中国新闻网",
+      "sourceWeight": 82,
+      "allSources": [
+        "中国新闻网"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "国台办回应台积电赴美投资，批评民进党出卖台湾产业利益。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "来源为中新网官方发布会报道，信息具体可查证，但属官方单方表态，缺少独立交叉验证。"
+    },
+    {
+      "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34767074",
+      "pubDate": "Wed, 23 Dec 2026 02:25:47 GMT",
+      "contentSnippet": "12月23日，国务院台办举行例行新闻发布会。有记者问，12月20日是澳门回归祖国27周年，舆论普遍认为，具有澳门特色的“一国两制”实践取得巨大成功，这对台湾有很好的示范意义。对此有何评论？\n发言人张晗答问时表示，澳门回归祖国27年来，“一国两制”成功实践取得的成就有目共睹，澳门经济发展欣欣向荣，民主政治依法稳步推进，各项社会事业迈上新台阶，居民基本权利和自由得到充分保障，获得感、幸福感、安全感显著提升，对外交往和国际影响力持续扩大，充分彰显出“一国两制”的显著制度优势和强大生命力。“和平统一、一国两制”是解决台湾问题的最佳方式，也是实现国家统一的最佳方式。\n她表示，我们乐见包括台湾同胞、港澳同",
+      "sourceName": "澎湃新闻",
+      "sourceWeight": 82,
+      "allSources": [
+        "澎湃新闻"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "国台办例行发布会称“和平统一、一国两制”是解决台湾问题最佳方式。",
+      "credibilityScore": 88,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为澎湃新闻，引述国台办例行发布会发言人原话，时间地点明确，内容可查证。"
+    },
+    {
+      "title": "国台办：民进党当局应彻底放弃“倚美谋独”妄想",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34767057",
+      "pubDate": "Wed, 23 Dec 2026 02:17:10 GMT",
+      "contentSnippet": "12月23日，国台办举行例行新闻发布会。有记者问：12月15日，国家主席习近平应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。习近平主席阐述了关于台湾问题的立场。特朗普总统表示美方对台政策不变，不支持台湾地区领导人的想法和举动。请问对此有何解读？对美方表态有何评论？\n发言人张晗表示，“台独”与台海和平水火不容，反“独”促统，顺应历史潮流，也符合国际社会期待。民进党当局应认清形势，彻底放弃“倚美谋独”妄想，停止“台独”分裂活动，否则只会遭到历史的严惩。",
+      "sourceName": "澎湃新闻",
+      "sourceWeight": 82,
+      "allSources": [
+        "澎湃新闻"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "12月23日，国台办举行例行新闻发布会。有记者问：12月15日，国家主席习近平应",
+      "credibilityScore": 49,
+      "credibilityLevel": "low",
+      "credibilityReason": "因内容合规限制，使用来源权重作为默认评分"
+    },
+    {
+      "title": "美国与巴西达成协议 化解两国大使签证外交风波",
+      "link": "https://www.zaobao.com.sg/news/world/story20261223-10194418",
+      "pubDate": "Wed, 23 Dec 2026 02:06:26 GMT",
+      "contentSnippet": "美国与巴西就两国大使的任命及签证问题达成协议，巴西将正式批准美国驻巴西大使人选佩雷斯的任命，美国则将恢复巴西驻美大使维奥蒂的签证。 \n综合新华社和路透社报道，美国国务卿鲁比奥与巴西外交部长维埃拉星期二（12月22日）通电话，双方随后分别发表声明，证实达成上述协议。 \n根据巴西外交部公告，巴西外长维埃拉当天与美国国务卿鲁比奥通电话，维埃拉在通话中告知美方，巴西同意佩雷斯出任美国驻巴西大使。\n公告还说，美方将恢复巴西驻美大使签证。佩雷斯抵达巴西后，双方将启动相关磋商，以解决巴西其他官员的签证问题，并恢复在贸易及打击跨国有组织犯罪等共同关切领域的谈判。\n美国国务院当天发布消息说，鲁比奥当天同维埃拉通",
       "sourceName": "联合早报·国际",
       "sourceWeight": 80,
       "allSources": [
@@ -255,10 +255,10 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "特朗普以国家安全为由宣布对进口无烟煤征收100%关税，部分发达经济体可享较低税率。",
+      "aiSummary": "美巴就大使任命与签证问题达成协议，巴西批准美大使人选，美方恢复巴大使签证。",
       "credibilityScore": 88,
       "credibilityLevel": "high",
-      "credibilityReason": "联合早报援引法新社和新华社，含直接引述与具体税率细节，来源较权威且可交叉验证。"
+      "credibilityReason": "联合早报转引新华社和路透社，双方官方声明可交叉验证，细节具体，用词客观。"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T06:01:53.773Z",
+  "generatedAt": "2026-12-23T05:26:00.926Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "最高法：依法规制校园周边“隐形网吧”、练歌房",
-      "link": "https://www.ithome.com/1/045/563.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:28:05 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，据中国之声今日报道，最高人民法院近日发布典型案例，依法规制校园周边“隐形网吧”、练歌房，强调经营者未尽到保护未成年人的主体责任，要承担法律后果。\n文具店向学生提供手机寄存及 WiFi 服务，被提起公益诉讼\n最高法发布的典型案例中，某中学周边部分商户以“手机寄存”“按小时租机”为名，向在校学生提供手机保管及有偿 WiFi 上网服务，容留学生在店内打游戏、刷视频，部分学生因此逃课、荒废学业。\n最高人民法院民一庭四级高级法官助理徐上：经联合执法整治，20 多家商户签署承诺书，承诺不向学生提供手机寄存及 WiFi 服务。但经复查发现，有一家文具店仍继续向学生提供手机寄",
+      "title": "蔚来、宁德时代全面深化战略合作，大圆柱电池将成新阶段重点合作方向",
+      "link": "https://www.ithome.com/1/046/035.htm",
+      "pubDate": "Wed, 23 Dec 2026 00:47:13 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，据蔚来公众号，12 月 22 日，蔚来公司与宁德时代举行全面深化战略合作签约仪式。双方将充分发挥各自在整车研发制造、动力电池技术、产业链布局等领域的优势，围绕大圆柱电池、换电业务及电池长寿命技术等三个领域进一步深化合作，携手推动新能源汽车技术进步与产业链高质量发展。\n\nIT之家从官方声明获悉，双方将大圆柱电池作为下一阶段的重点合作方向，围绕产品联合开发、验证、导入及量产供货等环节深度合作，在电芯设计、热管理与安全设计、电池管理系统及系统集成等方面开展协同创新，进一步提升电池系统与整车产品力，共同推动动力电池产品升级与产业化应用。\n与此同时，双方将协同参与换电相",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "最高法发布典型案例，规制校园周边商户向学生提供手机寄存和WiFi上网服务。",
-      "credibilityScore": 82,
+      "aiSummary": "蔚来与宁德时代深化战略合作，重点推进大圆柱电池、换电及电池长寿命技术。",
+      "credibilityScore": 85,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家转引中国之声，引述最高法典型案例及法官表述，信息具体，但属转载且非科技核心议题。"
+      "credibilityReason": "来源为知名科技媒体IT之家，引用蔚来官方公众号声明，信息具体，合作领域与细节清晰。"
     },
     {
-      "title": "澳总理阿尔巴尼斯：面对网络攻击，政府将全力确保供应链正常运转",
-      "link": "https://www.ithome.com/1/045/532.htm",
-      "pubDate": "Tue, 22 Dec 2026 03:08:00 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，据路透社报道，当地时间 22 日，澳大利亚总理安东尼 · 阿尔巴尼斯表示，面对近期接连发生的网络攻击，政府正全力保护消费者和企业，确保圣诞节期间至新年伊始供应链正常运转。\n过去两周，澳大利亚企业接连遭遇网络攻击，涉及零售、银行、医疗保健和服务等行业，内政部等多个联邦和州政府部门也受到波及。\n据IT之家了解，澳大利亚最大连锁超市伍尔沃思受冲击尤为严重，供应链因网络攻击陷入混乱，部分超市货架空空如也。伍尔沃思的线上购物服务中断至今已有两周，预计很难在新年前恢复。\n澳大利亚联邦政府和各州政府领导人就这轮网络攻击召开视频会议。会后，阿尔巴尼斯告诉记者，伍尔沃思各门店照",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+      "link": "https://www.ithome.com/1/046/031.htm",
+      "pubDate": "Wed, 23 Dec 2026 00:20:49 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排行榜前列，借此传播 Windows 窃密恶意软件，窃取浏览器数据、加密货币钱包以及 Steam 和 Roblox 的登录会话信息。\n\nVercel 迅速作出回应，下架了冒充热门正版技能的恶意内容，并敦促用户检查安装命令或终端历史记录中的来源网址，确认其域名及 GitHub 代码仓库是否与正版项目一致。\n伪装成诊断脚本，诱导 AI 智能体执行恶意代码\n软件供应链安全公司 JFro",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -33,50 +33,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "澳总理称政府全力应对网络攻击，保障圣诞新年供应链正常运转",
+      "aiSummary": "Vercel AI技能平台遭数千恶意技能霸榜，窃取Windows用户密码与加密钱包数据",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家引述路透社，信息具体含受影响行业和企业细节，但缺少攻击技术细节和官方原始声明链接"
+      "credibilityReason": "引用BleepingComputer原始报道，含具体平台、攻击手法与厂商回应，细节充分，但缺少独立验证"
     },
     {
-      "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
-      "link": "https://www.ithome.com/1/045/566.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:59:17 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣布签署 2 项 AI 相关法案，从而提高 AI 模型的透明度和问责制。\n其中，《数字内容溯源法案》（S6954B/A6540E）要求 AI 服务提供商在 AI 生成内容中加入元数据，明确标明内容由 AI 生成，帮助公众辨别真伪，识别网络上的深度伪造图像。\n另一项法案（A6578B/S6955A）要求 AI 开发者在线公布训练数据的相关信息，提供模型开发所用数据集的概要。\n州议员博雷斯称，这相当于为 AI 模型加上“营养标签”，方便消费者了解潜在偏见和是否使用私人信息，也让艺术",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
+      "title": "给茶饮创始人的出海指南：2026，海外市场换了新玩法",
+      "link": "https://www.tmtpost.com/8250161.html",
+      "pubDate": "Wed, 23 Dec 2026 12:51:58 +0800",
+      "contentSnippet": "减速，不是撤退，而是换挡。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
       "allSources": [
-        "IT之家"
+        "钛媒体"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "纽约州签署两项AI法案，要求AI生成内容标注元数据并公开训练数据概要。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，报道含法案编号、签署时间及具体条款，信息具体且逻辑清晰，但缺少官方公告链接等原始出处。"
-    },
-    {
-      "title": "小米 18T 标准版手机入网，有望首发联发科天玑 8600 芯片",
-      "link": "https://www.ithome.com/1/045/565.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:46:18 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博，称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。\nIT之家查询公开资料，小米 18T 标准版内部代号为 Q22，共有 M299EA（国行）、27022PT99G（国际版）以及 27022PT99I（印度版）型号，从型号数字来看会在明年 2 月后发布。\n\n在 5G 网络支持方面，认证文件显示这款手机不支持 N79 5G 频段。IT之家注：n79 是 5G NR 的 TDD 频段，范围约 4400–5000 MHz，属于 C 波段以上的中高频段",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "小米18T标准版入网，或首发天玑8600芯片，海外新增Pro Max版。",
-      "credibilityScore": 75,
+      "aiSummary": "钛媒体发布茶饮出海指南，称2026年海外市场进入换挡新阶段。",
+      "credibilityScore": 62,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含型号和频段细节，但核心芯片信息依赖博主爆料，缺乏官方确认。"
+      "credibilityReason": "来源为知名科技媒体，但正文仅一句比喻性摘要，缺少数据、案例与原始出处，信息量不足。"
     },
     {
-      "title": "印度首款自主设计制造量子芯片发布，10 量子比特",
-      "link": "https://www.ithome.com/1/045/564.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:34:47 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，印度量子硬件制造企业 Srsti Quantum 当地时间昨日在安得拉邦阿马拉瓦蒂量子谷举办的 2026 年量子飞跃日活动上发布了该国首款自主设计制造的量子芯片。\nIT之家了解到，这款芯片采用超导量子比特技术路线，尺寸 10×10 (mm)，集成 10 个量子比特，已在＜4K 的低温下通过测试。\nSrsti Quantum 还计划在阿马拉瓦蒂建设开放式量子晶圆厂，为印度本土企业打造一个集成量子芯片设计、仿真、制造、封装、测试的综合性平台。\n\n在本次量子飞跃日上，印度安得拉邦还宣布向欧美出口本地制造量子系统、向美国出口量子布线，推出了 18 项量子生态系统促进举",
+      "title": "英伟达 NVIDIA App 被曝存严重 Bug：截一张图就可能导致 CPU 高负载和 SSD 大量写入",
+      "link": "https://www.ithome.com/1/046/181.htm",
+      "pubDate": "Wed, 23 Dec 2026 04:51:06 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，据外媒 Wccftech 当地时间 12 月 22 日晚报道，英伟达 NVIDIA App 的信息浮窗（Overlay）功能被曝存在一个 Bug，可能导致 CPU 占用率过高，并产生大量不必要的 SSD 写入操作。\n\n有用户发现，仅仅使用 NVIDIA 信息浮窗截取一张图片，就可能导致软件在下次启动时重新为整个图库建立索引。 如果电脑开机后莫名出现卡顿，这或许就是原因之一。\n发现这一问题的是英伟达 GeForce 官方论坛用户“JohnB1911”。其游戏电脑搭载英特尔酷睿 i9-14900K 处理器、RTX 3080 10GB 显卡，运行 Windows 1",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -84,50 +67,101 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "印度Srsti Quantum发布首款自主设计10量子比特超导量子芯片。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，技术细节具体（超导路线、尺寸、低温测试），但缺少原始出处和第三方验证。"
-    },
-    {
-      "title": "校园 AI 假条陡增，韩国加强管控",
-      "link": "https://www.ithome.com/1/045/562.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:19:19 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，据央视新闻今日援引韩媒报道的韩国教育部 21 日数据，韩国校方发现，越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可，这引发了人们对学校出勤记录真实性的担忧。韩国教育部正计划对此加强管控。\n今年 11 月底至 12 月初的一项调查显示，全国初高中今年已发现 701 起利用 AI 伪造出勤相关文件的案例，而去年仅发生 29 起。在这 730 起案例中，高中占 706 起，其中京畿道最多，其次是大田和首尔。\n报告此类不当行为的学校数量从 2025 年的 11 所跃升至今年的 208 所，其中包括 24 所初中和 184 所高中。\n大多",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "韩国初高中AI伪造请假文件案例激增，教育部加强管控",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引央视新闻及韩媒，引用教育部具体数据，来源可追溯，但缺少原始报告链接"
-    },
-    {
-      "title": "美国三大传统电信运营商选定首个设备直连卫星网络战略合作伙伴 AST SpaceMobile",
-      "link": "https://www.ithome.com/1/045/560.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:12:39 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，美国星基蜂窝网络企业 AST SpaceMobile 当地时间 21 日宣布，美国三大传统电信运营商 (AT&T, T-Mobile, Verizon) 合资企业选定其为首个设备直连 (D2D) 卫星网络战略合作伙伴。\n\nSpaceX 正逐步将其通信业务从天地宽带扩展至地面网络，这一资金实力雄厚的竞争者对美国电信“御三家”构成直接挑战。在此背景下，AT&T、T-Mobile、Verizon 抱团成立卫星通信合资企业，以降低扩展信号覆盖时的基础建设成本。\nAST SpaceMobile 的卫星星座目前已包括 13 颗卫星，当前世代的卫星可为标准智能手机提供 10",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "美三大运营商合资企业选定AST SpaceMobile为首个D2D卫星网络战略合作伙伴",
+      "aiSummary": "英伟达NVIDIA App信息浮窗被曝Bug，截图或致CPU高负载和SSD大量写入",
       "credibilityScore": 78,
       "credibilityLevel": "medium-high",
-      "credibilityReason": "知名科技媒体IT之家报道，信息具体含运营商名称、卫星数量等细节，但正文摘要截断且缺少原始公告链接"
+      "credibilityReason": "IT之家转引Wccftech及官方论坛用户反馈，有具体硬件配置和现象描述，但缺少英伟达官方回应"
     },
     {
-      "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-      "link": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pubDate": "Tue, 22 Dec 2026 05:08:47 +0000",
-      "contentSnippet": "去掉减速器，让力变透明。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "link": "https://www.qbitai.com/2026/12/518942.html",
+      "pubDate": "Wed, 23 Dec 2026 04:46:10 +0000",
+      "contentSnippet": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "sourceName": "量子位",
+      "sourceWeight": 80,
+      "allSources": [
+        "量子位"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "摩尔线程MUSA开发者大会将开幕，S6000冲刺十万卡训练，“庐山”剑指大显存。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体量子位，内容具体但正文摘要简略，缺少原始出处和数据支撑。"
+    },
+    {
+      "title": "2026年AI上市成绩单：58家企业扎堆上市，AI产业链进入估值分层时代",
+      "link": "https://www.tmtpost.com/8250249.html",
+      "pubDate": "Wed, 23 Dec 2026 12:40:23 +0800",
+      "contentSnippet": "2026年，AI产业链IPO“冷热分化”。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体称2026年58家AI企业扎堆上市，产业链估值分化",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，主题具体，但正文仅一句摘要，缺少数据出处与细节支撑"
+    },
+    {
+      "title": "擦亮职场健康底色，探索健康企业建设路径",
+      "link": "https://www.tmtpost.com/8250234.html",
+      "pubDate": "Wed, 23 Dec 2026 12:25:28 +0800",
+      "contentSnippet": "“心理健康是健康的重要组成部分。职工长期身处工作场景，工作强度、作息、人际关系、组织文化等，都会持续影响其身心健康。因此，提升职工幸福感、赋能企业发展，不能只关注传统职业病危害和疾病的发现、治疗，还要综合考量各类影响劳动者身心健康的因素，抓实日常健康促进和源头预防。”",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体发文探讨职场心理健康与企业健康建设路径，强调源头预防。",
+      "credibilityScore": 62,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名媒体但内容偏观点论述，缺少具体数据与原始出处，技术性较弱。"
+    },
+    {
+      "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
+      "link": "https://www.ithome.com/1/046/179.htm",
+      "pubDate": "Wed, 23 Dec 2026 04:24:22 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，美国加州公用事业委员会下属机构提议，对自动驾驶出租车公司 Waymo 罚款 250 万美元（IT之家注：现汇率约合 1,678.1 万元人民币），理由是其涉嫌违反加州对未成年人乘坐自动驾驶汽车的规定。\n这项提案尚待加州公用事业委员会委员开会表决。Waymo 自动驾驶出租车的安全问题日益受到监管部门关注，除面临多项联邦调查外，Waymo 还被禁止在加州高速公路上运营自动驾驶出租车。\n按照加州规定，未满 18 岁的乘客如果没有成年人陪同，自动驾驶网约车运营商不得接单搭载。\n不过，据加州公用事业委员会披露，消费者保护与执法部下属机构",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "加州监管机构提议对Waymo罚款250万美元，因其涉嫌违规搭载未成年人。",
+      "credibilityScore": 85,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家引述路透社，信息具体，有监管机构提案细节，但缺少原始文件链接。"
+    },
+    {
+      "title": "中断一个多月后 NASA“旅行者 1 号”恢复向地球传回科学数据，45 年前的旧文档立功",
+      "link": "https://www.ithome.com/1/046/178.htm",
+      "pubDate": "Wed, 23 Dec 2026 04:20:42 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，美国宇航局（NASA）喷气推进实验室（JPL）当地时间 12 月 22 日宣布，在中断一个多月后，“旅行者 1 号”探测器终于再次向地球传回科学数据。\n\n任务团队于 12 月 17 日向“旅行者 1 号”发送指令，要求其恢复传输科学仪器采集的数据。12 月 19 日，NASA 深空网络（DSN）成功接收到首批科学数据。\n今年 11 月 14 日，“旅行者 1 号”突然停止传输科学数据和工程数据，但仍在持续发送无线电载波信号。正常情况下，探测器正是通过这一信号将数据传送至地面天线。\n12 月 8 日，在任务团队将飞行数据子系统（FDS）恢复至正常设置后，“旅行者",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "旅行者1号中断一个多月后恢复传回科学数据，旧文档助力修复。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引述NASA JPL官方信息，含具体时间线和故障细节，但缺少原始链接。"
+    },
+    {
+      "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
+      "link": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Wed, 23 Dec 2026 04:18:58 +0000",
+      "contentSnippet": "高频通勤成为可能，人类离多星球物种更近一步\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "sourceName": "爱范儿",
       "sourceWeight": 82,
       "allSources": [
@@ -135,123 +169,53 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "爱范儿对话本末科技张笛，探讨直驱电机与AI机器人身体选择。",
-      "credibilityScore": 68,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但正文摘要极简，缺少技术细节与数据支撑，信息量不足。"
+      "aiSummary": "爱范儿报道星舰首次实现一塔双捕，宣称火箭完全复用时代到来。",
+      "credibilityScore": 45,
+      "credibilityLevel": "low",
+      "credibilityReason": "来源为一般科技媒体，正文仅标题和口号，无技术细节、数据或原始出处，标题夸张。"
     },
     {
-      "title": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍",
-      "link": "https://www.ithome.com/1/045/559.htm",
-      "pubDate": "Tue, 22 Dec 2026 05:08:10 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，科技媒体 phoronix 昨日（12 月 21 日）发布博文，报道称 Linux 7.5 内核社区已合并针对 FAT32 的优化，初步测试结果显示廉价 U 盘的写入速度可提升 2 至 3 倍。\n在现有 Linux 发行版中，使用廉价 U 盘拷贝大文件时，进度条往往走得特别慢。其背后的主要原因是 FAT32 格式 U 盘常以 flush 选项挂载（UDisks 的默认设置），而该模式下，FAT 驱动不会为正在回写的文件设置 I_SYNC 标志。\nIT之家援引博文介绍，I_SYNC 标志主要用于告诉内核，某个 inode（即文件在内核中的记录）正处于回写状态。",
+      "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+      "link": "https://www.ithome.com/1/046/177.htm",
+      "pubDate": "Wed, 23 Dec 2026 04:09:57 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，根据 OpenAI 官方公告，GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线。\n\nIT之家曾于 11 月 24 日报道，OpenAI 宣布 12 月 23 日停用 GPT-5.6 Sol / Terra，但会继续保留 GPT-5.6 Luna 模型。\n\n入口12 月 23 日之后的状态\nChatGPT 聊天GPT-5.6 Sol 停用\nChatGPT 工作Sol 与 Terra 停用，Luna 保留\nCodexSol 与 Terra 停",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
         "IT之家",
-        "Solidot"
-      ],
-      "coverageCount": 2,
-      "coverageBoost": 5,
-      "aiSummary": "Linux 7.5内核合并FAT32优化，廉价U盘写入速度提升2至3倍。",
-      "credibilityScore": 87,
-      "credibilityLevel": "high",
-      "credibilityReason": "引用Phoronix原始报道，技术细节具体，来源可靠，但缺少官方数据验证。（多源覆盖 +5）"
-    },
-    {
-      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-      "link": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pubDate": "Tue, 22 Dec 2026 05:01:05 +0000",
-      "contentSnippet": "让机器人适应人的世界\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "sourceName": "爱范儿",
-      "sourceWeight": 82,
-      "allSources": [
-        "爱范儿"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "爱范儿报道自变量发布通用服务机器人「椰仔」，称可适应复杂生活场景。",
-      "credibilityScore": 55,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但正文仅一句宣传语，缺乏技术细节、数据与原始出处，标题带推广倾向。"
-    },
-    {
-      "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
-      "link": "https://www.ithome.com/1/045/558.htm",
-      "pubDate": "Tue, 22 Dec 2026 04:48:58 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，他已收到特斯拉发来的购车款汇款指引，预计将在 24 至 48 小时内提车。\n\n美国中部时间 12 月 20 日晚 8 时 56 分（北京时间 12 月 21 日上午 10 时 56 分），霍姆在 X 平台发布视频，并配文称：“圣诞老人刚刚给我发来了汇款指引！”\n霍姆在视频中表示，虽然目前还不能打包票，但他预计能在本周圣诞节前拿到新车。他计划乘坐自己的 Cybercab 在奥斯汀市区兜风，并在提车后的次日下午举办一场线下聚会，让大家近距",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "特斯拉首批Cybercab买家收到付款通知，预计48小时内交付。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含时间人物，但核心依据为个人社交媒体爆料，缺乏特斯拉官方确认。"
-    },
-    {
-      "title": "手慢无：苹果 Apple 账户充值立享 10% 额外奖励，最高可充 1000 元",
-      "link": "https://www.ithome.com/1/045/557.htm",
-      "pubDate": "Tue, 22 Dec 2026 04:46:36 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，“AppStore 充值卡”公众号今天（12 月 22 日）发布公告，宣布启动新一轮充值优惠活动，充值 50~1,000 元，可以额外获得 10% 奖励。\n\nIT之家附上苹果官方公告内容如下：\n\n即日起，通过直接充值，向与你 Apple 账户关联的数字 Apple 账户余额中添加符合条件的金额，即可立即获得额外 10% 奖励。\n充值金额介于 ¥5.00 至 ¥1,000.00 之间时，可享受此优惠。优惠数量有限，先到先得，仅限前 100,000 笔充值。\n优惠仅适用于中国大陆范围内，优惠有效期间 Apple 账户上首笔符合条件的充值订单。\n向 Apple 账户",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "苹果中国大陆Apple账户充值限时享10%额外奖励，最高充1000元，限前10万笔。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，引用苹果官方公告，信息具体含金额、限额等细节，但属促销资讯技术含量低。"
-    },
-    {
-      "title": "九年三度追投，蔚来与光谷洽谈新能源零部件制造基地项目",
-      "link": "https://www.ithome.com/1/045/556.htm",
-      "pubDate": "Tue, 22 Dec 2026 04:37:45 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，“中国光谷”公众号今天（22 日）上午发文披露，蔚来正与光谷洽谈新能源零部件制造基地项目。这是继蔚来能源总部、蔚能之后，蔚来在光谷的又一次重磅追投，双方合作正从能源服务向新能源产业链制造环节纵深推进。\n\n据介绍，蔚来追投光谷的故事始于 9 年前的 2017 年。当年 4 月，武汉蔚来能源有限公司在东湖高新区成立，投资 50 亿元建设蔚来能源总部一期项目。2024 年 5 月，总部二期项目落户光谷，东湖高新区出资 10 亿元，共同打造“行业最具影响力”的第三方汽车充换电服务企业。\n蔚来能源在当地聚集了能源产品研发、智能算法、区域运营等核心团队。其全球最大能源产品",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "蔚来与光谷洽谈新能源零部件制造基地，系九年三度追投。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引用官方公众号，信息具体含时间地点投资额，但项目尚在洽谈阶段。"
-    },
-    {
-      "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
-      "link": "https://www.tmtpost.com/8249081.html",
-      "pubDate": "Tue, 22 Dec 2026 12:31:17 +0800",
-      "contentSnippet": "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into how AI is moving beyond the screen and into the real world.",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体",
-        "量子位",
-        "少数派",
         "InfoQ中文",
         "Solidot"
       ],
-      "coverageCount": 5,
-      "coverageBoost": 20,
-      "aiSummary": "八家初创公司在NEX-T 2026展示AI原型，推动AI从屏幕走向现实世界。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为多家科技媒体聚合，但正文仅一句概括，缺少具体公司、技术细节和数据支撑。（多源覆盖 +20）"
+      "coverageCount": 3,
+      "coverageBoost": 10,
+      "aiSummary": "OpenAI宣布GPT-5.6 Sol/Terra模型于北京时间12月24日凌晨退役下线",
+      "credibilityScore": 92,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家等知名科技媒体，引用OpenAI官方公告，信息具体含时间节点，但模型版本号需核实（多源覆盖 +10）"
     },
     {
-      "title": "法国一银行遭黑客入侵，检方初步估算损失达 2.2 亿欧元",
-      "link": "https://www.ithome.com/1/045/554.htm",
-      "pubDate": "Tue, 22 Dec 2026 04:30:36 GMT",
-      "contentSnippet": "IT之家 12 月 22 日消息，当地时间 20 日，据法国财经日报《回声报》报道，法国互助信贷阿凯亚银行遭遇黑客入侵，2.2 亿欧元（IT之家注：现汇率约合 15.79 亿元人民币）资金被盗。\n法国检方指出，2.2 亿欧元（现汇率约合 15.79 亿元人民币）只是初步估算的损失金额。巴黎检察院发言人在回应媒体询问时证实，这一数字确实是检方提供的，具体损失仍未确定，“绝不能”将 2.2 亿欧元（现汇率约合 15.79 亿元人民币）视为最终损失金额。\n检方初步估算的损失是阿凯亚银行上月公布的 1 亿欧元（现汇率约合 7.18 亿元人民币）的两倍多，发言人也证实了案件的进展。\n当地时间 18 日，",
+      "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+      "link": "https://www.ithome.com/1/046/176.htm",
+      "pubDate": "Wed, 23 Dec 2026 04:08:06 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。\n\n根据介绍，该药物由 AI 全流程模拟并筛选方案得到，标志着 AI 制药从虚拟细胞走向真实药物，为帕金森患者和广泛的细胞药物开发提供了新希望。\n西湖大学与阿里达摩院围绕虚拟细胞 AI 模型开展广泛研究，今年 7 月推出了“归元”模型，主要针对细胞重编程环节，把普通细胞定向培育为干细胞。而“启元”主要针对干细胞分化环节，两者共同构成了 AI 干细胞制",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家",
+        "量子位"
+      ],
+      "coverageCount": 2,
+      "coverageBoost": 5,
+      "aiSummary": "西湖大学与阿里达摩院AI模型“启元”研发帕金森干细胞新药获FDA临床试验许可。",
+      "credibilityScore": 83,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家和量子位，信息具体但主要依赖阿里达摩院公众号单一信源，缺少独立验证。（多源覆盖 +5）"
+    },
+    {
+      "title": "TCL 将在 CES 2027 展示全球首款 SQD-Mini LED 显示器",
+      "link": "https://www.ithome.com/1/046/150.htm",
+      "pubDate": "Wed, 23 Dec 2026 03:50:47 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，TCL 在其 CES 2027 展前预热中宣布将在一月的消费电子展上带来全球首款 SQD-Mini LED 显示器，将这项此前仅用于电视的技术扩展至桌面端。\n作为标准 Mini LED 的演进路线之一，SQD-Mini LED 结合了“万象分区”精准背光控制、高色点精度超级量子点材料、“晶粹”高色阻材料 3 项改进，实现画面效果的全面提升。TCL 宣称其全局色域、控光精度、外观形态优于 RGB-Mini LED。\n\nIT之家注意到，海信和惠科此前都宣布了各自的 RGB-Mini LED 显示器，但目前均未在市场销售产品。在技术先进性之外，显示创新的实际可获得性",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -259,10 +223,44 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "法国互助信贷阿凯亚银行遭黑客入侵，检方初步估算损失2.2亿欧元。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引用《回声报》及巴黎检察院发言人，信息具体，但损失金额仍为初步估算。"
+      "aiSummary": "TCL宣布将在CES 2027展示全球首款SQD-Mini LED显示器，扩展电视技术至桌面端。",
+      "credibilityScore": 75,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，内容具体但多为厂商宣称，缺乏独立验证和原始出处。"
+    },
+    {
+      "title": "京东上线追觅清仓专题页，宣传“历史最低”",
+      "link": "https://www.ithome.com/1/046/147.htm",
+      "pubDate": "Wed, 23 Dec 2026 03:49:26 GMT",
+      "contentSnippet": "IT之家 12 月 23 日消息，京东集团 12 月 22 日发布关于助力追觅科技纾困发展的声明。京东集团方面表示，公司决定向追觅科技注资，恢复经营的连续性。\n据界面新闻报道，京东 App 上线“追觅年终清仓”页面，宣传“历史最低”、“速来抢购”。\n多位追觅员工表示，京东此次出手有两方面的考量，一是利用自身的渠道优势，通过低价促销帮助追觅消化库存，加快资金回笼，二是看中追觅在海外积累的品牌及渠道资源，与京东正在加速推进的海外零售业务形成互补。\nIT之家查询发现，京东 App 的家电家居版块上线了“追觅放价”专区，追觅旗下扫地机器人、空气炸锅、吹风机、洗地机、空调、耳机、戒指等产品均在促销名单中",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "京东注资追觅并上线清仓专区，低价促销助其消化库存回笼资金。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用界面新闻及员工说法，但缺乏京东与追觅官方直接确认，细节依赖匿名信源。"
+    },
+    {
+      "title": "AI喧嚣中，张朝阳把搜狐押回“人”",
+      "link": "https://www.tmtpost.com/8248892.html",
+      "pubDate": "Wed, 23 Dec 2026 11:47:03 +0800",
+      "contentSnippet": "当算法信息流和AI生成内容填满屏幕，真人表达与真实关系反而成了稀缺品。搜狐视频关注流，是搜狐在“信息获取”与“人际连接”两条互联网主线之间的重新选择，也是张朝阳在AI时代对社交产品的一次再思考。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "搜狐在AI时代押注真人社交，张朝阳重新思考社交产品。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体钛媒体，内容聚焦战略分析但缺少具体数据支撑，属观点性报道。"
     }
   ]
 }
