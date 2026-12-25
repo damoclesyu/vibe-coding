@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T05:30:12.541Z",
+  "generatedAt": "2026-12-25T05:14:43.800Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "网络安全警告引发加拿大民众恐慌，银行 ATM 小额现钞一度被取空",
-      "link": "https://www.ithome.com/1/046/796.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:35:26 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，加拿大联邦政府日前发出警告称，网络攻击可能扰乱日常生活；存款保险机构又称，网络诈骗造成的损失不予赔付。\n当地时间 23 日，加拿大央行透露，接连两则消息传出后，现金需求有所上升。\n全球网络攻击日益频繁，加拿大各大银行投入数百万加元加强网络安全，保护客户的存款和个人信息。\n加拿大央行正与各银行密切配合，调配现金。该行发言人说：“金融机构对纸币的需求比往年假期还要旺盛。不过，加拿大央行的现金储备足以满足新增需求，我们也在积极向金融机构供应现金。”\n\n图源：Pexels\n加拿大总理马克 · 卡尼曾提醒民众，网络攻击可能导致金融系统等与日常生活息息相关的网络瘫痪。上周",
+      "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测",
+      "link": "https://www.ithome.com/1/047/326.htm",
+      "pubDate": "Fri, 25 Dec 2026 02:53:36 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。\n目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，业务覆盖杭州、苏州等 7 座城市，持续推动技术验证与运营实践。\n\n根据介绍，曹操出行正加快推进原生 Robotaxi 产品研发，并进一步完善绿色智能通行岛等面向规模化运营的配套设施。据IT之家了解，今年 10 月，曹操出行与吉利汽车等合作伙伴联合打造的中国首款原生开发 Robotaxi 首台",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,50 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "加拿大网络攻击警告引发民众恐慌，银行ATM现钞一度被取空，央行称现金储备充足。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容引述央行及政府信息，但缺乏具体数据与原始出处，细节较简略。"
-    },
-    {
-      "title": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了",
-      "link": "https://www.ithome.com/1/046/656.htm",
-      "pubDate": "Thu, 24 Dec 2026 01:31:07 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，法新社昨日（12 月 23 日）报道，越来越多的管理者开始借助 AI 与团队沟通，从撰写普通邮件到打造 AI 虚拟形象，不一而足，但这种做法正引发员工的不信任与反感。\n报道指出随着生成式 AI 加速渗透职场，企业内部的管理链条正被重塑，上下层之间的矛盾也愈发尖锐。\n在不少科技公司和互联网企业中，以“上传下达”为主要职责的中层管理者，正成为降本增效的首要对象。\n企业希望借助 AI 工具完成信息汇总、进度跟踪和周报整理等工作，从而压缩管理层级，让决策者与一线员工更直接地沟通。\nIT之家援引博文介绍，法国就业机构 APEC 的一项研究显示，法国有 55% 的管理者每",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "法新社报道管理者用AI沟通引发员工不信任，IT之家编译。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "知名科技媒体编译法新社报道，有APEC研究数据支撑，但正文摘要截断、细节有限。"
-    },
-    {
-      "title": "不炫技、先干活！欧洲押注工厂经验，在 AI 机器人赛道硬刚中美",
-      "link": "https://www.ithome.com/1/046/643.htm",
-      "pubDate": "Thu, 24 Dec 2026 01:00:51 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，据路透社当地时间 12 月 23 日报道，在英国机器人初创公司 Humanoid 位于伦敦的训练中心，一台戴着黑色面罩的机器人用爪状机械手拾起金属圆柱体，转身将其放入旁边的托盘中。\n\n当中国机器人凭借武术表演以及超越“飞人”尤塞恩 · 博尔特（Usain Bolt）的短跑速度惊艳观众时，Humanoid 的工业机器人却选择了轮式移动方案。毕竟在工厂车间里，效率和稳定性才是最重要的。\nHumanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯（Sotirios Stasinopoulos）告诉路透社：“大多数客户都告诉我们，他们其实并不需要机器人长腿。”\n与工业",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "欧洲机器人公司押注工厂实用经验，以轮式方案硬刚中美AI机器人赛道。",
+      "aiSummary": "曹操出行获天津首张智能网联汽车路测牌照，将在滨海新区测试L4级Robotaxi。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家转引路透社，有具体公司、人物引述和场景细节，技术描述客观，但正文摘要不完整。"
+      "credibilityReason": "知名科技媒体IT之家报道，信息具体含车队规模与覆盖城市，但缺少官方文件直接引用。"
     },
     {
-      "title": "Counterpoint：明年翻新内存手机出货将超 5000 万部，循环经济成 CES 2027 核心看点",
-      "link": "https://www.ithome.com/1/046/640.htm",
-      "pubDate": "Thu, 24 Dec 2026 00:51:39 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，2026 年对消费电子行业而言充满不确定性，零部件价格持续上涨，AI 算力扩张也给自然资源带来越来越大的压力。这些压力直接传导到消费者购买决策的两个敏感维度：价格与环境影响。\n二手与翻新设备正在成为应对涨价与资源压力的重要路径。CounterPoint Research 预测，尽管 2026 年全新智能手机出货量下滑，翻新智能手机市场仍将实现 13% 的增长。再利用理念也正延伸至新机供应链：采用回收（翻新）内存的手机出货量，预计将从 2026 年的约 2000 万部，增长至 2027 年的 5000 万部以上，其占全球智能手机出货量的份额将从 1.9% 提升至",
+      "title": "黑客用 AI 智能体冒充空军上校注册美国国防部账号，成功入侵 3 家国防供应商",
+      "link": "https://www.ithome.com/1/047/271.htm",
+      "pubDate": "Fri, 25 Dec 2026 01:00:34 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架的自主 AI 智能体曾对 51 个美国政府机构展开攻击或探测，并成功入侵国防供应商的部分系统。\nSOCRadar 旗下威胁研究团队通过调查攻击者遗留在互联网上的五台服务器，还原了五轮攻击行动。这些服务器存有 AI 智能体的操作记录、自定义脚本及窃取的数据。攻击者负责确定目标，具体的漏洞扫描、利用和攻击过程记录则交由智能体自动完成。\n过去两个月，此类攻击活动有所增加，其中大部分使用 ARTEX 框架。SOCRadar 在 11 月 4 日的一次",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -67,186 +33,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "Counterpoint预测2027年翻新内存手机出货超5000万部，循环经济成CES 2027看点。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，引用Counterpoint数据具体，但正文摘要截断，缺少原始报告链接和更多细节。"
-    },
-    {
-      "title": "2028 款纯电宝马 M3 旅行车原型路测图曝光：宽体姿态，预估 838 马力",
-      "link": "https://www.ithome.com/1/046/804.htm",
-      "pubDate": "Thu, 24 Dec 2026 05:24:17 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，汽车媒体 autoevolution 昨日（12 月 23 日）发布博文，分享了一组在宝马慕尼黑工厂附近抓拍的路测图，展示了正在测试的 2028 款纯电动 M3 Touring 旅行车（内部代号 ZA1）原型。\n\n外观方面，根据曝光的路测图来看，该原型车已接近量产，车身明显比 i3 Touring 更宽，前后均采用打孔刹车盘，并搭配高性能轮胎和轻量化轮毂。\n\n前保险杠造型凌厉，发动机舱盖上设有与 M3 轿车版相同的通风口。该设计最早出现在 M Concept Neue Klasse 概念车上，用于冷却前置电机，同时能带来一定下压力。\n车尾部分方正的尾门让车尾更",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "宝马2028款纯电M3旅行车原型路测图曝光，预估838马力",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "IT之家转载autoevolution路测图，有具体细节但马力数据为预估，缺少官方确认"
-    },
-    {
-      "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
-      "link": "https://www.ithome.com/1/046/803.htm",
-      "pubDate": "Thu, 24 Dec 2026 05:16:47 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景，加速推动 AI 机器人的实际商业化应用。\nIT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。\n\n该合资企业初期将以川崎重工的工业及人形机器人技术为基础，聚焦标准半人形机器人，打造智慧工厂与智慧医院；未来则将进一步探索数据中心及半导体产业等其他领域的应用。\n鸿海-川崎合资企业旨在成为全球领先的“AI 机器人解决方案商”。初期以高门槛场景解决方",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "鸿海与川崎重工合资设AI机器人公司，鸿海方持股51%，初期聚焦标准半人形机器人。",
+      "aiSummary": "AI智能体冒充空军上校注册国防部账号，入侵3家国防供应商",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，信息含持股比例、合作方、应用场景等具体细节，来源为鸿海官方公告，逻辑清晰。"
+      "credibilityReason": "引用Cyberscoop及SOCRadar研究，含具体机构数量与框架名称，来源可追溯"
     },
     {
-      "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
-      "link": "https://www.ithome.com/1/046/801.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:54:02 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配备 48GB 内存的 MacBook Pro 上运行的顶尖开放权重 AI 模型，平均需要 11.2 个月才能达到此前最前沿 AI 模型的能力水平。\n\n这意味着，如今具备一定动手能力的用户，无需接入任何 API 服务，就能在笔记本电脑上运行 AI 智能体，完成编程及其他复杂推理任务，达到去年同期只有云端大语言模型才能提供的能力水平。\nEpoch AI 预计，按照目前的发展趋势，到 2027 年年中左右",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
+      "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
+      "link": "https://www.solidot.org/story?sid=86249",
+      "pubDate": "Thu, 24 Dec 2026 23:42:42 +0800",
+      "contentSnippet": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛",
+      "sourceName": "Solidot",
+      "sourceWeight": 75,
       "allSources": [
-        "IT之家"
+        "Solidot"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "Epoch AI报告称笔记本可运行的开放权重AI模型平均落后前沿模型11个月",
+      "aiSummary": "WMO预报超强厄尔尼诺将于2027年1月达峰，全球气温异常偏高。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体转述权威研究机构报告，含具体指标与数据，但缺少原始报告链接"
+      "credibilityReason": "引用WMO权威预报，数据具体，但来源为转载科技媒体，缺少原始链接。"
     },
     {
-      "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
-      "link": "https://www.ithome.com/1/046/799.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:49:39 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，腾讯混元今天（24 日）宣布正式发布并开源 Hy4.1 flash 模型，主打“更快，更强，价格不变”。该模型重点改进日常工作、前端编程、电脑操作等能力，适用于高频生产力任务。\n\n据腾讯介绍，在自愿反馈案例中，Hy4.1 flash 相比 Hy4 flash 提速 25%，同时总 Token 消耗减少 30% 以上。同时，其在 PPT 编辑、Word 文档处理和表格处理等任务上显著提升。\n\nHy4.1 flash 模型还在 WorkBuddy 上推出了自动电脑操作能力，官方称其擅长网页操作、表单填写、文件整理等日常任务。在 OSWorld 2.1 上任务成功率",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "腾讯混元开源Hy4.1 flash模型，提速25%且价格不变，强化办公与电脑操作能力。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含性能数据，但数据来自腾讯自述且正文摘要截断，缺少第三方验证。"
-    },
-    {
-      "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
-      "link": "https://www.ithome.com/1/046/798.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:41:16 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，据英国《金融时报》当地时间 12 月 23 日报道，负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花费的时间，甚至超过了使用这款软件节省的时间。\n\n英国警务人工智能机构 PoliceAI 负责人亚历克斯 · 默里（Alex Murray）表示，鉴于美国警方的试验结果，该机构已否决了部分软件的引入计划，认为这些软件看似节省了成本，实际上却得不偿失。\n默里称，美国某地警方的警员非常喜欢一款试验性工具，该工具能够帮助他们整理调查过程中收集的证人、受害者及嫌疑人陈述。不过，他并未透露具体是哪支警队。",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "美国警方试用AI转录工具发现查错耗时超过节省时间，英国机构据此否决部分软件引入。",
-      "credibilityScore": 78,
-      "credibilityLevel": "medium-high",
-      "credibilityReason": "来源为IT之家转引金融时报，有具体机构与负责人，但未透露具体警队，细节有限。"
-    },
-    {
-      "title": "小米子公司 7.79 亿港元入股中创新航：集团总持股比例升至约 5.71%，联合打造龙甲电池",
-      "link": "https://www.ithome.com/1/046/797.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:36:25 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，中创新航今日在港交所发布公告，同意以每股 10.55 港元的认购价向小米子公司 Green Better Limited 配发及发行 7380 万股新 H 股，可筹集约 7.79 亿港元（IT之家注：现汇率约合 6.67 亿元人民币）。\n85% 的所得款项净额将用于厦门项目的建设，该项目将生产先进电池和电源系统，剩余资金将用于补充营运资金和一般公司用途。\n\n交易完成后，小米对中创新航的合计持股比例将升至约 5.71%，超过港股 5% 的权益披露门槛。\n\n今年 9 月，小米汽车宣布与中创新航、欣旺达动力达成战略合作，三方联合打造小米龙甲电池。“小米龙甲电池”是小",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "小米子公司7.79亿港元入股中创新航，持股升至5.71%，联合打造龙甲电池。",
-      "credibilityScore": 88,
-      "credibilityLevel": "high",
-      "credibilityReason": "来源为IT之家，引用港交所公告，交易金额、股价、持股比例等数据具体，信息可溯源。"
-    },
-    {
-      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
-      "link": "https://www.ithome.com/1/046/795.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:14:28 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。\n\n这款机器人采用类似女警的造型，胸前配有显示屏和摄像头，可协助民众查询信息、了解流程以及办理行政手续，目前已在越南宁平省公安系统投入使用。据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出。\n12 月 23 日，宁平省公安厅相关领导在接受当地媒体《tiền Phong》采访时表示，将智能机器人投入集中受理与出具结果的窗口部门运行，初步取得了积极成效。\n\n通过自然语言交流能力、直接识别和互动，机器人能够提供有关行政程",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "越南宁平省公安厅启用女警造型AI机器人，协助民众办理行政手续。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为IT之家，引用越南媒体采访，信息具体但缺少技术细节和官方原始出处。"
-    },
-    {
-      "title": "高仿 Win11 桌面环境 Atmos 登场：体积缩小 85%、内存占用暴降 65%",
-      "link": "https://www.ithome.com/1/046/794.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:11:14 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，科技媒体 NeoWin 昨日（12 月 23 日）发布博文，介绍名为 Atmos 的仿 Windows 桌面环境，相比较 Windows 11 系统，安装包减少约 85%、闲置状态下内存占用减少约 65%、遥测数据减少 100%。\n\nAtmos 是桌面环境（Desktop Environment），不是独立的操作系统，和 GNOME、KDE Plasma 属于同一类。其底层依赖 Arch Linux，用户必须先装好 Arch（选最小化配置），再运行安装脚本。\n\n\n\n\nAtmos 自带基于 Hyprland 0.57.2 分支开发的 Wayland 合成器，配有",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "IT之家报道Atmos仿Win11桌面环境，称体积缩85%、内存降65%。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为IT之家转引NeoWin，技术细节较具体，但数据缺少原始出处和测试条件。"
-    },
-    {
-      "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
-      "link": "https://www.ithome.com/1/046/788.htm",
-      "pubDate": "Thu, 24 Dec 2026 04:06:35 GMT",
-      "contentSnippet": "IT之家 12 月 24 日消息，当地时间 23 日，据《The Register》报道，在纽约 QCon AI 大会上，领英、Honeycomb.io 和 DoorDash 的技术人员分享了各自如何管好生产环境中的智能体。\n领英：分层设计命令行接口，只读不改\n在领英，工作负载一旦出现异常，AI 智能体就能帮基础设施工程师先做一轮排查。不过，领英仍有一条明确的界限，禁止公司托管的 Slack 机器人修改生产环境中的 Kubernetes 状态。\n领英计算基础设施团队首席软件工程师罗纳克 · 纳塔尼表示：“智能体非常擅长审计 Kubernetes，比大家想象的还要厉害。”\n不过，通用模型并不熟悉",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "领英、DoorDash等分享生产环境AI智能体管控经验，强调只读与严格评测。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "IT之家援引The Register及QCon AI大会一手分享，来源明确，技术细节具体，但正文摘要截断。"
-    },
-    {
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "link": "https://www.qbitai.com/2026/12/519077.html",
-      "pubDate": "Thu, 24 Dec 2026 04:05:53 +0000",
-      "contentSnippet": "通用AI的工业化改造",
-      "sourceName": "量子位",
-      "sourceWeight": 80,
-      "allSources": [
-        "量子位"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "量子位报道AI智能体接手用例编写，助工程师回归实车测试",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，主题具体，但正文摘要极简，缺少技术细节与数据支撑"
-    },
-    {
-      "title": "印尼改写2027年金属市场：铝增产近140万吨，镍配额压到2.5亿湿吨",
-      "link": "https://www.tmtpost.com/8251546.html",
-      "pubDate": "Thu, 24 Dec 2026 12:02:00 +0800",
-      "contentSnippet": "印尼原生镍产量增速若降至3%，全球供需或接近平衡。",
+      "title": "美团、红杉6.5折卖股，普渡科技估值却涨了20亿",
+      "link": "https://www.tmtpost.com/8252296.html",
+      "pubDate": "Fri, 25 Dec 2026 13:03:00 +0800",
+      "contentSnippet": "百亿机器人独角兽，老股打了6.5折。",
       "sourceName": "钛媒体",
       "sourceWeight": 82,
       "allSources": [
@@ -254,10 +67,197 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "印尼2027年铝增产近140万吨，镍配额压至2.5亿湿吨，或影响全球金属供需。",
-      "credibilityScore": 75,
+      "aiSummary": "美团红杉6.5折转让普渡科技老股，公司估值反涨20亿",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "钛媒体为知名科技媒体，但正文仅一句摘要，缺少交易细节与原始出处"
+    },
+    {
+      "title": "拉面说“疑似倒闭”",
+      "link": "https://www.tmtpost.com/8252179.html",
+      "pubDate": "Fri, 25 Dec 2026 13:02:59 +0800",
+      "contentSnippet": "拉面说清空线上店铺：高价、短保与低周转层层传导，拉面说销售失速与经营风险集中暴露始末。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "拉面说清空线上店铺，高价短保低周转致销售失速，经营风险暴露。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "钛媒体为知名科技媒体，内容有经营逻辑分析，但标题用“疑似”且缺少官方回应与具体数据支撑。"
+    },
+    {
+      "title": "核电十年大扩张，两大千亿巨头为何一增一降？",
+      "link": "https://www.tmtpost.com/8252514.html",
+      "pubDate": "Fri, 25 Dec 2026 13:02:57 +0800",
+      "contentSnippet": "两大核电巨头的分野。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体分析核电扩张下两大千亿巨头业绩一增一降的分野",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，但正文摘要极简，缺少具体数据与原始出处，信息详实度不足"
+    },
+    {
+      "title": "中国消费，正在重估合肥",
+      "link": "https://www.tmtpost.com/8252298.html",
+      "pubDate": "Fri, 25 Dec 2026 13:02:55 +0800",
+      "contentSnippet": "一座长期重科教、重产业的城市，在十多年间积累的新人口、新城市空间、新消费需求正在释放。与此同时，品牌和零售商也在寻找新增量。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体分析合肥消费市场重估，聚焦人口与产业积累释放新需求",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体钛媒体，选题具体但摘要缺少数据支撑和原始出处，属行业观察类报道"
+    },
+    {
+      "title": "先马幻境界 3 机箱上架：斜切玻璃灯带设计、兼容 360 mm 水冷，首发价 259 元",
+      "link": "https://www.ithome.com/1/047/414.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:58:25 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，先马现已在京东上架幻境界 3 机箱，该产品采用斜切玻璃灯带设计，首发价为 259 元。\n京东先马幻境界 3 机箱 259 元直达链接\n\n\n该机箱整体尺寸为 447mmx238mmx490mm，采用无立柱直角超宽全景侧透方案，前板与左侧板均配备钢化玻璃，底座部分融入机甲切割线条与银灰撞色斜切饰条，搭配格栅纹理与 ARGB 灯条设计，使电源仓前端形成斜切面造型。\n\n该机箱支持 ATX、M-ATX 以及 ITX 规格主板，提供 7 个 PCI 扩展卡槽，并支持显卡竖装。机箱 CPU 散热器限高为 180mm，显卡限长为 415mm，ATX 电源限长为 160mm。机",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "先马幻境界3机箱上架京东，斜切玻璃灯带设计，首发价259元。",
+      "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "钛媒体为知名科技媒体，内容含具体数据，但缺少原始出处和详细论证。"
+      "credibilityReason": "IT之家为知名科技媒体，产品参数具体详实，有京东上架链接，信息可验证。"
+    },
+    {
+      "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
+      "link": "https://www.ithome.com/1/047/403.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:43:52 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。\n\nR1 于 2024 年发布时并未达到市场预期。The Verge 当时在评测中仅给出 3/10 分，称其性能不足、产品成熟度不够。如今，随着 AI 智能体技术逐渐成熟，Rabbit 重新思考了 R1 的产品定位与使用方式，希望借助 OS3 实现此前未能兑现的产品构想。\nRabbit 创始人兼 CEO Jesse Lyu 目前不再将 R1 视为一款独立运行的 AI 设备，而是将其定位为 Rabbit 旗下 OS3 硬件生态中的一环。\n今",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "Rabbit为R1推送OS3系统，将其重新定位为AI智能体集群的专用遥控器。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium-high",
+      "credibilityReason": "来源为知名科技媒体IT之家，引用The Verge评测及CEO表态，信息具体但正文摘要截断，缺少OS3技术细节与数据支撑。"
+    },
+    {
+      "title": "雷神预览 CES 2027 两大类产品阵容，暗示桌面 NAS",
+      "link": "https://www.ithome.com/1/047/402.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:43:40 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 今日预览了其 CES 2027 消费电子展产品阵容。\n\n可以看到，在游戏电竞方面，雷神将带来游戏笔记本电脑、游戏台式整机、显示器、手柄控制器、耳机、鼠标、键盘等类别的产品。\n而在人工智能板块，雷神的产品阵容则包括桌面多卡工作站、移动工作站、（四盘位）桌面 NAS、迷你工作站、迷你主机等新品。值得注意的是，这预计将是雷神桌面 NAS 产品的首次公开亮相。\n\n相关阅读：\n\n《雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相》",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "雷神预览CES 2027产品阵容，涵盖电竞与AI硬件，暗示将首次公开桌面NAS。",
+      "credibilityScore": 75,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，内容具体但缺少产品细节和数据支撑，属预告性质报道。"
+    },
+    {
+      "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
+      "link": "https://www.tmtpost.com/8249428.html",
+      "pubDate": "Fri, 25 Dec 2026 12:12:15 +0800",
+      "contentSnippet": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。",
+      "sourceName": "钛媒体",
+      "sourceWeight": 82,
+      "allSources": [
+        "钛媒体"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "钛媒体举办2027节点增长大会，20余位嘉宾探讨AI重构增长路径",
+      "credibilityScore": 62,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，但内容为活动预告式摘要，缺乏具体技术细节和数据支撑"
+    },
+    {
+      "title": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持",
+      "link": "https://www.ithome.com/1/047/392.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:04:29 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。\n\n这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。除此之外，这款手机的其他信息暂时不得而知。\n\nvivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。\n博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息，一款万级大",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "vivo预告耐用科技旗舰Pro Max新机外观，号称5大耐用科技加持。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，但内容多为官方预告和博主爆料，缺少具体技术细节与原始出处。"
+    },
+    {
+      "title": "苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头",
+      "link": "https://www.ithome.com/1/047/391.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:04:09 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，苹果公司昨日（12 月 24 日）发布圣诞 Apple Watch 宣传视频，核心文案为“放弃是安逸的，但别向它低头”。\nIT之家附上相关视频如下：\n\n该宣传视频用轻松幽默的方式表现“坚持”的意义。画面中出现枕头从空中掉落的场景，这些柔软舒适的枕头象征着让人想要停下、躺平的诱惑。即便如此，主角依然没有被打断，继续奔跑。\n这条广告延续了苹果近年来 Apple Watch 营销思路，不强调参数与功能，主要围绕健康生活方式讲故事，把“合上圆环”与日常自律联系起来。\n活动圆环是 Apple Watch 最具辨识度的功能之一，通过运动、站立和活动三个维度，激励用户每天完",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "苹果发布圣诞Apple Watch宣传视频，以幽默方式强调坚持运动。",
+      "credibilityScore": 78,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体IT之家，内容具体但属营销报道，缺少技术细节与原始出处引用。"
+    },
+    {
+      "title": "京东 2026 年终奖发放计划公布，最高可得 12 倍月薪",
+      "link": "https://www.ithome.com/1/047/390.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:00:19 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，京东今日已在内部发放年终奖公告，O 序列同事 2 月 3 日（腊月二十七）到账年终奖，P 序列同事 2 月 25 日到账。IT之家附公告全文：\n\n2026 年，全体京东人拼搏进取，持续创新，夯实业务基础，强化战略竞争力。这一年，大家辛苦了！岁末年初，公司 2026 年年终奖发放计划安排如下：\n2027 年春节假期较往年提前，年终奖也将相应提前发放：O 序列同事 2 月 3 日（腊月二十七）到账，P 序列同事 2 月 25 日到账。\n2026 年薪酬结构继续升级，今年升级为 20 薪的部门内，绩效 A+ 同事将获得 12 倍月薪年终奖；绩效 A 同事将获得 10",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "京东公布2026年终奖计划，O/P序列分批发，最高12倍月薪。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家为知名科技媒体，附公告全文，信息具体，但属企业人事新闻非技术报道。"
+    },
+    {
+      "title": "集成尾灯：机械革命预热 CES 2027 游戏本新品",
+      "link": "https://www.ithome.com/1/047/389.htm",
+      "pubDate": "Fri, 25 Dec 2026 04:00:01 GMT",
+      "contentSnippet": "IT之家 12 月 25 日消息，机械革命 (Mechrevo) 近日发布 CES 2027 新品预热，表示“光影交汇，轮廓重构；明暗之间，勾勒下一代性能美学”。\n可以看到，配图中的笔记本电脑配备尾端 RGB 灯带。而从整体厚度来看，该笔电应该属于游戏本范畴。考虑产品定位等因素，展示的机型很可能属于旗舰等级的“耀世 / 苍龙”序列。\n\n尽管 2027 年初并无移动端独立显卡新品，但英特尔第 4 代酷睿 Ultra 处理器 \"Nova Lake\"、AMD 的锐龙 AI 500 处理器 \"Medusa Point\" 都将发布，游戏本制造商也将对机型模具进行更新，而新增灯效也是拉升产品定位的一种手段",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "机械革命预热CES 2027游戏本，配图显示尾端RGB灯带，或属旗舰序列。",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，内容具体但多为推测，缺少官方确认和原始出处。"
     }
   ]
 }
