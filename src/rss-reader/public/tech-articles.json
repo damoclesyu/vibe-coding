@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T05:14:43.800Z",
+  "generatedAt": "2026-12-26T05:12:41.996Z",
   "totalSources": 8,
   "totalArticles": 15,
   "category": "科技新闻",
   "articles": [
     {
-      "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测",
-      "link": "https://www.ithome.com/1/047/326.htm",
-      "pubDate": "Fri, 25 Dec 2026 02:53:36 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。\n目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，业务覆盖杭州、苏州等 7 座城市，持续推动技术验证与运营实践。\n\n根据介绍，曹操出行正加快推进原生 Robotaxi 产品研发，并进一步完善绿色智能通行岛等面向规模化运营的配套设施。据IT之家了解，今年 10 月，曹操出行与吉利汽车等合作伙伴联合打造的中国首款原生开发 Robotaxi 首台",
+      "title": "工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治",
+      "link": "https://www.ithome.com/1/047/818.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:15:03 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，据工信微报，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开。会议强调，2027 年，要持续推进信息通信业高质量发展。加快建设新一代通信网，积极推进 6G 创新发展，建设超大规模智算集群。制定“人工智能 + 平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”，开展电信资费方案清理规范专项，深化骚扰电话整治。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。\nIT之家从会议内容获悉，工信部还提出，全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“人工智能 + 三品”专项行动，推动人工智能终端消费应用",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -16,16 +16,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "曹操出行获天津首张智能网联汽车路测牌照，将在滨海新区测试L4级Robotaxi。",
-      "credibilityScore": 82,
+      "aiSummary": "工信部部署2027年信息通信业工作，推进6G创新、整治电信资费与骚扰电话。",
+      "credibilityScore": 92,
       "credibilityLevel": "high",
-      "credibilityReason": "知名科技媒体IT之家报道，信息具体含车队规模与覆盖城市，但缺少官方文件直接引用。"
+      "credibilityReason": "来源为权威官方会议通报，IT之家转载，信息具体且时效性强，无夸大表述。"
     },
     {
-      "title": "黑客用 AI 智能体冒充空军上校注册美国国防部账号，成功入侵 3 家国防供应商",
-      "link": "https://www.ithome.com/1/047/271.htm",
-      "pubDate": "Fri, 25 Dec 2026 01:00:34 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架的自主 AI 智能体曾对 51 个美国政府机构展开攻击或探测，并成功入侵国防供应商的部分系统。\nSOCRadar 旗下威胁研究团队通过调查攻击者遗留在互联网上的五台服务器，还原了五轮攻击行动。这些服务器存有 AI 智能体的操作记录、自定义脚本及窃取的数据。攻击者负责确定目标，具体的漏洞扫描、利用和攻击过程记录则交由智能体自动完成。\n过去两个月，此类攻击活动有所增加，其中大部分使用 ARTEX 框架。SOCRadar 在 11 月 4 日的一次",
+      "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+      "link": "https://www.ithome.com/1/047/790.htm",
+      "pubDate": "Sat, 26 Dec 2026 01:14:31 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。\n报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。\n在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资源优势，电机、传感器、电池、电子元器件和减速器相关的企业众多。\n用途上，研究教育、演出展示和公营数据采集设施的占比，从",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -33,101 +33,50 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "AI智能体冒充空军上校注册国防部账号，入侵3家国防供应商",
+      "aiSummary": "日本智库报告称中国人形机器人产业链配套齐全，全球出货占比超95%。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "引用Cyberscoop及SOCRadar研究，含具体机构数量与框架名称，来源可追溯"
+      "credibilityReason": "来源为IT之家，引用日本智库报告及IDC数据，信息具体，但正文摘要不完整。"
     },
     {
-      "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
-      "link": "https://www.solidot.org/story?sid=86249",
-      "pubDate": "Thu, 24 Dec 2026 23:42:42 +0800",
-      "contentSnippet": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛",
-      "sourceName": "Solidot",
-      "sourceWeight": 75,
-      "allSources": [
-        "Solidot"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "WMO预报超强厄尔尼诺将于2027年1月达峰，全球气温异常偏高。",
-      "credibilityScore": 82,
-      "credibilityLevel": "high",
-      "credibilityReason": "引用WMO权威预报，数据具体，但来源为转载科技媒体，缺少原始链接。"
-    },
-    {
-      "title": "美团、红杉6.5折卖股，普渡科技估值却涨了20亿",
-      "link": "https://www.tmtpost.com/8252296.html",
-      "pubDate": "Fri, 25 Dec 2026 13:03:00 +0800",
-      "contentSnippet": "百亿机器人独角兽，老股打了6.5折。",
-      "sourceName": "钛媒体",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Sat, 26 Dec 2026 01:00:00 +0000",
+      "contentSnippet": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统\r\n· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进\r\n· 浙江完成首例植入式脑机接口临床应用\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
       "sourceWeight": 82,
       "allSources": [
-        "钛媒体"
+        "爱范儿"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "美团红杉6.5折转让普渡科技老股，公司估值反涨20亿",
+      "aiSummary": "京东年终奖采销平均26薪，苹果专利探索电致变色可变光圈，Plaud否认退出中国",
       "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "钛媒体为知名科技媒体，但正文仅一句摘要，缺少交易细节与原始出处"
+      "credibilityReason": "爱范儿为知名科技媒体，早报汇总多条具体信息，但正文仅摘要式罗列，缺少细节与原始出处"
     },
     {
-      "title": "拉面说“疑似倒闭”",
-      "link": "https://www.tmtpost.com/8252179.html",
-      "pubDate": "Fri, 25 Dec 2026 13:02:59 +0800",
-      "contentSnippet": "拉面说清空线上店铺：高价、短保与低周转层层传导，拉面说销售失速与经营风险集中暴露始末。",
-      "sourceName": "钛媒体",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "link": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Fri, 25 Dec 2026 06:03:30 +0000",
+      "contentSnippet": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
       "sourceWeight": 82,
       "allSources": [
-        "钛媒体"
+        "爱范儿"
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "拉面说清空线上店铺，高价短保低周转致销售失速，经营风险暴露。",
+      "aiSummary": "爱范儿分析中国智能硬件出海新挑战：需同时说服消费者与AI",
       "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "钛媒体为知名科技媒体，内容有经营逻辑分析，但标题用“疑似”且缺少官方回应与具体数据支撑。"
+      "credibilityReason": "知名科技媒体，观点具体但正文摘要过短，缺少数据支撑和原始出处"
     },
     {
-      "title": "核电十年大扩张，两大千亿巨头为何一增一降？",
-      "link": "https://www.tmtpost.com/8252514.html",
-      "pubDate": "Fri, 25 Dec 2026 13:02:57 +0800",
-      "contentSnippet": "两大核电巨头的分野。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析核电扩张下两大千亿巨头业绩一增一降的分野",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但正文摘要极简，缺少具体数据与原始出处，信息详实度不足"
-    },
-    {
-      "title": "中国消费，正在重估合肥",
-      "link": "https://www.tmtpost.com/8252298.html",
-      "pubDate": "Fri, 25 Dec 2026 13:02:55 +0800",
-      "contentSnippet": "一座长期重科教、重产业的城市，在十多年间积累的新人口、新城市空间、新消费需求正在释放。与此同时，品牌和零售商也在寻找新增量。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体分析合肥消费市场重估，聚焦人口与产业积累释放新需求",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体钛媒体，选题具体但摘要缺少数据支撑和原始出处，属行业观察类报道"
-    },
-    {
-      "title": "先马幻境界 3 机箱上架：斜切玻璃灯带设计、兼容 360 mm 水冷，首发价 259 元",
-      "link": "https://www.ithome.com/1/047/414.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:58:25 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，先马现已在京东上架幻境界 3 机箱，该产品采用斜切玻璃灯带设计，首发价为 259 元。\n京东先马幻境界 3 机箱 259 元直达链接\n\n\n该机箱整体尺寸为 447mmx238mmx490mm，采用无立柱直角超宽全景侧透方案，前板与左侧板均配备钢化玻璃，底座部分融入机甲切割线条与银灰撞色斜切饰条，搭配格栅纹理与 ARGB 灯条设计，使电源仓前端形成斜切面造型。\n\n该机箱支持 ATX、M-ATX 以及 ITX 规格主板，提供 7 个 PCI 扩展卡槽，并支持显卡竖装。机箱 CPU 散热器限高为 180mm，显卡限长为 415mm，ATX 电源限长为 160mm。机",
+      "title": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地",
+      "link": "https://www.ithome.com/1/047/853.htm",
+      "pubDate": "Sat, 26 Dec 2026 04:31:13 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，据中国广核集团公众号，12 月 25 日，国内首个民营资本参股核电项目 —— 中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易迈出了关键一步。\n中广核浙江三澳核电是全国首个引入民营资本的核电项目，也是目前民营资本占比最高的核电项目。本次交易是中广核浙江三澳核电首笔电力批发交易，采用双边协商方式与浙能能服公司达成，交易电量约占三澳核电 1 号机组年度发电量的 10%。\n\nIT之家从官方说明获悉，本次交易电力将通过浙能能服公司向吉利部分汽车用电企业供给，待零碳电力证书核发后划转至用电企业，在满足企",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -135,16 +84,33 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "先马幻境界3机箱上架京东，斜切玻璃灯带设计，首发价259元。",
+      "aiSummary": "中广核浙江三澳核电完成首笔电力批发交易，实现国内核电零碳电力交易首单。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，产品参数具体详实，有京东上架链接，信息可验证。"
+      "credibilityReason": "来源为IT之家，引用中广核官方公众号，信息具体含交易电量占比等细节，但缺少原始文件链接。"
     },
     {
-      "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
-      "link": "https://www.ithome.com/1/047/403.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:43:52 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。\n\nR1 于 2024 年发布时并未达到市场预期。The Verge 当时在评测中仅给出 3/10 分，称其性能不足、产品成熟度不够。如今，随着 AI 智能体技术逐渐成熟，Rabbit 重新思考了 R1 的产品定位与使用方式，希望借助 OS3 实现此前未能兑现的产品构想。\nRabbit 创始人兼 CEO Jesse Lyu 目前不再将 R1 视为一款独立运行的 AI 设备，而是将其定位为 Rabbit 旗下 OS3 硬件生态中的一环。\n今",
+      "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+      "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Sat, 26 Dec 2026 04:14:09 +0000",
+      "contentSnippet": "复古，也可以很潮\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "sourceName": "爱范儿",
+      "sourceWeight": 82,
+      "allSources": [
+        "爱范儿"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "爱范儿介绍一款复古壁挂音响，但正文仅含关注引导，缺乏实质信息。",
+      "credibilityScore": 45,
+      "credibilityLevel": "low",
+      "credibilityReason": "来源为知名科技媒体，但正文无技术细节、数据或原始出处，信息严重不足。"
+    },
+    {
+      "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+      "link": "https://www.ithome.com/1/047/824.htm",
+      "pubDate": "Sat, 26 Dec 2026 04:05:51 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。\n当地时间 12 月 23 日晚间，马姆达尼宣布了这项新举措。“我们要严厉打击租房骗局。纽约人有权知道，自己看到的究竟是真实的公寓，还是 AI 生成的垃圾内容。”\n\n经历过纽约租房重重考验、最终成功租到房子的人对此热烈欢迎，纷纷留言：“早就该这样了。”“纽约市长让纽约再次伟大。”\n也有人对这项举措既反感又不信任，留言讽刺道：“真够讽刺的，你自己发的帖子大多都是 AI 生成的垃圾内容。”不过，这一说法并无可核实的证据支持。\n另一些人",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -152,16 +118,102 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "Rabbit为R1推送OS3系统，将其重新定位为AI智能体集群的专用遥控器。",
+      "aiSummary": "纽约市长宣布禁止租房广告使用AI生成内容，打击租房骗局",
+      "credibilityScore": 72,
+      "credibilityLevel": "medium",
+      "credibilityReason": "来源为知名科技媒体，内容具体但缺少官方文件或原始出处，部分引述无法核实"
+    },
+    {
+      "title": "99 元，给新的一年留一点惊喜",
+      "link": "https://sspai.com/post/121563",
+      "pubDate": "Sat, 26 Dec 2026 12:01:08 +0800",
+      "contentSnippet": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
+      "sourceName": "少数派",
+      "sourceWeight": 78,
+      "allSources": [
+        "少数派"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "少数派推出99元新年数码盲盒，含四件随机小物，属促销推广内容。",
+      "credibilityScore": 45,
+      "credibilityLevel": "low",
+      "credibilityReason": "来源为知名社区但属商业推广，无技术细节与原始出处，信息简略。"
+    },
+    {
+      "title": "富士 instax SQUARE 2 BTS 防弹少年团限定版拍立得相机国行公布，明年 3 月 24 日发售",
+      "link": "https://www.ithome.com/1/047/823.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:52:04 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，富士宣布旗下 instax SQUARE 2 BTS 防弹少年团限定版拍立得相机国行将于明年（2027 年）3 月 24 日发售。\n\n据官方介绍，该机以“北斗七星”为灵感，寓意七位成员与粉丝之间的连结与陪伴。SQUARE BTS 限定版相纸也同步推出，让每一次出片都更具意义。\ninstax SQUARE 2 属于方形构图模拟相机，拥有自拍 / 微距、标准、远景 3 种对焦模式，可通过拨杆快速切换冷 / 暖 2 种色调，支持自动曝光技术，以 4 节 5 号碱性电池供电。\n\n官方尚未公布该机国行具体定价信息，参考美版，该机定价为 159.95 美元（IT之家注：现",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "富士instax SQUARE 2 BTS限定版拍立得国行2027年3月24日发售",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "知名科技媒体IT之家报道，产品参数具体，引用官方信息及美版定价，但国行价格未公布"
+    },
+    {
+      "title": "Epic 喜加一：第一人称心理恐怖游戏《The Seven Enchantments》免费领",
+      "link": "https://www.ithome.com/1/047/822.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:45:10 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，Epic 游戏商城现已开启第一人称心理恐怖游戏《The Seven Enchantments》限时免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 30 日凌晨 4:02 前免费领取，IT之家附游戏商品页（https://store.epicgames.com/p/the-seven-enchantments-374db8）。\n\n本作的故事发生在东欧一座名为 Pradonin 的偏僻村庄。玩家将扮演 Józef，一名靠假冒驱魔骗取报酬的神父。他受人委托前往村庄调查异常事件，却意外发现当地确实存在超自然力量。\n村庄中有 7 名受到诅咒的居民，分",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家",
+        "InfoQ中文"
+      ],
+      "coverageCount": 2,
+      "coverageBoost": 5,
+      "aiSummary": "Epic商城限时免费领取心理恐怖游戏《The Seven Enchantments》，截止12月30日。",
+      "credibilityScore": 83,
+      "credibilityLevel": "high",
+      "credibilityReason": "来源为IT之家等知名科技媒体，信息具体含领取时限与商品链接，但属促销资讯非技术报道，正文摘要截断。（多源覆盖 +5）"
+    },
+    {
+      "title": "7 款 Linux 文件系统比武：XFS 领跑，Rust 重写的 Bcachefs 1.40 垫底",
+      "link": "https://www.ithome.com/1/047/820.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:31:45 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，科技媒体 Phoronix 今天（12 月 26 日）发布博文，横评对比 7 款 Linux 文件系统。结果显示，在默认配置下，XFS 的综合性能最强，而用 Rust 重写的 Bcachefs 1.40 排名最后。\n测试平台是搭载 AMD 锐龙 AI Max+ 395 的 Framework Desktop，配一块西部数据 WD_BLACK SN7100 2TB NVMe 固态硬盘。所有文件系统均为全新格式化，并采用各自的默认挂载选项。\n本轮测试共涉及七个对象：Bcachefs 1.39.7、Bcachefs 1.40.1、OpenZFS 2.4.5，以及内核",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "Phoronix横评7款Linux文件系统，XFS默认配置综合性能最强，Rust重写的Bcachefs 1.40垫底。",
+      "credibilityScore": 82,
+      "credibilityLevel": "high",
+      "credibilityReason": "IT之家转述Phoronix实测，测试平台与版本信息具体，但正文截断、缺少原始数据链接。"
+    },
+    {
+      "title": "享界 S9、S9T 首批入选北京智能网联汽车保险试点",
+      "link": "https://www.ithome.com/1/047/819.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:31:03 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，今天（26 日）上午，享界汽车宣布，享界 S9、S9T 首批入选北京智能网联汽车保险试点。\n\n根据介绍，智能网联汽车保险具备的优势如下：\n\n覆盖场景更多元：将高速领航、城市领航、自动泊车等辅助驾驶场景纳入保障范围，并将车上人员责任保险调整为使用人员责任保险，保障对象拓展至车外操控车辆的人员。\n\n软硬件保障更全面：进一步覆盖激光雷达、订阅智驾软件，并新增付费升级软硬件损失附加险。\n\n约定场景出险不计入理赔次数：符合约定条件的辅助驾驶出险不纳入 NCD 核算基数，使用辅助驾驶功能更安心。\n\n特定场景保额提升：针对智能驾驶“低频高损”的风险特点，新增驾驶自动化功能激",
+      "sourceName": "IT之家",
+      "sourceWeight": 85,
+      "allSources": [
+        "IT之家"
+      ],
+      "coverageCount": 1,
+      "coverageBoost": 0,
+      "aiSummary": "享界S9、S9T首批入选北京智能网联汽车保险试点，覆盖智驾场景保障。",
       "credibilityScore": 78,
       "credibilityLevel": "medium-high",
-      "credibilityReason": "来源为知名科技媒体IT之家，引用The Verge评测及CEO表态，信息具体但正文摘要截断，缺少OS3技术细节与数据支撑。"
+      "credibilityReason": "来源为知名科技媒体IT之家，信息具体含保险条款细节，但缺少官方文件引用及试点政策原始出处。"
     },
     {
-      "title": "雷神预览 CES 2027 两大类产品阵容，暗示桌面 NAS",
-      "link": "https://www.ithome.com/1/047/402.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:43:40 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 今日预览了其 CES 2027 消费电子展产品阵容。\n\n可以看到，在游戏电竞方面，雷神将带来游戏笔记本电脑、游戏台式整机、显示器、手柄控制器、耳机、鼠标、键盘等类别的产品。\n而在人工智能板块，雷神的产品阵容则包括桌面多卡工作站、移动工作站、（四盘位）桌面 NAS、迷你工作站、迷你主机等新品。值得注意的是，这预计将是雷神桌面 NAS 产品的首次公开亮相。\n\n相关阅读：\n\n《雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相》",
+      "title": "Ruby 4.1 语言圣诞发布：减少 16% 内存占用、Ractor 并行性能提升 8.6 倍",
+      "link": "https://www.ithome.com/1/047/817.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:14:14 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，编程语言 Ruby 昨日（12 月 25 日）发布圣诞更新，最新 4.1 版本优化运行速度、内存占用、并行能力、安全加密和 Windows 支持等方面。\n\nRuby 是一门面向对象、动态类型的通用编程语言，在 2004 年 Rails 框架诞生后，Ruby 受到不少开发者热捧，在 2006 年被 TIOBE 评为年度编程语言。\nZJIT 可用于生产环境\nZJIT 是 Ruby 4.0 引入的新一代即时编译器，定位为 YJIT 的后继者。官方表示，它在 4.1 中已可用于生产环境，并建议 YJIT 用户试用，再按自己应用的实际表现选择更快的一个。\n截至 12 月",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -169,67 +221,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "雷神预览CES 2027产品阵容，涵盖电竞与AI硬件，暗示将首次公开桌面NAS。",
-      "credibilityScore": 75,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容具体但缺少产品细节和数据支撑，属预告性质报道。"
-    },
-    {
-      "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
-      "link": "https://www.tmtpost.com/8249428.html",
-      "pubDate": "Fri, 25 Dec 2026 12:12:15 +0800",
-      "contentSnippet": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。",
-      "sourceName": "钛媒体",
-      "sourceWeight": 82,
-      "allSources": [
-        "钛媒体"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "钛媒体举办2027节点增长大会，20余位嘉宾探讨AI重构增长路径",
-      "credibilityScore": 62,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，但内容为活动预告式摘要，缺乏具体技术细节和数据支撑"
-    },
-    {
-      "title": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持",
-      "link": "https://www.ithome.com/1/047/392.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:04:29 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。\n\n这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。除此之外，这款手机的其他信息暂时不得而知。\n\nvivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。\n博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息，一款万级大",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "vivo预告耐用科技旗舰Pro Max新机外观，号称5大耐用科技加持。",
-      "credibilityScore": 72,
-      "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，但内容多为官方预告和博主爆料，缺少具体技术细节与原始出处。"
-    },
-    {
-      "title": "苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头",
-      "link": "https://www.ithome.com/1/047/391.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:04:09 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，苹果公司昨日（12 月 24 日）发布圣诞 Apple Watch 宣传视频，核心文案为“放弃是安逸的，但别向它低头”。\nIT之家附上相关视频如下：\n\n该宣传视频用轻松幽默的方式表现“坚持”的意义。画面中出现枕头从空中掉落的场景，这些柔软舒适的枕头象征着让人想要停下、躺平的诱惑。即便如此，主角依然没有被打断，继续奔跑。\n这条广告延续了苹果近年来 Apple Watch 营销思路，不强调参数与功能，主要围绕健康生活方式讲故事，把“合上圆环”与日常自律联系起来。\n活动圆环是 Apple Watch 最具辨识度的功能之一，通过运动、站立和活动三个维度，激励用户每天完",
-      "sourceName": "IT之家",
-      "sourceWeight": 85,
-      "allSources": [
-        "IT之家"
-      ],
-      "coverageCount": 1,
-      "coverageBoost": 0,
-      "aiSummary": "苹果发布圣诞Apple Watch宣传视频，以幽默方式强调坚持运动。",
+      "aiSummary": "Ruby 4.1圣诞发布，内存降16%，Ractor并行性能提升8.6倍",
       "credibilityScore": 78,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体IT之家，内容具体但属营销报道，缺少技术细节与原始出处引用。"
+      "credibilityReason": "知名科技媒体，有具体数据，但未提供原始出处链接，且未来日期存疑"
     },
     {
-      "title": "京东 2026 年终奖发放计划公布，最高可得 12 倍月薪",
-      "link": "https://www.ithome.com/1/047/390.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:00:19 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，京东今日已在内部发放年终奖公告，O 序列同事 2 月 3 日（腊月二十七）到账年终奖，P 序列同事 2 月 25 日到账。IT之家附公告全文：\n\n2026 年，全体京东人拼搏进取，持续创新，夯实业务基础，强化战略竞争力。这一年，大家辛苦了！岁末年初，公司 2026 年年终奖发放计划安排如下：\n2027 年春节假期较往年提前，年终奖也将相应提前发放：O 序列同事 2 月 3 日（腊月二十七）到账，P 序列同事 2 月 25 日到账。\n2026 年薪酬结构继续升级，今年升级为 20 薪的部门内，绩效 A+ 同事将获得 12 倍月薪年终奖；绩效 A 同事将获得 10",
+      "title": "宝马“砍刀部”发力：纯电 i4、燃油 4 系四门轿跑车将陆续停产",
+      "link": "https://www.ithome.com/1/047/816.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:08:51 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，当地时间 23 日，据外媒 Autoevolution 报道，宝马纯电掀背车 i4 现已正式停产。自 2021 年问世以来，i4 为宝马立下了不少功劳。本月早些时候，最后一辆 i4 在宝马慕尼黑工厂下线，燃油版 4 系四门轿跑车也将在 2027 年 2 月停产。\n\n4 系双门轿跑车和敞篷轿跑车则得以保留，并有望生产至 2029 年 6 月。\n宝马发言人证实了 i4 停产的消息。据悉，拥有更优雅四门造型的 i3 将接替 i4 的位置，偏爱五门车型的消费者则可以选择 i3 旅行版。内部代号为 NA0 的 i3 还将衍生出真正的 M 高性能车型，四台电机综合功率达",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -237,16 +238,16 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "京东公布2026年终奖计划，O/P序列分批发，最高12倍月薪。",
+      "aiSummary": "宝马纯电i4已停产，燃油4系四门轿跑车将于2027年2月停产，i3接替。",
       "credibilityScore": 82,
       "credibilityLevel": "high",
-      "credibilityReason": "IT之家为知名科技媒体，附公告全文，信息具体，但属企业人事新闻非技术报道。"
+      "credibilityReason": "IT之家转引Autoevolution，有发言人证实及具体停产时间，但缺少官方原始链接。"
     },
     {
-      "title": "集成尾灯：机械革命预热 CES 2027 游戏本新品",
-      "link": "https://www.ithome.com/1/047/389.htm",
-      "pubDate": "Fri, 25 Dec 2026 04:00:01 GMT",
-      "contentSnippet": "IT之家 12 月 25 日消息，机械革命 (Mechrevo) 近日发布 CES 2027 新品预热，表示“光影交汇，轮廓重构；明暗之间，勾勒下一代性能美学”。\n可以看到，配图中的笔记本电脑配备尾端 RGB 灯带。而从整体厚度来看，该笔电应该属于游戏本范畴。考虑产品定位等因素，展示的机型很可能属于旗舰等级的“耀世 / 苍龙”序列。\n\n尽管 2027 年初并无移动端独立显卡新品，但英特尔第 4 代酷睿 Ultra 处理器 \"Nova Lake\"、AMD 的锐龙 AI 500 处理器 \"Medusa Point\" 都将发布，游戏本制造商也将对机型模具进行更新，而新增灯效也是拉升产品定位的一种手段",
+      "title": "导热硅脂厂商跨界造反无人机装置：射程 500 米、成本约 270 美元",
+      "link": "https://www.ithome.com/1/047/814.htm",
+      "pubDate": "Sat, 26 Dec 2026 03:03:44 GMT",
+      "contentSnippet": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称生产导热硅脂的小型企业 Tech Ingredients 跨界进入无人机防御领域，展示了一套自制的反无人机微波装置。\n\n这套装置射程约为 500 米（1,640 英尺），总成本约 270 美元（IT之家注：现汇率约合 1,806 元人民币）。在频道最新上传的视频中，花费了大量篇幅详细介绍这套微波装置的制作过程。\n\n\n图源：视频截图\n对想直接看实测效果的观众，视频约 1 小时 22 分 30 秒处有一段演示，装置在短时间内接连击落 4 架四旋翼无人机。\n报道称这类系统还可以组合使用",
       "sourceName": "IT之家",
       "sourceWeight": 85,
       "allSources": [
@@ -254,10 +255,10 @@
       ],
       "coverageCount": 1,
       "coverageBoost": 0,
-      "aiSummary": "机械革命预热CES 2027游戏本，配图显示尾端RGB灯带，或属旗舰序列。",
+      "aiSummary": "导热硅脂厂商Tech Ingredients跨界展示自制反无人机微波装置，射程500米、成本约270美元。",
       "credibilityScore": 72,
       "credibilityLevel": "medium",
-      "credibilityReason": "来源为知名科技媒体，内容具体但多为推测，缺少官方确认和原始出处。"
+      "credibilityReason": "IT之家转引Tom's Hardware，有具体数据与视频出处，但原始来源为自制视频，缺乏第三方验证。"
     }
   ]
 }
